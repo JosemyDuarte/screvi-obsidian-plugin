@@ -73,6 +73,7 @@ export class ArticlesClient {
 		private apiKey: string,
 		private clock: Clock,
 		private bucket: TokenBucket = new TokenBucket(clock),
+		private maxChars = MAX_CHARS,
 		private baseUrl = 'https://api.screvi.com/api/v1',
 	) {}
 
@@ -138,7 +139,7 @@ export class ArticlesClient {
 	 */
 	async fetchArticle(id: ArticleId): Promise<ArticleDetail | null> {
 		for (let restart = 0; restart < 3; restart++) {
-			const first = await this.get(`/articles/${id}`, { format: 'html', max_chars: String(MAX_CHARS) });
+			const first = await this.get(`/articles/${id}`, { format: 'html', max_chars: String(this.maxChars) });
 			if (first === null) return null;
 			const head = parseDetailChunk(first);
 			let chunk = head;
@@ -147,7 +148,7 @@ export class ArticlesClient {
 			const total = head.contentLength;
 			let changed = false;
 			while (chunk.truncated) {
-				const next = await this.get(`/articles/${id}`, { format: 'html', max_chars: String(MAX_CHARS), offset: String(offset) });
+				const next = await this.get(`/articles/${id}`, { format: 'html', max_chars: String(this.maxChars), offset: String(offset) });
 				if (next === null) return null;
 				chunk = parseDetailChunk(next);
 				// The body changed under us (a re-parse): start again from the top.

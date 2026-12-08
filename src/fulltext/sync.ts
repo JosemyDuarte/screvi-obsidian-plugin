@@ -267,8 +267,9 @@ export class FullTextSync {
 			const update = refreshNote(text, d.id, rendered);
 			if (update.kind === 'edited') { this.report.edited++; return 'edited'; }
 			if (update.kind === 'missing') { this.report.unchanged++; return 'detached'; }
+			// Properties are the user's after the note exists: only screvi_deleted, ours, is taken back.
 			const base = update.kind === 'replace' ? update.note : text;
-			const next = withoutKey(withMissingKeys(base, props as unknown as Record<string, string>), 'screvi_deleted');
+			const next = withoutKey(base, 'screvi_deleted');
 			if (next === text) { this.report.unchanged++; return 'synced'; }
 			await this.vault.modify(known.path, next);
 			this.report.updated++;

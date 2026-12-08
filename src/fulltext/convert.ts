@@ -73,9 +73,12 @@ function prepare(doc: Document, localImage: (url: string) => string | null) {
 		if (local) img.setAttribute('src', encodeURI(local));
 	});
 
-	const walker = doc.createTreeWalker(doc.body, 4 /* NodeFilter.SHOW_TEXT */);
 	const texts: Text[] = [];
-	while (walker.nextNode()) texts.push(walker.currentNode as Text);
+	const collect = (n: Node) => {
+		if (n.nodeType === 3) texts.push(n as Text);
+		else n.childNodes.forEach(collect);
+	};
+	collect(doc.body);
 	for (const t of texts) {
 		if (inCode(t)) continue;
 		const v = t.data

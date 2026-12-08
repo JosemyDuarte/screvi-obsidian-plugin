@@ -121,15 +121,19 @@ export function fakeClock() {
 	return { now: () => t, sleep: async (ms: number) => { slept.push(ms); t += ms; }, slept };
 }
 
+let domWindow: Window | undefined;
 const turndown = new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced', bulletListMarker: '-' });
 turndown.use(gfm);
 
 /** Stand-in for Obsidian's DOM and htmlToMarkdown (which is Turndown-based) in tests. */
 export const testConvert: ConvertDeps = {
 	parseHtml: (html) => {
-		const window = new Window();
-		window.document.body.innerHTML = html;
-		return window.document as unknown as Document;
+		// happy-dom keeps every document a window ever made until the window is
+		// closed, so each body gets its own window and the previous one is closed.
+		void domWindow?.happyDOM.close();
+		domWindow = new Window();
+		domWindow.document.body.innerHTML = html;
+		return domWindow.document as unknown as Document;
 	},
 	toMarkdown: (root) => turndown.turndown(root),
 };

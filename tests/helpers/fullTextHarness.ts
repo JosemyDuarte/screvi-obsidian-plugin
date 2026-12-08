@@ -26,7 +26,9 @@ export interface Harness {
 	port: VaultPort;
 	server: FakeScrevi;
 	store: ReturnType<typeof memoryState>;
-	run(overrides?: Partial<FullTextOptions>, port?: VaultPort): ReturnType<FullTextSync['run']>;
+	run(overrides?: Partial<FullTextOptions>, port?: VaultPort, maxChars?: number): ReturnType<FullTextSync['run']>;
+	/** Every file in the vault, text and binary, as one comparable object. */
+	snapshot(): Record<string, string>;
 }
 
 export function harness(filter: ArticleFilter = { mode: 'all' }, server = new FakeScrevi(), vault = new MemoryVault()): Harness {
@@ -35,9 +37,15 @@ export function harness(filter: ArticleFilter = { mode: 'all' }, server = new Fa
 	const port = memoryPort(vault);
 	return {
 		vault, port, server, store,
-		run: (overrides = {}, p = port) => {
+		snapshot: () => {
+			const out: Record<string, string> = {};
+			for (const [k, v] of vault.files) out[k] = v;
+			for (const [k, v] of vault.binaries) out[k] = `<binary ${v.byteLength}>`;
+			return out;
+		},
+		run: (overrides = {}, p = port, maxChars?: number) => {
 			const clock = fakeClock();
-			const client = new ArticlesClient(server.transport, 'sk_test', clock, new TokenBucket(clock));
+			const client = new ArticlesClient(server.transport, 'sk_test', clock, new TokenBucket(clock), maxChars);
 			const opts: FullTextOptions = {
 				baseFolder: BASE,
 				filter,
@@ -50,7 +58,11 @@ export function harness(filter: ArticleFilter = { mode: 'all' }, server = new Fa
 				convert: testConvert,
 				...overrides,
 			};
-			return new FullTextSync(client, p, store, server.download, opts).run();
+			// Yield a macrotask after the run: happy-dom frees a closed window only then,
+			// and a sync over fake I/O otherwise never leaves the microtask queue.
+			const settle = () => new Promise<void>((r) => setTimeout(r, 0));
+			return new FullTextSync(client, p, store, server.download, opts).run()
+				.then(async (report) => { await settle(); return report; }, async (e: unknown) => { await settle(); throw e; });
 		},
 	};
 }
