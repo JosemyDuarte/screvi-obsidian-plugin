@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import ScreviSyncPlugin from '../main';
+import ScreviSyncPlugin, { DEFAULT_FULLTEXT } from '../main';
 import type { ScreviHighlight } from '../src/api';
 import { MemoryVault } from './helpers/memoryVault';
 
@@ -16,6 +16,7 @@ function makePlugin(vault: MemoryVault): ScreviSyncPlugin {
 		autoLinkFields: ['author'],
 		enableAutoLinking: true,
 		syncedCategories: { books: true, posts: true, articles: true, documents: true, youtube: true, personalNotes: true },
+		fullText: { ...DEFAULT_FULLTEXT },
 	};
 	(stub as unknown as { app: unknown }).app = { vault };
 	stub.setupNunjucks();

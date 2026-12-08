@@ -37,6 +37,10 @@ function filler(text, seed) {
 
 function fakeUrl(url) {
 	if (!url) return url;
+	// The host is what marks a video as YouTube; keep it, fake the video id.
+	if (/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\//i.test(url)) {
+		return `https://www.youtube.com/watch?v=${h(url).slice(0, 11)}`;
+	}
 	let ext = '';
 	try { ext = extname(new URL(url, 'https://x').pathname).slice(0, 6); } catch { /* keep empty */ }
 	return `https://example.com/${h(url).slice(0, 12)}${ext}`;
@@ -76,9 +80,11 @@ function scrubValue(key, value, seed, ctx) {
 	if (typeof value === 'string') {
 		if (key === 'content' && ctx.format === 'html') return scrubHtml(value, seed);
 		if (key === 'screvi_url') return value.replace(UUID, fakeUuid);
-		if (key === 'source_domain') return value ? `${h(value).slice(0, 8)}.example.com` : value;
+		if (key === 'source_domain') return value && !/(^|\.)youtube\.com$/.test(value) ? `${h(value).slice(0, 8)}.example.com` : value;
 		if (URL_FIELDS.includes(key)) return fakeUrl(value);
 		if (key === 'color') return value;
+		// One real tag gets one fake name everywhere, so tag filters still match.
+		if (key === 'name' && /\/tags\d+\/name$/.test(seed)) return `tag-${h(value).slice(0, 6)}`;
 		if (TEXT_FIELDS.includes(key)) return filler(value, seed + key);
 		return value.replace(UUID, fakeUuid);
 	}

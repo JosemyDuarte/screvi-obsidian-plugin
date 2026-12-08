@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import ScreviSyncPlugin from '../main';
+import ScreviSyncPlugin, { DEFAULT_FULLTEXT } from '../main';
 import type { ScreviHighlight } from '../src/api';
 import { formatObsidianTags, toObsidianTag } from '../src/utils';
 
@@ -64,7 +64,7 @@ describe('formatObsidianTags', () => {
 
 describe('tags in a note', () => {
 	const plugin = Object.create(ScreviSyncPlugin.prototype) as ScreviSyncPlugin;
-	plugin.settings = { apiKey: '', syncInterval: 2, defaultFolder: 'x', autoSync: true, lastSyncTime: 0, includeMetadata: true, tagPrefix: 'screvi', autoLinkFields: ['author'], enableAutoLinking: true, syncedCategories: { books: true, posts: true, articles: true, documents: true, youtube: true, personalNotes: true } };
+	plugin.settings = { apiKey: '', syncInterval: 2, defaultFolder: 'x', autoSync: true, lastSyncTime: 0, includeMetadata: true, tagPrefix: 'screvi', autoLinkFields: ['author'], enableAutoLinking: true, syncedCategories: { books: true, posts: true, articles: true, documents: true, youtube: true, personalNotes: true }, fullText: { ...DEFAULT_FULLTEXT } };
 	plugin.setupNunjucks();
 	const hl = (tags: ScreviHighlight['tags']): ScreviHighlight => ({ id: '1', content: 'A line', date: 'd', sourceType: 'book', source_id: 's', tags });
 

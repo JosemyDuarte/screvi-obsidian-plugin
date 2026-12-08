@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import ScreviSyncPlugin from '../main';
+import ScreviSyncPlugin, { DEFAULT_FULLTEXT } from '../main';
 import { mapExportSources } from '../src/api';
 import type { ScreviHighlight } from '../src/api';
 import { buildFrontmatter, screviSourceUrl } from '../src/frontmatter';
@@ -17,6 +17,7 @@ function makePlugin(settings: Partial<ScreviSyncPlugin['settings']> = {}): Screv
 		autoLinkFields: ['author'],
 		enableAutoLinking: true,
 		syncedCategories: { books: true, posts: true, articles: true, documents: true, youtube: true, personalNotes: true },
+		fullText: { ...DEFAULT_FULLTEXT },
 		...settings,
 	};
 	stub.setupNunjucks();

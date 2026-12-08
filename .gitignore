@@ -119,3 +119,5 @@ data.json
 screvi-cache.json
 # Unscrubbed Screvi API captures
 .screvi-raw/
+fulltext-state.json
+fulltext-state.json.tmp

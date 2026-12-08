@@ -97,3 +97,9 @@ export class TFolder {
 	children: (TFile | TFolder)[] = [];
 }
 export class App {}
+
+export const Platform = { isDesktopApp: true, isMobile: false };
+
+export function htmlToMarkdown(_: unknown): string {
+	throw new Error('htmlToMarkdown is Obsidian-only; tests inject a converter.');
+}
