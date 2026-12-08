@@ -1,0 +1,23 @@
+{
+	"request": {
+		"path": "/articles/bd277a48-b962-4a68-824e-32162d565dcf",
+		"params": {
+			"include_deleted": true
+		}
+	},
+	"status": 404,
+	"ms": 123,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:25:12 GMT",
+		"etag": "W/\"30-jzVLwKvzu6GuxRlR5YC5AMcP7PU\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "93",
+		"ratelimit-reset": "55"
+	},
+	"body": {
+		"error": "Article not found",
+		"code": "not_found"
+	}
+}

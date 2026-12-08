@@ -1,0 +1,21 @@
+{
+	"request": {
+		"path": "/articles/43051c3d-85af-4843-8e79-63f8872c8c60",
+		"params": {}
+	},
+	"status": 404,
+	"ms": 0,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:25:42 GMT",
+		"etag": "W/\"30-jzVLwKvzu6GuxRlR5YC5AMcP7PU\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "86",
+		"ratelimit-reset": "25"
+	},
+	"body": {
+		"error": "Article not found",
+		"code": "not_found"
+	}
+}
