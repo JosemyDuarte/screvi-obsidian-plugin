@@ -1,0 +1,100 @@
+{
+	"request": {
+		"path": "/articles/bd277a48-b962-4a68-824e-32162d565dcf",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 131,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:23:09 GMT",
+		"etag": "W/\"92d-9scv/ApNv8eHOq+cSOJlU6SlFyM\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "89",
+		"ratelimit-reset": "41"
+	},
+	"body": {
+		"data": {
+			"id": "bd277a48-b962-4a68-824e-32162d565dcf",
+			"title": "Ec te tur adi",
+			"author": "ectet",
+			"url": "https://example.com/89c89a1635e5",
+			"canonical_url": "https://example.com/89c89a1635e5",
+			"excerpt": null,
+			"status": "unread",
+			"home_status": "inbox",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 1,
+			"word_count": 36,
+			"source_domain": "b96edf49.example.com",
+			"site_name": "OreMips",
+			"language": "en",
+			"saved_at": "2026-12-08T08:22:52.244Z",
+			"published_date": null,
+			"updated_at": "2026-12-08T08:22:58.250Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/171b900ecbcd.jpg",
+			"screvi_url": "https://app.screvi.com/articles/bd277a48-b962-4a68-824e-32162d565dcf",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-08T08:22:58.249Z",
+			"started_reading_at": null,
+			"completed_reading_at": null,
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><p><a href=\"https://example.com/89c89a1635e5\">Olors it AmeTcon</a></p><div data-youtube-video-id=\"lORSIT8METc\"></div><h2>Iusmodtemp</h2>\n<p><span class=\"\">5:67</span> Doe iusmo, dt empo rl ore, mi psumd ol orsitametcon</p>\n<p><span class=\"\">7:89</span> dip isci ngeli tsedd oeius modt em porl oremipsu mdolor...</p>\n<p><span class=\"\">6:78</span> oeiusm odtemp orlo remips</p>\n<p><span class=\"\">5:67</span> mdo lors'i tame</p>\n<p><span class=\"\">1:23</span> (litseddoeiusmod!!)</p>\n<p><span class=\"\">9:01</span> ing elit's eddoei usmo dte mporl or emips</p></div>",
+			"content_length": 592,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": [
+				{
+					"text": "Sec tetur, ad ipis ci nge, li tsedd oe iusmodtempor",
+					"endMs": "3360",
+					"startMs": "1200",
+					"startTimeText": "0:01"
+				},
+				{
+					"text": "con sect etura dipis cinge lits ed doei usmodtem porlor...",
+					"endMs": "7974",
+					"startMs": "5318",
+					"startTimeText": "0:05"
+				},
+				{
+					"text": "uradip iscing elit seddoe",
+					"endMs": "12616",
+					"startMs": "7974",
+					"startTimeText": "0:07"
+				},
+				{
+					"text": "nge lits'e ddoe",
+					"endMs": "14367",
+					"startMs": "12616",
+					"startTimeText": "0:12"
+				},
+				{
+					"text": "(temporloremipsu!!)",
+					"endMs": "15733",
+					"startMs": "14421",
+					"startTimeText": "0:14"
+				},
+				{
+					"text": "mpo rlor'e mipsum dolo rsi tamet co nsect",
+					"endMs": "18881",
+					"startMs": "16881",
+					"startTimeText": "0:16"
+				}
+			],
+			"highlights": []
+		}
+	}
+}
