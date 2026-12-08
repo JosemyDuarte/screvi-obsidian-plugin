@@ -46,7 +46,7 @@ const ATTR = /(\s(?:href|src|srcset|alt|title|poster|cite|id|class|name|aria-lab
 // Heading slugs and class names repeat the article's words. Ids keep a
 // footnote-ish prefix and stay consistent with their #fragment links.
 const fakeId = (v) => `${(v.match(/^(fn|footnote|note|ref)/i) || ['id'])[0]}-${h(v).slice(0, 8)}`;
-const keepClass = (v) => v.split(/\s+/).filter((c) => /^(language-|lang-|footnote|hljs)/.test(c)).join(' ');
+const keepClass = (v) => v.split(/\s+/).filter((c) => /^(language-|lang-|footnote|hljs|yt-)/.test(c)).join(' ');
 function scrubHtml(html, seed) {
 	if (html == null) return html;
 	let n = 0;
