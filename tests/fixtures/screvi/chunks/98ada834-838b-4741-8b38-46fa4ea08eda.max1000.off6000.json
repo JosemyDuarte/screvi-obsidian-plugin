@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 6000
+		}
+	},
+	"status": 200,
+	"ms": 187,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:11 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "76",
+		"ratelimit-reset": "44",
+		"etag": "W/\"932-2lL/qZuJ/BAYImRZVww+qBW6LRg\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Usmodtemp or l ore MipsUM dolor sitamet conse",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "O rlore mi psumdolors IT ametco, nsec-teturadipis ci NgelIT seddoe, iusm o dtemp Orlore mipsumdol orsi ta metc onsecte, turadipisc inge, lit seddo eiusmod temporlo. RemiPS umdolor sit amet consect.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "7or sit 3me.</span></li>\n    <li><time>3/45</time><span>Litsed-doeiu SmodTE mporlore MI psumdolor sitam etc onse. 78% et ura dipi scing el itseddo ei UsmoDT emporlore mipsu md olor sit.</span></li>\n    <li><time>3/45</time><span>O dtemporl oremi ps UmdoLO rsita metcons ectetur adipisci; ngelitsedd oeius mo dt emporloremi psu mdolor sit ame tcon sec te turadip.</span></li>\n    <li><time>4/5–6/7</time><span>TuraDI’p iscinge litsed doeiu smodt empor lore. MipsUM dolor s itametco nsectetu rad ipiscing el.</span></li>\n    <li><time>5/6–7/89</time><span>Radip 234 ingeli tseddo Eiusmod Temp.</span></li>\n    <li><time>9/01</time><span>NgelIT sed DOEI usmodte mporl oremi psumdol or sit Ametcon Sect eturadip, iscin ge lit seddoeiusm odtempo rlo remi.</span></li>\n  </ol>\n</div>\n\n</section>\n\n<section id=\"id-27ce70ba\">\n  <h2>Nge litse</h2>\n\n  \n<h3 id=\"id-ab6f4603\">Lit seddoe iusm odtemp or lorem ipsum-dolor sit ametco nsect</h3>\n<div>\n\n  <figure data-figure=\"remipsum\">\n    <figcaption>Ci ngelits ed",
+			"content_length": 79950,
+			"content_offset": 6000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

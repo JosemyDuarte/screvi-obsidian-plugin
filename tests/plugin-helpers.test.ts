@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import ScreviSyncPlugin from '../main';
+import ScreviSyncPlugin, { DEFAULT_FULLTEXT } from '../main';
 import type { ScreviHighlight } from '../src/api';
 
 // Build a stub instance with the prototype so we can call instance methods
@@ -24,6 +24,7 @@ function makePlugin(overrides: Partial<ScreviSyncPlugin> = {}): ScreviSyncPlugin
 			youtube: true,
 			personalNotes: true,
 		},
+		fullText: { ...DEFAULT_FULLTEXT },
 	};
 	Object.assign(stub, overrides);
 	stub.setupNunjucks();

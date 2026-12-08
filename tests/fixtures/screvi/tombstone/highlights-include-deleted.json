@@ -1,0 +1,54 @@
+{
+	"request": {
+		"path": "/highlights",
+		"params": {
+			"include_deleted": true,
+			"per_page": 5,
+			"updated_since": "2026-12-08T07:00:00Z"
+		}
+	},
+	"status": 200,
+	"ms": 0,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:25:42 GMT",
+		"etag": "W/\"2aa-aY3Q0og7WgX+ijdOfmYuWoTCIhk\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "87",
+		"ratelimit-reset": "25"
+	},
+	"body": {
+		"data": [
+			{
+				"id": "882bcbfc-1502-4ee3-80c9-b9e758195ad5",
+				"content": "dtempo rlore mipsumdol",
+				"note": "ectet urad",
+				"favorite": false,
+				"url": null,
+				"location": null,
+				"date": null,
+				"created_at": "2026-12-08T07:57:53.794Z",
+				"updated_at": "2026-12-08T07:58:02.096Z",
+				"deleted": true,
+				"source": {
+					"id": "de5bfa86-38ed-4744-80d6-6a6ed7edcbdf",
+					"name": "Sed Doe Iusmo dte mpo Rlorem IPS",
+					"type": "article",
+					"author": null,
+					"image_url": "https://example.com/0d2b7ebd668d.webp",
+					"url": "https://example.com/e7e16b042c1a"
+				},
+				"tags": [],
+				"screvi_url": "https://screvi.com/s/882bcbfc-1502-4ee3-80c9-b9e758195ad5"
+			}
+		],
+		"pagination": {
+			"page": 1,
+			"per_page": 5,
+			"total": 1,
+			"total_pages": 1,
+			"has_more": false
+		}
+	}
+}

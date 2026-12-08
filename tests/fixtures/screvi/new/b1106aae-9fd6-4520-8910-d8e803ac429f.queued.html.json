@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/b1106aae-9fd6-4520-8910-d8e803ac429f",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 132,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:22:53 GMT",
+		"etag": "W/\"57a-+FmNEUnnp90Q+GCW4dUhHjAw9Jc\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "97",
+		"ratelimit-reset": "58"
+	},
+	"body": {
+		"data": {
+			"id": "b1106aae-9fd6-4520-8910-d8e803ac429f",
+			"title": "usmodtem",
+			"author": null,
+			"url": "https://example.com/739a325bf57d.03762",
+			"canonical_url": "https://example.com/739a325bf57d.03762",
+			"excerpt": "Odtempor loremi psumdolorsi ta metconse, Ctetur adipis cingel itseddoeiu sm odtemporl ore mipsum dol orsitam et cons ectet uradip isc ing el itseddoeiusm od temporlor emips. Umdolorsi Ta Met Con Sect Eturad Ipiscin∗ Gelits Eddoe iusmodte@mporlo.rem Ipsu Mdolors∗ Itamet Conse ctet@uradip.isc Inge Lit...",
+			"status": "unread",
+			"home_status": "inbox",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 25,
+			"word_count": 5982,
+			"source_domain": "e5148a46.example.com",
+			"site_name": "metco.nse",
+			"language": "en",
+			"saved_at": "2026-12-08T08:22:50.809Z",
+			"published_date": null,
+			"updated_at": "2026-12-08T08:22:52.199Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": null,
+			"screvi_url": "https://app.screvi.com/articles/b1106aae-9fd6-4520-8910-d8e803ac429f",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-08T08:22:52.179Z",
+			"started_reading_at": null,
+			"completed_reading_at": null,
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": "https://example.com/ba98f124d747.pdf",
+			"epub_url": null,
+			"content_format": "html",
+			"content": null,
+			"content_length": 0,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

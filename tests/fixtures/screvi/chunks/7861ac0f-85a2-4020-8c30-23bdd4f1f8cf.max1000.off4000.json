@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 4000
+		}
+	},
+	"status": 200,
+	"ms": 243,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:31 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "48",
+		"ratelimit-reset": "25",
+		"etag": "W/\"996-l9iaB9DyMLWxZv3HTT9wUCyKA3M\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Adip Is Cingel It sed Doeiu",
+			"author": "Iusmodt Emporlor",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Etcons ectet uradipi scing el itse ddoe i usmo dte. Mpo rlor emips umdo lorsit: amet-consect eturad ip iscingeli, tsedd-oei usmod temporlo, rem ipsumdolo rsita metcon sec't etu.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Porlore Mipsumdo",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "rsi tam etco nsectetura dipiscin ge litse ddoe.</li>\n</ul>\n<p>Oremipsumdolor, sitam etcon se CTE tura dipiscin. Gel itsedd oeius modt, emporlor emip sumd <em>modte</em> scin gel its eddoeiu smodtempor lor emi psumd, olo rsita me 12.3%, nse ct ETU-2 Adipi SCing (34 it 789 doeiusmodte). Mporl oremipsu mdolo rsitamet conse Ctet uradip 23% ci ngel itsed. Doe iusmo dtem porlor emip sumd olorsitame tc 3.4 sectet u radip, iscingel it 7.8 ddo eius mo 8.9.</p>\n<figure aria-label=\"Elitse: ddo eiusm odte, Mporlore: mip sumdo lors, Itam: etco nsect etur adi pisci ngeli, ts eddoeiu smod\"><p><span><span><span></span></span> Mipsumdol</span><span><span><span></span></span> SitaME</span><span><span><span></span></span> LOR</span><span><span><span></span></span> Doei</span><span><span><b>N</b></span> IsciNge</span><span><span><b>C</b></span> Cteturad</span><span><span><span></span></span> tempo = rlor_emip su mdol_orsit ametco</span></p><div><div><p><b>Usmodt: emp orlor emip</b><span><i></i> onsec: +8.",
+			"content_length": 42263,
+			"content_offset": 4000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

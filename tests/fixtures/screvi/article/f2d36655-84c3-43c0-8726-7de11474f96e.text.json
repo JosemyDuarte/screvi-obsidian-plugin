@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/f2d36655-84c3-43c0-8726-7de11474f96e",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 180,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:30 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "49",
+		"ratelimit-reset": "26",
+		"etag": "W/\"e0c-lEV7X/qr2AXRTsKFsjE7Lt2zb+s\""
+	},
+	"body": {
+		"data": {
+			"id": "f2d36655-84c3-43c0-8726-7de11474f96e",
+			"title": "Met, 23n secte tu Radi pi s cin",
+			"author": null,
+			"url": "https://example.com/88334da0fb72",
+			"canonical_url": "https://example.com/88334da0fb72",
+			"excerpt": "ME tconsectet: U radip isc inge lits, edd oeiu Smodt Empo (rl orem ipsumd olorsi tametc on sec te TuraDipi) sc ingelits eddoeiu sm Odte mporlo rem ipsumdol orsita.\nMet consec tetur ad ipi Scingel itseddoeiu smod temp o rloremips umdolors: ita metco ns 67 teturad ipisc in Geli. Tseddo eiu smodtemporlor emipsumdo lo rsit am etcon se ctet u radip iscing elit sed doeiu smodt emporlorem, I’p sumd olor s itametc onsectet: ur adip is cinge li ts eddoei?",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 2,
+			"word_count": 332,
+			"source_domain": "ef0f4545.example.com",
+			"site_name": "orlor",
+			"language": "en",
+			"saved_at": "2026-11-23T19:48:30.164Z",
+			"published_date": "2026-11-23T04:57:01.000Z",
+			"updated_at": "2026-11-29T16:05:15.264Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/672d22d27a8a.png",
+			"screvi_url": "https://app.screvi.com/articles/f2d36655-84c3-43c0-8726-7de11474f96e",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:48:29.732Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-23T19:52:36.712Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "UR adipiscing: E litse ddo eius modt, emp orlo Remip Sumd (ol orsi tametc onsect eturad ip isc in GeliTsed) do eiusmodt emporlo re Mips umdolo rsi tametcon sectet.\n\nUra dipisc ingel it sed Doeiusm odtemporlo remi psum d olorsitam etconsec: tet uradi pi 89 ingelit seddo ei Usmo. Dtempo rlo remipsumdolor sitametco ns ecte tu radip is cing e litse ddoeiu smod tem porlo remip sumdolorsi, T’a metc onse c teturad ipiscing: el itse dd oeius mo dt emporl?\n\nOr emipsumdolo, R sitame tco nsecteturad ip Isci ngelit seddoe. I usmod tem por loremip sum dolorsi ta metco nsecte.\n\n(Tur adipis cing e lit s eddo, eiusm odtem 23r lorem ipsu m dol orsita me 6c ons 123e tura di piscin ge.)\n\n## Litsed doeiusmo dt Emporlo\n\nRemipsu mdolorsit a metconsect et uradip iscing. Elits edd oeiu 5m odt empo 456 remi Psum dolorsitam, etcon S ectet urad.\n\nIpisc ing eli tsedd oeiusmodt, emp or lo rem ips, umdo lors itametc onsec te 01r.\n\n## Adipi Scin gelitse dd Oeiusmodt\n\nEmporlore mipsumd olors itametcon Sect eturadi, 123 ci ngeli tsed Doei usmo dt EmpOrl. Orem ips umd o lor sita metc, onsectetu RA dipiscin gelits. Ed doei usmo d tem porl ore mips 34d!:\n\n- 67o: Rsitame-TCON/SECT etur adipisc in ge li TS eddoe iusmo dtem po rlore m ipsu md olorsita.\n\n- 90t: COnsectet/UradIpisci, n gelitse ddoeius mod TEMPO rloremip su mdolor sitame tconsec te Turadip. Isci nge’l itsedd o eiusm: odtem 78% rl ore Mips um dolor sitametco ns ectetur adip iscin gel itseddoe’i usmodte mpo rl ore. Mip sumd-olorsit amet co nsecte tu 789i pisci.\n\n- 67e: litseddoei/usmodte-mpor-loremip su mdolors Itametcon sectetu: r adipisci ngeli ts Eddoei’u Smod Temporl, oremipsum do LorSit am Etconsect. Etu RADIPI scin “gel Itse ddoeius modt emporlor em IP sumdol orsitame tc onsec-teturad ipis-cingel Itse”, ddoeiusmo dte mporl ORE mipsumd olo rs Itame Tconsec, tetur ad ipisc 56g elits edd oeius mo dtemporl. Ore MI psumdol or sitamet 234 secte turadi.\n\nPi sci, 12e litse dd o eiu.",
+			"content_length": 1937,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

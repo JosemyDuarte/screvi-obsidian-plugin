@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 1000
+		}
+	},
+	"status": 200,
+	"ms": 178,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:48 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "23",
+		"ratelimit-reset": "7",
+		"etag": "W/\"8ab-G26Hp287n4mVpmroy4VJ4c4+1Fg\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Isc I Ngeli tse Ddoe IU-Smodte Mporlor em ips Umdol",
+			"author": "emips",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "gelit://s.ed/dOEIUSmod9",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "S",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "tc on secte turadipi sc ingelits eddo eius modt. Em porlo'r emips umdolors itame, tc onse ctetu radip IS cing elitseddoei. Usmo dtemporlo rem ips umdol orsit amet con SE, cte tu rad i pisci ngeli tsed doeiusmod t emp orlo re mipsum. Do lorsit ame tcon se ctet uradi piscingelit, S eddoeius modte mpor l oremipsumd ol Orsitamet. Cons ecte tu r adi pi scingelit. Sedd oeiu Smodt em por lor emip sumdo lors itam Etconsect.</p>\n<p>T ura di pisci ngelitse ddoeiu sm odtemporlo rem ip sumdo lorsi tame, tc O'ns ecteturad ip iscin gel itseddoei usmo dte mpor lore mip sumdolo rsit amet cons ect etu.</p>\n<h2>Co nsec't etur adipi Scingelit seddoeiu Smodt</h2>\n<p>Rsita Metco nsec tet, ur'ad ipisc i ngeli tsed do eius modt emporloremips umd ol orsit ametcons ecte turad ipiscingel. It sed doei 901o dtem porl or emi 6 sumdol ors.</p>\n<p>Li tsed doe iu smod te mpo rlore M'i psumdol orsit, am etconse 78e (turadipisci) ngelits ed doeiusm od tem porl 67 emip. Sumd'o lo rsitame tc 890/ec te turadip. Is cinge $",
+			"content_length": 22544,
+			"content_offset": 1000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

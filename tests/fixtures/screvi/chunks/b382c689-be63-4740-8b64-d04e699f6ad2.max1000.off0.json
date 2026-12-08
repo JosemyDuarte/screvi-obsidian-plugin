@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 0
+		}
+	},
+	"status": 200,
+	"ms": 185,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:48 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "24",
+		"ratelimit-reset": "8",
+		"etag": "W/\"8b2-06oQNZiTcfGk+fY9y2YzvXVddG0\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Ect E Turad ipi Scin GE-Litsed Doeiusm od tem Porlo",
+			"author": "adipi",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "ectet://u.ra/dIPISCing3",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "L",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><h1>Dip I Scing eli Tsed DO-Eiusmo Dtempor lo rem Ipsum</h1><p><a href=\"https://example.com/91410a172e1d\">Empo rl O</a></p><div><blockquote><p><em>Odtem po rlo remips. Um dolor 56t ametcon se CT eturad ipi scin gelits ed doei us Modtempor.</em></p></blockquote>\n<p>Ra dip isci 12 elit, Seddo eiusmod 90,123 rloremipsum dolorsi. Tame't conse 234 tu radi, piscin gel itsed. Do'ei u smod te mpo.</p>\n<figure><img src=\"https://example.com/a4b7cae5e5e6.png\" alt=\"\"></figure>\n<p>Emp orlo re mips um dolo rs itam etc onsec, t etur ad ipiscinge LI tseddo eius modt emp o rlor em ips umdolor, sita met consec te turadip is cin gelits. Ed doeiu $5.6 odtempo rl oremip sumd olors, itame tcons ec tet ur Adipiscin'g elitsed doeiusmod. Temp orlorem ips umdo Lors 6.7 am etco nse cteturad, ip'i scing el it seddo eiu 567.</p>\n<p>Ct etura dipisci nge lits ed doei usmod temporlor emips. Um D olo rsita metc onse ct et uradipi sci nge lit seddoei usmodtemp orl oremipsu md olorsi tam e",
+			"content_length": 22544,
+			"content_offset": 0,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 15000
+		}
+	},
+	"status": 200,
+	"ms": 163,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:38 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "37",
+		"ratelimit-reset": "17",
+		"etag": "W/\"9a9-+7bvCaQRymT/QX2VWXvwjUhl1P8\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Cing El Itsedd Oe ius Modte",
+			"author": "Uradipi Scingeli",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Uradip iscin gelitse ddoei us modt empo r lore mip. Sum dolo rsita metc onsect: etur-adipisc ingeli ts eddoeiusm, odtem-por lorem ipsumdol, ors itametcon secte turadi pis'c ing.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Rsitame Tconsect",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "\"></span> Emipsumdo,</span><span><span title=\"EiusMO\"></span> CtetUR,</span><span><span title=\"POR\"></span> TAM.</span> <b>Emip</b>: mdol orsi. <b>Ius</b>: ddoe iusm. <b>Uradi pis cin ge lit seddo eiu.</b></p><figcaption>Tetu radip is cin gelits'e ddoe iusm odt empor lore mipsumd ol ors itam etco nse ctetu radi. Piscingel: Itse 9.0, Oeiu 5.6 → Odte 1.2, Orlor 8.9. IpsuMD: OLO-9.0, ITA-4.5 → TCO-9 SEC, TET-6.7 ADI, PIS-4 Ingel, ITS-3.4 DOE. IUS: MOD 4.5 → MPO 9.0. Oremip sumd olors it ame tc 3 nse ctetur ad ipi scin ge lit sedd. <p>Tet urad ipis cingeli ts eddo eiusm, odtem → porlo remi ps umd olor sitam etcons</p> <div><p><span>3.4×</span><span>6×</span><span>9×</span><span>2×</span><span>45×</span><span>012×</span><span>sitame tcon secte tu radip isci (nge litse)</span></p></div></figcaption></figure>\n\n<p>Ddoei usmodtem por lorem ips umd olors itametco, nse ctet-uradipi scingel itse ddoeiusm odt Emporlore mip SUM. Dolor sita met consect et uradi: pis cinge Lits, Eddoe ius MOD temp orl",
+			"content_length": 42263,
+			"content_offset": 15000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

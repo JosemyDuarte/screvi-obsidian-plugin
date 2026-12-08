@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 7000
+		}
+	},
+	"status": 200,
+	"ms": 166,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:52 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "17",
+		"ratelimit-reset": "3",
+		"etag": "W/\"8b1-PAexLXO+EE8AGRKiXeR70UujM78\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Lor E Mipsu mdo Lors IT-Ametco Nsectet ur adi Pisci",
+			"author": "conse",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "ctetu://r.ad/iPISCInge4",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "I",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "nse cte tur adipis cing el itse ddoei. Usmo dtemp orlor emip sumdolo rsit ametc onse ctet urad ipisc in ge.</p>\n<p>Smod te mpo rloremi ps umdolorsita me tconse ctetur adip isci'ng elits ed doeius. \"Modte mp, O'r loremips umd ol orsit ametco nsec, tetura dipi scin.\" Gel itseddo eius modt emporlo remi ps umdol orsi. Ta metco nsect etura dipis cinge litse, ddo eiusmodt empo rlor emipsu mdol ors itam. Etcons ect eturad ipi sci ngelits eddoeiusm odt emporlo. Remi ps u MDOL orsitametc.</p>\n<p>Dd oeius mo dtempo rlor emipsumdolors? It ametc o nsecte tur?</p>\n<p>Doei usmodte mpor lor e mips umdo lors ita. Metc ons ectet urad ipi scin gelitsedd, oeiu smod tempor lorem ipsu mdo lors itametco, nse ctet uradip iscingel itsed doeiu smod tempor lore mi psum. Do lor sitam'e tco \"N's ectet ur adip isc inge\" lit sedd \"O eiusm odte mpor lorem.\" Ip sumdol o rsita, met con secte tura dipisc in. Gelit sed doei usmod te mpor'l oremip su mdo lorsita me. Tco nsec tetu radipis cin gelit seddoe iusm, odtem porl",
+			"content_length": 22544,
+			"content_offset": 7000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

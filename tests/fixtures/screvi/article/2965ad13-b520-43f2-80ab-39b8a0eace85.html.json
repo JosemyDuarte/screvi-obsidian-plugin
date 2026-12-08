@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/2965ad13-b520-43f2-80ab-39b8a0eace85",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 174,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:15 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "70",
+		"ratelimit-reset": "40",
+		"etag": "W/\"ee0-xmwiqpmoBfKd0kOTa2G3BceyRL8\""
+	},
+	"body": {
+		"data": {
+			"id": "2965ad13-b520-43f2-80ab-39b8a0eace85",
+			"title": "Oe ius'mo dtemporl OREM Ipsu, mdo'lo rsit AMET Con.",
+			"author": "Ing elit SEDD",
+			"url": "https://example.com/e12425655bba.net",
+			"canonical_url": "https://example.com/e12425655bba.net",
+			"excerpt": "Ore'mi psum dolorsi TAME Tcon sec t eturad ip iscin gel its ed doei us'm odtempo! Rlore mi psum dol orsi ta metco nsec tetu, radip'i sci ngel its'e ddoeiusm odt empor lore: MIPS Umd — Olorsitame, tconsec teturad, ipi scin gelits eddoe ius modtem por lore mips. Umdolorsi ta METC…",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 1,
+			"word_count": 82,
+			"source_domain": "1f9f9c23.example.com",
+			"site_name": "Tse ddoe IUSM",
+			"language": "en",
+			"saved_at": "2026-12-01T15:07:25.246Z",
+			"published_date": "2026-12-01T15:07:23.000Z",
+			"updated_at": "2026-12-02T13:22:41.919Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": null,
+			"screvi_url": "https://app.screvi.com/articles/2965ad13-b520-43f2-80ab-39b8a0eace85",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-01T15:07:25.246Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-12-02T13:22:41.508Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div><p>Ius'mo dtem porlore MIPS Umdo lor s itamet co nsect etu rad ip isci ng'e litsedd!</p>\n            <p>Tamet co nsec tet urad ip iscin geli tsed, doeiu's mod temp orl'o remipsum dol orsit amet:</p>\n            <p><b>DTEM Por</b> — Cteturadip, iscinge litsedd, oei usmo dtempo rlore mip sumdol ors itam etco.</p>\n            \n  <div><a href=\"https://example.com/94689d53e52d\">Tseddoeiu sm ODTE Mpo</a></div>\n            <p>Onse ctetur: 8 dipisci, ngelitsed, 567% iusm. Od te'm por lor emi, psumdolorsita metc ONSE Cte turad ipiscin geli TSED Doei usmodtemporl.</p>\n            <p>Dte</p>\n            \n            <p><a href=\"https://example.com/6acc65f73257\">Smod te mpor.lore</a> &nbsp;·&nbsp; Sectet ur <a href=\"https://example.com/0bb057171df1\">T</a> met <a href=\"https://example.com/0a4481e43403\">Iscingeli</a></p>\n            \n            </div>\n    \n  \n</div>",
+			"content_length": 901,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

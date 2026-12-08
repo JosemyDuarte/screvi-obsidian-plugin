@@ -1,11 +1,45 @@
-import { App, Notice, Plugin, PluginSettingTab, Setting, TFile, TFolder, normalizePath } from 'obsidian';
+import { App, Notice, Platform, Plugin, PluginSettingTab, Setting, TFile, TFolder, normalizePath } from 'obsidian';
 import { ScreviApiClient, ScreviHighlight, SyncCategory, SYNC_CATEGORIES, API_BASE_URL } from './src/api';
 import { categorize, categoryFolderName, categoryLabel } from './src/categorize';
 import { decodeHtmlEntities, formatObsidianTags } from './src/utils';
 import { buildFrontmatter, screviSourceUrl } from './src/frontmatter';
 import * as nunjucks from 'nunjucks';
+import { ArticlesClient } from './src/fulltext/client';
+import { FullTextSync, type FullTextReport } from './src/fulltext/sync';
+import { DEFAULT_ARTICLE_TEMPLATE, normalizeTemplate } from './src/fulltext/template';
+import type { ArticleFilter, FullTextState, HomeStatus } from './src/fulltext/types';
+import {
+	fileStateStore, obsidianConvert, obsidianDownload, obsidianTransport, obsidianVault,
+} from './src/fulltext/obsidian';
 
 const CACHE_FILE = 'screvi-cache.json';
+const FULLTEXT_STATE_FILE = 'fulltext-state.json';
+/** Per device, not in data.json: data.json travels with the vault to every device. */
+export const FULLTEXT_DEVICE_KEY = 'screvi-fulltext-on-this-device';
+
+type FilterMode = ArticleFilter['mode'];
+
+interface FullTextSettings {
+	/** Opt-in: off until the user turns it on. */
+	enabled: boolean;
+	filterMode: FilterMode;
+	tag: string;
+	homeStatus: HomeStatus;
+	/** Omnivore's customQuery: extra list parameters, e.g. "tag=ai&home_status=later". */
+	query: string;
+	template: string;
+	downloadAttachments: boolean;
+}
+
+export const DEFAULT_FULLTEXT: FullTextSettings = {
+	enabled: false,
+	filterMode: 'tag',
+	tag: 'obsidian',
+	homeStatus: 'later',
+	query: '',
+	template: DEFAULT_ARTICLE_TEMPLATE,
+	downloadAttachments: true,
+};
 
 type CategoryFlags = Record<SyncCategory, boolean>;
 
@@ -21,6 +55,7 @@ interface ScreviSyncSettings {
 	autoLinkFields: string[];
 	enableAutoLinking: boolean;
 	syncedCategories: CategoryFlags;
+	fullText: FullTextSettings;
 }
 
 const DEFAULT_CATEGORY_FLAGS: CategoryFlags = {
@@ -42,7 +77,8 @@ const DEFAULT_SETTINGS: ScreviSyncSettings = {
 	tagPrefix: "screvi",
 	autoLinkFields: ["author"],
 	enableAutoLinking: true,
-	syncedCategories: { ...DEFAULT_CATEGORY_FLAGS }
+	syncedCategories: { ...DEFAULT_CATEGORY_FLAGS },
+	fullText: { ...DEFAULT_FULLTEXT },
 }
 
 const HIGHLIGHT_TEMPLATE = `{{highlight.content | blockquote}}
@@ -128,6 +164,22 @@ export default class ScreviSyncPlugin extends Plugin {
 		});
 
 		this.addCommand({
+			id: 'sync-full-text',
+			name: 'Sync full-text articles',
+			callback: async () => {
+				await this.syncFullTextNow(false);
+			}
+		});
+
+		this.addCommand({
+			id: 'force-full-text-sync',
+			name: 'Re-sync all full-text articles',
+			callback: async () => {
+				await this.syncFullTextNow(true);
+			}
+		});
+
+		this.addCommand({
 			id: 'force-full-sync',
 			name: 'Force full sync',
 			callback: async () => {
@@ -170,6 +222,7 @@ export default class ScreviSyncPlugin extends Plugin {
 			if (raw.autoLinkFields !== undefined) picked.autoLinkFields = raw.autoLinkFields;
 			if (raw.enableAutoLinking !== undefined) picked.enableAutoLinking = raw.enableAutoLinking;
 			if (raw.syncedCategories !== undefined) picked.syncedCategories = raw.syncedCategories;
+			if (raw.fullText !== undefined) picked.fullText = raw.fullText;
 		}
 		this.settings = Object.assign({}, DEFAULT_SETTINGS, picked);
 		// Merge any partial syncedCategories from disk with defaults so a
@@ -178,6 +231,7 @@ export default class ScreviSyncPlugin extends Plugin {
 			...DEFAULT_CATEGORY_FLAGS,
 			...(this.settings.syncedCategories || {}),
 		};
+		this.settings.fullText = { ...DEFAULT_FULLTEXT, ...(this.settings.fullText || {}) };
 	}
 
 	async saveSettings() {
@@ -228,7 +282,7 @@ export default class ScreviSyncPlugin extends Plugin {
 				// Deduplicate new highlights before processing
 				const uniqueHighlights = this.deduplicateHighlights(highlights);
 				
-				await this.processHighlights(uniqueHighlights);
+				await this.processHighlights(await this.handOffToFullText(uniqueHighlights));
 				
 				// Merge with cache using id-based deduplication
 				const existingIds = new Set(this.highlights.map(h => h.id).filter(Boolean));
@@ -258,6 +312,115 @@ export default class ScreviSyncPlugin extends Plugin {
 			const errorMessage = error instanceof Error ? error.message : String(error);
 			new Notice('Failed to sync highlights: ' + errorMessage);
 			this.updateStatusBar('Sync failed');
+		} finally {
+			this.isSyncing = false;
+		}
+
+		if (this.fullTextActive()) await this.syncFullTextNow(false);
+	}
+
+	/** Whether full-text sync runs on this device: the user's choice here, else desktop only. */
+	fullTextOnThisDevice(): boolean {
+		const saved: unknown = this.app.loadLocalStorage(FULLTEXT_DEVICE_KEY);
+		return typeof saved === 'boolean' ? saved : Platform.isDesktopApp;
+	}
+
+	setFullTextOnThisDevice(on: boolean) {
+		this.app.saveLocalStorage(FULLTEXT_DEVICE_KEY, on);
+	}
+
+	fullTextActive(): boolean {
+		return this.settings.fullText.enabled && this.fullTextOnThisDevice();
+	}
+
+	fullTextFilter(): ArticleFilter {
+		const ft = this.settings.fullText;
+		switch (ft.filterMode) {
+			case 'all': return { mode: 'all' };
+			case 'has_highlights': return { mode: 'has_highlights' };
+			case 'home_status': return { mode: 'home_status', homeStatus: ft.homeStatus };
+			case 'query': return { mode: 'query', query: ft.query };
+			case 'tag': return { mode: 'tag', tag: ft.tag.trim() || DEFAULT_FULLTEXT.tag };
+		}
+	}
+
+	private fullTextStore() {
+		return fileStateStore(this.app, normalizePath(`${this.manifest.dir ?? ''}/${FULLTEXT_STATE_FILE}`));
+	}
+
+	/**
+	 * Highlights of an article whose note the full-text sync manages are drawn
+	 * inside that note's region, not appended below it. Mark those articles for
+	 * a re-render instead (a highlight edit moves no field of the article list)
+	 * and pass the rest on to the usual highlight notes.
+	 */
+	async handOffToFullText(highlights: ScreviHighlight[]): Promise<ScreviHighlight[]> {
+		if (!this.fullTextActive()) return highlights;
+		const store = this.fullTextStore();
+		const state: FullTextState = await store.load();
+		const kept: ScreviHighlight[] = [];
+		let marked = false;
+		for (const h of highlights) {
+			const record = h.article_id ? state.articles[h.article_id] : undefined;
+			if (!record || (record.status !== 'synced' && record.status !== 'edited')) {
+				kept.push(h);
+				continue;
+			}
+			record.fingerprint = '';
+			marked = true;
+		}
+		if (marked) await store.save(state);
+		return kept;
+	}
+
+	async syncFullTextNow(force: boolean): Promise<FullTextReport | null> {
+		if (!this.settings.apiKey) {
+			new Notice('Please set your API key in plugin settings');
+			return null;
+		}
+		if (this.isSyncing) {
+			new Notice('Sync already in progress');
+			return null;
+		}
+		this.isSyncing = true;
+		const clock = { now: () => Date.now(), sleep: (ms: number) => new Promise<void>((r) => window.setTimeout(r, ms)) };
+		try {
+			this.updateStatusBar('Syncing articles…');
+			const ft = this.settings.fullText;
+			const sync = new FullTextSync(
+				new ArticlesClient(obsidianTransport, this.settings.apiKey, clock),
+				obsidianVault(this.app),
+				this.fullTextStore(),
+				obsidianDownload,
+				{
+					baseFolder: normalizePath(this.settings.defaultFolder),
+					filter: this.fullTextFilter(),
+					template: ft.template,
+					downloadAttachments: ft.downloadAttachments,
+					force,
+					today: new Date().toISOString().slice(0, 10),
+					fileName: (t) => this.sanitizeFileName(t),
+					render: (t, ctx) => this.renderTemplate(normalizeTemplate(t), ctx),
+					convert: obsidianConvert,
+				},
+			);
+			const r = await sync.run((done, total) => this.updateStatusBar(`Articles ${done}/${total}`));
+			const parts = [
+				r.created && `${r.created} new`,
+				r.updated && `${r.updated} updated`,
+				r.pending && `${r.pending} still being processed by Screvi`,
+				r.edited && `${r.edited} left alone because you edited the synced part`,
+				r.deleted && `${r.deleted} deleted in Screvi (notes kept)`,
+			].filter(Boolean);
+			new Notice(parts.length ? `Screvi articles: ${parts.join(', ')}.` : 'Screvi articles are up to date.');
+			this.updateStatusBar('Articles up to date');
+			return r;
+		} catch (error) {
+			console.error('Error syncing full-text articles:', error);
+			const message = error instanceof Error ? error.message : String(error);
+			new Notice(`Failed to sync articles: ${message} Progress is saved; the next sync continues from there.`);
+			this.updateStatusBar('Article sync failed');
+			return null;
 		} finally {
 			this.isSyncing = false;
 		}
@@ -799,6 +962,8 @@ class ScreviSyncSettingTab extends PluginSettingTab {
 					}));
 		}
 
+		this.displayFullText(containerEl);
+
 		// Sync Actions
 		new Setting(containerEl)
 			.setName('Actions')
@@ -849,5 +1014,108 @@ class ScreviSyncSettingTab extends PluginSettingTab {
 				cls: 'setting-item-description'
 			});
 		}
+	}
+
+	private displayFullText(containerEl: HTMLElement) {
+		const ft = this.plugin.settings.fullText;
+		const save = async () => { await this.plugin.saveSettings(); };
+
+		new Setting(containerEl).setName('Full-text articles').setHeading();
+
+		new Setting(containerEl)
+			.setName('Sync article text')
+			.setDesc('Also write the full text of saved articles into their notes, with their highlights. Your own writing outside the synced part of a note is never changed.')
+			.addToggle(t => t.setValue(ft.enabled).onChange(async (v) => {
+				ft.enabled = v;
+				await save();
+				this.display();
+			}));
+		if (!ft.enabled) return;
+
+		new Setting(containerEl)
+			.setName('Run on this device')
+			.setDesc('Saved for this device only. Off by default on phones and tablets: when a vault syncs between devices, one device writing article notes avoids conflicting copies.')
+			.addToggle(t => t.setValue(this.plugin.fullTextOnThisDevice()).onChange((v) => {
+				this.plugin.setFullTextOnThisDevice(v);
+			}));
+
+		new Setting(containerEl)
+			.setName('Which articles')
+			.setDesc('Saved articles that get a full-text note.')
+			.addDropdown(d => d
+				.addOptions({
+					tag: 'With a tag',
+					all: 'All saved articles',
+					has_highlights: 'With highlights',
+					home_status: 'In inbox, later or archive',
+					query: 'Custom query',
+				})
+				.setValue(ft.filterMode)
+				.onChange(async (v) => {
+					ft.filterMode = v as FilterMode;
+					await save();
+					this.display();
+				}));
+
+		if (ft.filterMode === 'tag') {
+			new Setting(containerEl)
+				.setName('Tag')
+				.setDesc('Give an article this tag to bring its text into the vault.')
+				.addText(t => t.setPlaceholder(DEFAULT_FULLTEXT.tag).setValue(ft.tag).onChange(async (v) => {
+					ft.tag = v.trim();
+					await save();
+				}));
+		}
+		if (ft.filterMode === 'home_status') {
+			new Setting(containerEl)
+				.setName('Location')
+				.addDropdown(d => d
+					.addOptions({ inbox: 'Inbox', later: 'Later', archive: 'Archive' })
+					.setValue(ft.homeStatus)
+					.onChange(async (v) => {
+						ft.homeStatus = v as HomeStatus;
+						await save();
+					}));
+		}
+		if (ft.filterMode === 'query') {
+			new Setting(containerEl)
+				.setName('Query')
+				.setDesc('Any of: tag, status, home_status, favorite, has_highlights, q, saved_since, saved_before. Example: tag=reading&home_status=later')
+				.addText(t => t.setValue(ft.query).onChange(async (v) => {
+					ft.query = v;
+					await save();
+				}));
+		}
+
+		new Setting(containerEl)
+			.setName('Download attachments')
+			.setDesc('Save article images and PDF files into the attachments folder so notes work offline. Each file is downloaded once.')
+			.addToggle(t => t.setValue(ft.downloadAttachments).onChange(async (v) => {
+				ft.downloadAttachments = v;
+				await save();
+			}));
+
+		new Setting(containerEl)
+			.setName('Article template')
+			.setDesc('Nunjucks. Renders the synced part of each article note. Variables include content, highlights, title, author, tags and summary.')
+			.addTextArea(t => {
+				t.setValue(ft.template).onChange(async (v) => {
+					ft.template = v;
+					await save();
+				});
+				t.inputEl.rows = 12;
+			})
+			.addButton(b => b.setButtonText('Reset').onClick(async () => {
+				ft.template = DEFAULT_ARTICLE_TEMPLATE;
+				await save();
+				this.display();
+			}));
+
+		new Setting(containerEl)
+			.setName('Sync articles now')
+			.addButton(b => b.setButtonText('Sync articles').onClick(async () => {
+				b.setDisabled(true);
+				try { await this.plugin.syncFullTextNow(false); } finally { b.setDisabled(false); }
+			}));
 	}
 }

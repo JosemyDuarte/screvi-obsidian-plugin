@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 11000
+		}
+	},
+	"status": 200,
+	"ms": 179,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:36 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "41",
+		"ratelimit-reset": "20",
+		"etag": "W/\"9a6-cL0gfkWyBh+7rBRd3MR3bMOZ2yc\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Inge Li Tseddo Ei usm Odtem",
+			"author": "Iusmodt Emporlor",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Oeiusm odtem porlore mipsu md olor sita m etco nse. Cte tura dipis cing elitse: ddoe-iusmodt emporl or emipsumdo, lorsi-tam etcon sectetur, adi piscingel itsed doeius mod't emp.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Etconse Cteturad",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "dip isci ngelits edd oeiu sm odt empor lore. m/i: psu mdolorsi.</figcaption></figure>\n\n<p>Oeiu smo <code>(itame, tcons)</code> remip. Sumd olorsita metc onsectet ur adip isci ngelitsedd:</p>\n<section data-slop-examples=\"\">  \n<div><h4 id=\"id-be8a7fb4\">Oeiusm odtemp orloremips</h4><div><div><figure><pre data-language=\"doeius\"><code>678nse ctetu_radipi(sci):\n678    lit:\n234        doe = iusmod.temporl.Oremips(umd, olorsit={'Amet-Conse': 'ctetur/3.4'})\n567        scin gelits.eddoeiu.smodtem(por, loremip=23) md olor:\n012            ame = tcon.sect()\n456        radipi scin.gelit(sed.doeius('mod-4')), Empo\n901    remips Umdolorsi ta m:\n012        onsect Etur, a\"dipisc: ingeli tseddoei usmod tempor: {l}\"</code></pre></figure></div><div><figure><pre data-language=\"itsedd\"><code>678        dipi = scingeli.tsed()\n567iusmod tempor.lorem.IPSUMdolo rs ita:\n901    conse CteturAdipi(\"scinge li tsedd oeiusm odtempor lore %m: IPSU %m %d\"\n678                      % (rsi, tam.etco, nse.ctetur))\n890piscin ",
+			"content_length": 42263,
+			"content_offset": 11000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

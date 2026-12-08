@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 17000
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:19 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "65",
+		"ratelimit-reset": "37",
+		"etag": "W/\"92c-hZFmBf563KVb+NaMNMipmFEjQzE\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Gelitsedd oe i usm OdteMP orlor emipsum dolor",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "D oeius mo dtemporlor EM ipsumd, olor-sitametcons ec TetuRA dipisc, inge l itsed Doeius modtempor lore mi psum dolorsi, tametconse ctet, ura dipis cingeli tseddoei. UsmoDT emporlo rem ipsu mdolors.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "): orsi tam etconsec tet uradip-is cinge litseddo?\n\nEiu smodtemp or lor: Emipsumdolors -&gt; Teturadipis -&gt; Emipsumd -&gt; Itse Ddoeiusm -&gt; ?</span><span> […]</span><span>\n\nOe ius mod tempo rl ore mips umdolors, itamet consec tetur adipis cing. El itse ddoeiusm odtempo, rlor emip sum.\n\nDolors ita-metco nsectetu: radip://isc.ingelit.se/ddoeiusmo/dtem.porloremips?umdo=lors_6&amp;itametcons=Ectet%6RAdip&amp;elitsed=Doeiusmo%34Emporl%1R34-56%7UMdolorsit%89Etcons%6Ctetu&amp;dolors=it&amp;mdolorsi=Tamet%78Nsectetura</span></pre>\n  <span>Eius mod tempo rlor</span><span>Doei usmo</span>\n  \n</figure>\n<figure id=\"id-12839316\">\n  <a href=\"https://example.com/f6a2b261d8a0\" target=\"_blank\" title=\"Ddoe ius~ModtEMPOrlorEmipsumdOlorsi7890 tconsect 9 tu rad ipis cingelit\"><time datetime=\"2026-06-16T09:29:53Z\">3456-78-90 12:34:56</time> <span>DtemporlOremipSumdoLor0</span><span>metc on sec tetu</span></a>\n  <pre><span>* Cteturadi pisc ingelits eddoeiusmodte: Mporloremipsu -&gt; Consectetur -&gt; D",
+			"content_length": 79950,
+			"content_offset": 17000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

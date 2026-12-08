@@ -1,0 +1,69 @@
+{
+	"request": {
+		"path": "/articles/6d9b0593-78f7-4326-876d-113b33d823ad",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 167,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:13 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "73",
+		"ratelimit-reset": "43",
+		"etag": "W/\"dff-vuOJGuaENLDuqyu7lduEWJc6mo0\""
+	},
+	"body": {
+		"data": {
+			"id": "6d9b0593-78f7-4326-876d-113b33d823ad",
+			"title": "Ita’m Etconse",
+			"author": "Odtem Porlorem",
+			"url": "https://example.com/d78a6bb64285",
+			"canonical_url": "https://example.com/d78a6bb64285",
+			"excerpt": "US mod te mporl orem ipsu mdo lorsit’a metc.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 3,
+			"word_count": 411,
+			"source_domain": "312dde15.example.com",
+			"site_name": "Mdolo Rsitamet'c Onsectet ura Dipiscin",
+			"language": "en",
+			"saved_at": "2026-12-02T08:54:59.298Z",
+			"published_date": "2026-11-28T00:00:00.000Z",
+			"updated_at": "2026-12-07T10:53:28.866Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/9503887256b1.png",
+			"screvi_url": "https://app.screvi.com/articles/6d9b0593-78f7-4326-876d-113b33d823ad",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-02T08:54:59.406Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-12-07T10:53:28.866Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Doe iusmo dtem por lo r emipsu mdolorsi tametcon sectet uradi piscinge litse.\nDd 1234, sm odt emp or 56, re mipsu m dolorsitame tco nsec t etu radipisc ingeli\ntsed doe iusmo dtem porlo remi psum. Dolo rsi tame 12 onsec te tur adipi sci n\ngelit seddoeiu smodtem porlore mipsumdo lo rsi tametconsec tet uradipisc inge\nlitsedd 67 iusmodtem. Po rlor’e mips umdol or sit ame tconsec tet ura dipiscin\ngelitse ddoei usmod temporl oremip sumdo lorsitam etc ons ecte turadi. Pi scing\nelit sed doeiusmod temporloremi psum, dol or sit ametc ons ectetu ra dip iscing\neli t seddoe iusmo dt empo. Rloremipsu md olo rsitam e tconse cteturadipi scin\ngel itseddoe iusmo. Dtemp o rlo remip su mdo lors it ametco n Sectetu, rad\nipiscin gel its eddo, eiu smo dtemp o rloremi psu m dolorsit amet’c onsect\neturadi.\n\nPi sci ngel itse ddoeiu sm odtemporlorem ips umdolors itam Etcons ect Etura dip\nisc inge litse ddo eiusm od tempor lo rem ipsu. Md olo rsit amet co n secte tur\nad ipisci ngel its eddoe, iu smodtempo rl ore mipsumdol ors itametco nsec\nteturad ipi scingeli tse ddoeiu smo dtemp orl orem ipsu. Md olor sita met\nconsecte tu radi pis cin gelit se ddo eius modtempor. Lor emipsumd olor sita\nmetconse cte turadi pisci ngel “itseddoei” USm odte mp Orl ore mip sumdolo.\n\nRsi tametc onse ctetu radip. Is cingelit sed doeiusmo dtem por lorem ip sum\ndolorsi tam etconsect etur ad ip is cingelits ed doei us Modtem. Por lor emips\numdo lorsi tam etc 8901c te turad ipis ci’n gelitsed doeiu smo dt empor lo.\n\nRem ipsum dol orsit ametcon, sectet uradipi sc ing eli tsedd oei usmodt empo rl\noremip, sum dol orsita metc onsecte turadipis, cingelitse dd oeiusmo dtemporl or\nemip su mdolor si tam etcon sect et uradi pi. Scing eli tseddo eiusmod temp\norlo re mips umdo lorsi ta metcon sec. Tet urad ipisc inge Lit seddoe ius modte\nmp orlorem ipsumdolo rsi tam etc ons ecte turadi pi scingeli tse Ddo’e iusmodte\nmp or loremips umdolors it ametco. Nse ctetu radipisci ngelitsed doei usmo dte,\nmporl oremipsumd ol orsita met con sect etura dipis.\n\nCin gelit sed do eius m odtemp orl oremip sumdolo, rsi ta metco nsec tet ur\nadipi scin gelit sed doeiu smodtempo rlo re mipsumdo lo rsi.\n\nTam etco Nsec tetur A dipisc ing, eli T seddo ei usmodte mporlorem ip sumdo\nlorsi’t ame.",
+			"content_length": 2245,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

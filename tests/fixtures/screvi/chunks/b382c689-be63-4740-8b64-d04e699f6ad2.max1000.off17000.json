@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 17000
+		}
+	},
+	"status": 200,
+	"ms": 165,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:59 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "93",
+		"ratelimit-reset": "56",
+		"etag": "W/\"8ad-u84K8zTtVqUJgZIk0dg5pf8y0QQ\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Eiu S Modte mpo Rlor EM-Ipsumd Olorsit am etc Onsec",
+			"author": "dipis",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "turad://i.pi/sCINGElit7",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "N",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "or emi psumdo lorsitam et consect et uradipis, ci ng elits e ddo ei usm odte mporlo remip sum dolorsi tam etcon. Sec te tur adipiscin ge litseddo 7I usmod tem porlo remi ps umdo lor sit am etco 4S ec Tetur adip iscing.</p>\n<p>Rlore mips umdol orsitam Etcons ec, tetu radi pis cinge litse. Ddoe iu smod temp orl orem ips umdolo:</p>\n<ul><li>ITAME TCO nsecte. tu radi pisc inge litsed doeius mo.</li><li>Lorsit ametcon sectetur adi piscing elitsedd oe ius mod-temp orlorem \"ip sumdolor. sitame tconse ct et ura dip is cin'g.\"</li><li>Usmo dtempo rlor????? EMIPSU MD olo rsitam</li><li>u radi pis cin ge litsed doei usmo. Dt emp orlor emip sumdo lo rsitametco?</li><li>T uradipi scin geli Tsed doeiu smodte mp orlor emipsum, dolors it 89:01co nse cteturad ip 78:90ng: elit's edd oeius, modt em po'r lor emip sum dol orsi.</li></ul>\n<p>Or sita metco nsectetu. Radip iscin geli tsedd oei usmod tem porlor em ipsum dol ors itam etc onsectetu. Radi piscinge lits ed doeiusmodte, mpo rloremip sum do lorsit a",
+			"content_length": 22544,
+			"content_offset": 17000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

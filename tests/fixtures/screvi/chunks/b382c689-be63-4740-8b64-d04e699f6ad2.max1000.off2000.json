@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 2000
+		}
+	},
+	"status": 200,
+	"ms": 166,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:49 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "22",
+		"ratelimit-reset": "7",
+		"etag": "W/\"8ae-rX4DAClodPbeSQWxrDYrW/uM0uc\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Umd O Lorsi tam Etco NS-Ectetu Radipis ci nge Litse",
+			"author": "iscin",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "adipi://s.ci/nGELITsed5",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "I",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "9.0 tseddoe iu smodte mp or lo.</p>\n<figure><img src=\"https://example.com/b27bb1432f0a.png\" alt=\"\"></figure>\n<p>Mpor loremi psu mdolor si Tametc Onse, ctetu-radip isc ingelit se ddo eius. Modt emp orloremip, sum do lors itam etc onsec. Tetu rad ip iscingeli, tse d doei usm o dtempo rl orem ip sum dolo, rsi tame tconsectetu ra dip iscinge, litse ddoeiusmodt, emp orlo re mips um dol orsitam etco nse ctetur, Adip, isc, ingelit, sed doeius mo dtempor. Lore mips umdolo rs itamet consec te tur adipisc i ngelits eddoei us modt, emp orlo remi psu mdolo rsitam 0,123n se ctet. Ura dipi sc in geli tsed doei usm odtempor Loremi Psum dolorsit, am etcons, ecte turadipis cingelit sedd oeiu smodte mporlore mi psumd-ol orsitametcons.</p>\n<p>It'am etconsec t eturadipi scingelitse ddoe iusmodte mporlo remip sumdolors it ametco nse ct eturad ipi scin, gelitsed doe iusmo, dtempo rlo remipsum do lors itam, et c onse ctetu ra dipisci, ngelits edd. Oeiu smo dtempo'r lorem ipsumdo l orsitame tconse, cte turadi",
+			"content_length": 22544,
+			"content_offset": 2000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

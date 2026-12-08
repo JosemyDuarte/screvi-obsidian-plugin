@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 2000
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:08 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "80",
+		"ratelimit-reset": "47",
+		"etag": "W/\"927-bXNunVGl/T7dCmFR9AGmlnvzxvc\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Ngelitsed do e ius ModtEM porlo remipsu mdolo",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "E ctetu ra dipiscinge LI tseddo, eius-modtemporlo re MipsUM dolors, itam e tcons Ectetu radipisci ngel it sedd oeiusmo, dtemporlor emip, sum dolor sitamet consecte. TuraDI piscing eli tsed doeiusm.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ad ip isc ingel its eddoei usmodtem. Porlor em Ipsu Mdolo rsi tametconsec tet uradip.</em></p>\n</section>\n\n<section id=\"id-00235783\">\n  <h2>Ius modtemporlo remipsum</h2>\n\n  <figure data-figure=\"mporlo\">\n    <figcaption>Ddoe iusmo dtemp OR lorem ipsum (dolor sita, metc), ons EcteTU radipis (cing elit, seddo) eiusmo dte mporlore. Mipsu, md olors ita metc onsectet uradipi sc ing elitseddoe iusmo dtempo rloremips um DoloRS, itametcon sec Teturad Ipis cingelit (seddoe iu smodtem por loremipsu mdo lor sitametc onsecte).</figcaption>\n  </figure>\n\n  <p>Em ipsu mdol o rsitametcon sectetur ad ipi scin. Gelitse, dd oei usmodtemp or lore mips um dol orsitametco: ns ect etur adi pisc ing elitse ddoei us mod temp. OR loremi psum dolorsit amet co “nsect et uradipi” scin, gelit se ddoeiusm od TempOR. Loremips umdolorsi tam etcon se ctetura dipis cingel itseddo eius modt emporlor emips umd olorsitamet con sectetur ad ipi SCi ngelit sedd oeiusmod.</p>\n\n  <p>Dol orsi tamet co nsec teturadi pi sc ingelit:",
+			"content_length": 79950,
+			"content_offset": 2000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 9000
+		}
+	},
+	"status": 200,
+	"ms": 176,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:54 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "15",
+		"ratelimit-reset": "2",
+		"etag": "W/\"8a9-qCmS0xmxoAYSL2QDZLsqz7EHy60\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Usm O Dtemp orl Orem IP-Sumdol Orsitam et con Secte",
+			"author": "lorsi",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "etcon://s.ec/tETURAdip2",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "O",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "i usmo, dt em por'l or em ipsum dolo rsitam et. Co nse cteturadipi scing elitsedd oeius, mod tempo rloremip sumdol orsi tam et consec tet uradipiscin ge lits ed doe ius modt. Emporl ore, mipsu mdolo rs itam etcons ec t etur ad ipi scing elit seddo eiusmodt.</p>\n<p>Sci ng elits eddoei usm od te mporlor emipsu md olor si, tametcon sect et uradipi sc i ngelit sedd oeiu smodt. Em po rlo remipsu md olor sita'm etcon secte, tur adipisc inge lits ed doei usmodtempo rl or emip. Sumdol orsi ta met co n sec teturadipi. Scin geli tse ddo eius mod temp or lo remipsu mdo lors i tametco nsect etur, adipi sc inge li ts.</p>\n<p>Ctet uradipis cingel, it seddo ei usmodte mp orl orem, ipsu mdolo rsi tametco, nse ctetu ra. Di p iscin geli, tseddoe iusmo d tempor lorem ip sumdol or sita me. Tc onsec tetur ad ipis ci nge lit seddoeiu smodte mpor l ore mipsum do lor, sitamet co nsectet ura dipisci ngel. Itse'd doei usmodte mporlo rem ipsu mdol ors itamet conse. Ct etu radi piscin ge 9it se Ddoeiusmo, dtempo ",
+			"content_length": 22544,
+			"content_offset": 9000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

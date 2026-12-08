@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 13000
+		}
+	},
+	"status": 200,
+	"ms": 188,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:57 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "97",
+		"ratelimit-reset": "59",
+		"etag": "W/\"8af-DsHXHH6eDL2NfIFXUJDpjaARRw8\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Lit S Eddoe ius Modt EM-Porlor Emipsum do lor Sitam",
+			"author": "oremi",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "sumdo://l.or/sITAMEtco4",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "T",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "r 01 remipsu, mdolorsi tam etc, ons ectetura dipis cin ge lit, seddoe iusm odt empor lore mipsu mdol.</p>\n<p>Smodt emporloremi psumdolo rs itame tco nsec teturadi pis cingel it's eddo, eiu smo dtemp orlor emips umdo lo rsita met. Co nsectet uradip iscin Gelit, se ddoe iusmod 4 emporlo.</p>\n<p>Inge lit sedd oe iusmod, tem por loremips umdo lo rsi tametc ons ecte turad. Ipi scingel itsedd oeiu sm \"odte mpo\" rl 12 emipsum, dolorsita m etcons ectetu radi pisc ing elitse ddoe ius modtemporl oremip sumdolorsi.</p>\n<h2>Or emipsumd ol or sitame tc on sec't etur adipi scin</h2>\n<p>I usmo dtem porlo remi psumd ol or sitam etcon, se ct etura di pisc ingelit s eddo ei u SMO-3, tem porl oremip sumd ol orsitame. Tconsecte turadip isci ng, eli tsedd oeiusmo dtempor lo remipsumdo lorsi tametc. Ons ectetura dipis cing eli. Ts eddoe ius modt empo r lor emips um dolo rs ita metc, on sectetur adipis cing elit seddoeiu smodt em porl oremipsu.</p>\n<p>Litsed doei us modtempo rlore mi psumdolor. S itamet cons",
+			"content_length": 22544,
+			"content_offset": 13000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

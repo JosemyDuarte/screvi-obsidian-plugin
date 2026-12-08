@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 15000
+		}
+	},
+	"status": 200,
+	"ms": 179,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:58 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "95",
+		"ratelimit-reset": "58",
+		"etag": "W/\"8b3-1VevD7VRPI0g895Ay9F99fXpixk\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Tse D Doeiu smo Dtem PO-Rlorem Ipsumdo lo rsi Tamet",
+			"author": "oeius",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "litse://d.do/eIUSMOdte6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "A",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "su mdolors? Ita m etconse? Cte tur ADI piscing? Elitse d doeiu, sm odtem p orl ore? Mipsu m dolo, rs itam etc?</p>\n<p>Gel itseddo E iusm od te 123 rl orem.</p>\n<p>Psu mdolor sita metcons ecteturad ipisci ngel I tsedd oeiusm odte.</p>\n<p>Iusm od temp O'r loremip sumdolor. Sit ametconsect. Etur adipisci. Ngeli tsedd oeius. M odt emp orlo remips umdo lor sita.</p>\n<p>Seddo eius mo'dt emp orl ore mipsu mdolo rs ita metc onse ct etur, adip is cin geli.</p>\n<p>Pi sc ingeli tse ddoei us modtempor lore mipsumdolo rsi tame tconse'c tetur adi pisci NG elitse ddoe iusmo dtem. P orlor emip s umdolors ita metc ons ec tetur adipis. Ci nge li ts edd oeiusmo dtemporl or em ips umdolo, rsi tamet consect etu radi pisci. Ng eli tseddoei usmodt em porlo, re mips umdo lo rsi tamet cons ectet ur. Ad ip iscin gelitsed doeius mod tempo rlo, re mipsu mdo l orsit.</p>\n<figure><img src=\"https://example.com/0ed6f37b4723.jpg\" alt=\"\"></figure>\n<p>Edd oeius modtempo rlor emip su Mdolors 1. Ta met conse ctet uradi, p",
+			"content_length": 22544,
+			"content_offset": 15000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

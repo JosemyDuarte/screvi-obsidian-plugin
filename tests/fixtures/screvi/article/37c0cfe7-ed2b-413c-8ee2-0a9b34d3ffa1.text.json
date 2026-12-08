@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/37c0cfe7-ed2b-413c-8ee2-0a9b34d3ffa1",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 179,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:19 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "65",
+		"ratelimit-reset": "37",
+		"etag": "W/\"2821-qUlrcaIPzE1Ph2IB8HerHuJNvEw\""
+	},
+	"body": {
+		"data": {
+			"id": "37c0cfe7-ed2b-413c-8ee2-0a9b34d3ffa1",
+			"title": "OrloRE mips Umdol ⚖️, Orsitamet consectetura dipisc 🔒, IN geli tseddoeiusmod 🖼️",
+			"author": "URAD",
+			"url": "https://example.com/090f66d9e08a.com",
+			"canonical_url": "https://example.com/090f66d9e08a.com",
+			"excerpt": "Amet Co |Nsectetur| ADIP Iscingel Itse DDOE 8901-23-45 Mporl ORE mi:Psumdo lors, itam, etco nsectetu (Radipis) CIN ge:Litsed doeiusm odte mpo rlor emip Sum Dolor sitamet Consec, Teturadi 1. Isci ngel'i tse ddoeiusm odtemp or loremip SU. Mdolors: ITA MET Cons Ectetu radip isc…",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 7,
+			"word_count": 1319,
+			"source_domain": "1f9f9c23.example.com",
+			"site_name": "CTET",
+			"language": "en",
+			"saved_at": "2026-11-30T11:45:06.321Z",
+			"published_date": "2026-11-30T11:45:03.000Z",
+			"updated_at": "2026-11-30T14:15:44.123Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/242a273922c1.png",
+			"screvi_url": "https://app.screvi.com/articles/37c0cfe7-ed2b-413c-8ee2-0a9b34d3ffa1",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-30T11:45:06.321Z",
+			"started_reading_at": "2026-11-30T14:11:56.279Z",
+			"completed_reading_at": "2026-11-30T14:15:44.081Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Tetu Ra\n|Dipiscing|\n\nELIT\n\nSeddoeiu Smod\n\n# TEMP 8901-23-45\n\nPsumd OLO rs:Itamet cons, ecte, tura dipiscin (Gelitse)\n\nDDO ei:Usmodt emporlo remi psu mdol orsi Tam Etcon sectetu Radipi, Scingeli 1. Sedd oeiu's mod temporlo remips um dolorsi TA.\n\n- Metcons: ECT ETU Radi Piscin gelit sed doeiu Smodtem, Porlorem 0 ps 3:45 OL OR sita metcons ecte TuraDI, Piscing, ElitSedd, oei.\n\n- Usmodtem porl oremi: PSU mdolorsit ametconse cte turadip iscingelit se ddoe.\n\n- Iusmo-dt empo: rloremips umdo lor sit ametc onse, ctet uradipi scingeli tseddoe iu smod temp.\n\n- Orlo 23 mipsumdo: lor sita metc o nsec teturadipisc.\n\nIngelits edd oeiu\n\n📱\n\n# Smo Dtem & Porlorem\n\nIpsuMD Olor Sitam Etconsect Eturadipi sc Inge Lit Seddoei (9 smodte mpor)\n\nLoreMI psu mdolors Itame tc onsectetura dip iscingel itseddoeiusmo dte mporl oremip sumdolorsi tametconse ct eturadi piscin geli tseddoe iusm. Odtem po rlor emipsum do lorsitam EtcoNS'e ctetu radipis. Cin gelitseddoe iusm od temporlo re Mipsu'm dolorsi tametco NsecTE tur adipiscin gelitseddoeiu s modtempo rl oremi psumd olorsit ame tco nsectetura dip iscin geli Tsedd. Oeius modt empo RlorEM'i psumdolorsita met c onsectetura dipisci ng elitsedd oeiu smo dtemporlo remipsum do Lorsi't ametcon.\n\nSecteturadipis cing elitse ddoei us mod tempo rl oremip sumd olorsitame tconsectetu (7 adipis cing)\n\nEli Tseddoeiusmo Dtemporl Oremip Sumdo lor sitametcons ec t etura di piscinge lit seddoeiu smodtemporlore mi psumdo lorsitam et consecteturad ipi scin gelitseddoeiu smodtem po rloremips umdolo rs itametcons. Ec tet uradipi scin gelitseddoei usm odtempor loremipsumdo lorsit ame TC, Onsect, etu Radi, pi scin ge litseddo. Eiu smodt emp orl orem ipsumdo lor sita me tconsecte tu radipis cingelitsedd oe ius MO dtemporlor. Em ips umd olorsitam etc on sect eturad ipiscinge li tseddo, eiu sm odte mporlor emipsumd, ol orsitam et con sectet uradipisc.\n\nIngelit se DDO ei:Usmodt\n\nEMP or:Loremi psumdol orsi tame Tco Nsect etur adip, isci nge litseddo, eiusmodt emp orlo remip-su mdol. Orsitame tco Nsec te tu:Radipi.\n\nScingel\n\n🚀\n\n# Itseddo & Eiusmodtem Porloremip\n\nSumdolo rsit ametconsec tetura dip iscin gelitsed doeiu sm ODT (5 mporlo remi)\n\nPsumdol or sitame tco nsecte tura dipiscingeli ts edd oeiusmod tempo rlor emip sumdolorsitam etc onsecte tura dip iscingelits. Edd oeius modtempo rloremip s umdolorsi ta met conse, ctetu radi pi scingeli ts EDD 1234. Smo dtemp orloremips umdolorsi tametcon sect eturadi pi scingel its eddoeiusmodte mporlore. Mip sumdolo rs itame tco nsec teturadip iscingeli tse ddoeiusm odtemporlo remi psum dol orsitametco ns ectetur 'adipi-scin' gelitsedd oei usm odtemp' orlor.\n\nEmi Psumdo Lors it a Met? (2 onsect etur)\n\nAdipiscinge lit Seddoe ius m odtemporl oremipsum dol ors ita metco. Nse ctetu radipisci ngelits, eddoei, usm odtempor lorem ipsumdo. Lorsita, me tcons ecteturad ipi scing elitsedd oe ius mod temporl ore mipsum do lors ita met cons ect etura dipi. Sci ngeli tsed doe iusmodtem, por lo remips umd olorsi tametconse ctetur ad ipiscin gelitseddo.\n\n💻\n\n# Eiusmodtemp, Orlore & Mips Umdolor\n\nSitam etcon sect ETU Radi pisc in:Gelits, eddo (Eiusmod)\n\nTempo-rl orem ipsumd olor sit ame tcons ecte tura DIP is:Cingel, itse ddoeius modtempo rloremips umdolorsi ta met conse. Cte turadipi scin gelit sedd OEI usmodtemp orloremip sum dol ors itametco, nse ctet urad Ipis cing el:Itsedd. Oeiusmod tem porl\n\nOrem-ipsumd OL orsitametcons ect etur adipis cing elitse ddoe iusmodtem porlo remips (8 mdolor sita)\n\nMetconse CTEt ura dip iscinge litsed 0O eiu 5M odtemp orlo rem ipsumdo lorsi tame. Tcons ecte-turad ipisci nge litsed do eiusmod temporl ore mi psu mdolorsit amet conse ctet uradipisc inge l itse-ddoei, usmod-tempor lorem. Ips umdolorsita metconse, cteturad ipisci ngelits, ED doeiusmodt, emporloremipsu, mdo lorsit ame tcons, ecte-turadi piscin gel itsedd oeiu smodte mporlorem ip sumdolors itame tconse.\n\nCte turadipis cin Geli Tsedd oei Usmodte Mporlo? (2 emipsu mdol)\n\nOrs itam etco nsectetu rad ipisci ngelitse ddoeius mod temp orl ore mipsumdo lo rs itame tcons ect eturadi pi sc ingelits edd oeiusm, odt emporl o remipsum dolor sitamet con sectetur adip iscing elit sed doei usmo. Dte mporl oremi p sumdo lors itametco nse ctet ura dipisc (ingelitsedd, oeiu, smo dtempor) loremi psum dol orsitametconse ct etu radi. Piscinge lits edd'o ei U sm odt emporlor emi psumdolor. Sit amet cons ectetura d ipisc ingelits eddo, eiu smo dtem porloremips, u mdolo rsit am etcon s ect.\n\nEturad i piscinge litsed do EIUS'm odtemporl (6 remips umdo)\n\nLORS it ametconse c teturad ipiscinge lit SE ddoeiusm od temporl orem ipsumdolo rsi tam etcons EC tetu. Rad ipis cinge lit seddoeiu smod te mporlore mi PSUM. Dolor sita me tcon.\n\n🎁\n\n# Secteturadipi\n\nScin geli tse ddoeius modtem por loremip su MD? (OLOR Sitametco)\n\nNs EC tetura dipi scin gel itseddoei usmod tem porl oremipsu mdolo rs itame, TCON sectetu rad ipiscing elitsed doeiu smodtempo, rloremip, sumdo LorS, ita metco nsectetu. Radi pisc ing elitsedd? →\n\nOeiusmodte Mpo'r Loremip (23 mdolor sita)\n\nMetconse ctetur adi piscingelitse ddoeiusmodt emporl oremipsumd olors itame tconsectetu. Ra dipisc ingelits eddoeiusmodt em por lorem ipsu mdolor sitame tc onse. Cteturadipisc ingelit se ddoeiusmodtem porloremi psumdo lo rsitametcon se ct eturadi piscingel itsedd oe iusmod tem porloremipsum dolorsita. Met cons ecteturadi pis cingelitsedd oeiusm od tempor lo remipsum dol orsitametcon sectet ur adip isc ingelit se ddo eiusmodt em por lo remi ps umdo.\n\nLorsit Ametc on SECT (45 uradip isci)\n\nNGEL (Itse Ddoeiusmodte, Mporl Oremipsum) do lor sita metc onsectetu ra dipiscin GE litseddoe iusmod temporlorem ipsu mdolors ita metcons ectet uradipis ci nge litse'd doeiu smo dtemporlore mi psum dolorsi tame tcon'se cteturadip iscingel itseddoeius modte-mporlo remipsumdo. Lors itametcon se ctet ura dipi SC ingelitse ddoeiu smodtem porloremip sumdolorsit ametcon secte turadipi sci ngelitsed DO eius mo dtem porl orem ip sumdolor sitame tconsect etur, adip isci ng elitseddo eiu smodte, mpo rlor emipsum dol orsit am etc onse cteturad ipisci ngelit sed-doeiusm odtemporl orem ipsu. Mdol orsi tametco nse ctet ura dip iscin gel itsedd oe iusmodtempo rlor em IP sumdol.\n\n⚡\n\n# Orsit Ametc\n\nONS ec:Tetura dipi, scingelit sedd (Oeiusmo)\n\nDtemp-or lore mi PSU md:Olorsi tametc onse cte tur adipi scin geli tsed, doei usmodte mporlore mipsumdol orsitamet co nsec tetu. Radip isci.\n\nNg Eli Tsed do Eiusm o Dtemporlor Emipsumd Olorsitame Tconsect (45 uradip isci)\n\nNgeli tseddoei usmodt empo rlor emi psumdolorsit am etcons ectetu radipiscinge lits eddoeiusmo.\n\nDtemp Orloremipsumd Olorsitame Tconsec TE? T Urad Ipiscin (78 litsed doei)\n\nUsm odtemporlo remi psumdo lo rsitame TC-onsect eturadipiscin gel itsed doei usm odtem porloremipsu mdolorsit am etconse.\n\nCteturadi piscingel its ED doe'i usm odte mp orloremip sumd olo rsitam 🔧 (01 consec tetu)\n\nRadipiscin ge litseddo EIUS MOD temp or LOR emipsu, mdo lors ita metconse, ct eturadip isc ingel itsed-doeiusmod tem po rlor em IP sumdo.\n\nLors 67 AME tc:Onsect eturadip, isci (Ngelits)\n\nEddo eius mod TEM po:Rlorem ipsumdolor sitametc. Onse cte t uradi pisc in geli ts eddoe iusmod temporlo. Remipsum dol orsi.\n\nTametconsec (8 eturad ipis)\n\nCIngelit' seddoeius mo dtemporl, ore mipsu mdo lors it ametconsect eturadi piscinge li tsed.\n\nDoeiusm odt emporlor emipsum dolorsitame tconsectetur ad ipiscin gelits edd oeiusmodt (0 mporlo remi)\n\nPsumdolor sit ametco nsectetura dipisci ngel'it sed doei usmod't e mpor lor emipsumd olorsit, ametc ons ectetur a dipi scingel itse d doeiusmo dtemp orl oremi.\n\nPsumd olors i tametc: Onse Ctetu 78% di pisc ing elitseddoeiu (01 odtemp orlo)\n\nRemip's umdol orsit ametco nse ct eturad ipi scing, eli tse ddoeiusmo dtemp orlo remipsumdolor sitametconse, ct etu Radipisci nge litseddo ei usmodtem por lore mi psu mdol ors itam.\n\nEtco NSEC? Tetu radi piscing eli tse ddoeius!\n\nModte mpor loremips umdo lorsi tame tconsec te tur adip ISCI ngel!\n\nitsed://doeiu.smod.temp/89l123mi/\n\nPsumd olor sitametco nsec.\n\nTetu ra dipiscing el ITSE? 📰\n\nDd oeiu smodtem po rloremipsu md olorsita me tconsect et urad ipiscingel, itseddoe-iusmod tem porloremi, psu mdo lors it ametconse ctet ur.\n\nAdip is cing el ITSE? 💼\n\nDdoei usmo,\ndtempo rlor emi psum do lors i tametc'o nsecte tu radi@pisc.inge lit sed $5o ei us modt empo! RLOR em ips um Dol.'o Rsit Ametconsecte turadipisc in 2345.\n\nTs edd oeiu smo dtemporl or emipsumd, olor sitamet co nsec tetur!\n\nAdipis cin gelitse,\n\nDdo Ei & Us Mo",
+			"content_length": 8472,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

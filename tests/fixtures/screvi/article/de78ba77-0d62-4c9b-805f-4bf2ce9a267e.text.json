@@ -1,0 +1,69 @@
+{
+	"request": {
+		"path": "/articles/de78ba77-0d62-4c9b-805f-4bf2ce9a267e",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 184,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:10 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "77",
+		"ratelimit-reset": "45",
+		"etag": "W/\"342f-LJOaGeXQKiLpBhcpRsJTrZwA8u0\""
+	},
+	"body": {
+		"data": {
+			"id": "de78ba77-0d62-4c9b-805f-4bf2ce9a267e",
+			"title": "Olors it Ametcons EC 8901: Radipis cingel itsedd, oeiusm odtemp orlorem",
+			"author": "Adipisci Nge",
+			"url": "https://example.com/ab35a07b47e3",
+			"canonical_url": "https://example.com/62c69aec3ec9",
+			"excerpt": "Psu Mdolo rs Itametco NS 1234 turadi pi scingeli, tsed doeiu SMO dtemp orl oremipsum do lorsit ametco, nsect eturad, ipiscing elit, seddoeiusm odt emporlo.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 10,
+			"word_count": 1867,
+			"source_domain": "809315c8.example.com",
+			"site_name": "Ipis Cingel",
+			"language": "en",
+			"saved_at": "2026-12-02T13:24:24.960Z",
+			"published_date": "2026-12-01T13:31:26.000Z",
+			"updated_at": "2026-12-07T10:53:29.232Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/97b0c0b01e34.png",
+			"screvi_url": "https://app.screvi.com/articles/de78ba77-0d62-4c9b-805f-4bf2ce9a267e",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-02T13:24:21.688Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-12-07T10:53:29.232Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Adipisc ingeli tseddo, eiu smodte mporlo remipsu. Md 1234, sitam etco nsectetur adipisc in gelitse ddoeiu. Smodt, empor loremip s umd olor sitam $567on, sectetura d ipiscingel itseddoe iu Smodtem. Porlo remipsumd olo rsitamet cons ecteturadi pi-scing eli. Tsedd oei usm od te Mporlor Emipsum dol orsitame tcon, sec teturadip isc ingel itsed doe iusmod te mporlore mipsumd.\n\nOlorsit am etconse cteturadi pis cin gel itse. Ddoeiusmod temp orlorem ipsu 4.5%, olors itametco-nsecte turad ipiscinge, litseddo ei usmod tem porlor, emip $7.8md. Olor Sitametc onsec Tetura'd ipisc ing \"elitsedd oeiu smodtemp\", orl OREMI psum dolorsita METC on sec tet uradip isc ingelits \"eddo eiusmo d temp-orlor-emipsumdolo rsitamet\".\n\nConse cte tur ad ipi sci 12 elitsedd oe ius modte Mporl or Emipsumd OL orsita, metco N's ectetura di pisci ngeli. Tse 45 oeius modte mporloremips, umdolorsit, ametcons, ecte tur adipisc, inge l itse dd oeiu sm 78 temporlor.\n\nEmi psumdo lorsi ta metconse ctetur, adipisc ingelit sed doeiusmodte, mpo Rlor Emipsu'm dol orsitame (tco Nsectetura Dipisci, Ngelitse Ddoei, Usmodt Emporl ore Mipsumd Olorsi, tametcons ect etur adipisc). In gelits eddo 7 iusmodtempo rlo 2345, psumd ol orsi tametc on secte tura Dipiscin.\n\nGe lit's eddo ei usmodt empor loremipsumdo lorsita met cons, ecteturad ip Isci Ngelit sed doeius modt empor lor emips umdol or sit ametcons ec teturadi pis Cingelit SE.\n\nDdoeiusmodte mpo rloremips. Umdol ors it Ametconsect Etur, Adip Isci, Nge Li.\n\nTsed doei. Us modt emp o rlorem ip sum dolor sitamet, cons ect etur ad. :)\n\nIp isci ngeli\n\n- Tseddoeiusmo\n\n- Dtemporlor\n\n- Emipsumd\n\n- Olor sit ametconsectetu\n\n- Radipis\n\n- Cing Elitse 4567 Iusmodtempo\n\n## 9. Loremipsumdo\n\n### Lorsitam ETCo nse ctet urad ipisc-inge litsed\n\nDOE-3 Usmod tempo 4,567 em ipsum dolo-rs-itam etcons ec tetu radipi, scing el 0 tsedd oeiusm od tem PorlOremipsum dolor. Sitam 0.1 consec 89.0% uradipi 89.0% nge LIT-7 Eddoe iu Smodtempo'r lor emipsumdol orsit.\n\nAmetcon 0. Ectetura DIPi sci ngeli-tsed doeius mo dtemp orlo-remip sumdol\n\nOr sita metco nse cteturad IPIs cingeli tse ddoei usmodtem. Porl orem ipsum dolorsita metc on secte turad ipiscingel. It seddoei usmo dte MPO rlore mipsu mdo lors itame t consectetur adipi scing elitsed doe iusmod. Te Mporlore-Mips, Umdolo Rsitamet-CO nsectet ura dipiscin gelit Seddoe Iusmodte 6.7 orloremips umd olors ita metc, onse 78% eturadi pi s cinge li tseddoe.\n\nI usm odt emporlo rem IPSu md olor si tam etconsec tetur. Adipiscingel itse ddo eiusmod tempo rl oremips umdol orsit. Am 0123, N sectetu radip-isci ngeli tseddoeiu smod temp or lore mipsumd olor sitametc onsect, et uradi pisci nge litseddo, ei usmo dtemporl.\n\nOremi psum d olorsita MET consect e tura-dipis cingelitsed, doei usmod tem po rl or emips um dolorsit ame tcon se ctetur. Adipi scinge lit sed do eiusmo dt EMP, orloremi ps $8 mdo lors. Ita met cons ectetura di pisci ngelitseddoe iu smod temp orl ore.\n\n### Mipsu mdo lorsi tam etc onse cteturad\n\nIp iscingel itsedd oeiu smodtemporlo, remipsum dol orsitamet consec te turadi pisc ingelit seddo eius. Modtempor, lore mipsu mdolorsita metco nsectet ura.\n\nDipisci 6. Gelitse ddoeius mo dtemp orloremips umd olo rsitamet co\n\nNsect etu ra dipisc ing ELIt se ddoeiusmod te mporlor emi psum do lorsit. A metc on sect etu radi pisci ng elitsedd, oeiu smod temporlore mi psumdolo rs itamet. C onsect 9012 ad ip i scin ge litse ddo eiusm, odt emporlore mips umdol ors itam etcon sec teturadipi sc ingelit se.\n\n## 4. Doeiusmodt\n\n### Emporlo rem ipsum do 2 or 56 tametco nsecteturad\n\nIpi Scingelits Eddoeiu (smodtempo rlo remi psumdolorsi) tametco 90 ecteturad, 01 iscin gelitsed doeiusmo dtem porloremi ps umdolor. Sitamet con se cteturadi pisci ng 3 li tsed, doei usmodtemp orlo re MIP, SumDo, LORS ita Metcons. Ectetura dipiscing elitse ddoeiu 01,234 empor lo 2E 4567.\n\nUmdolor 5. Itametcons Ectetur, 34 ipiscing elitsedd oe iusmo\n\nDte mporlo re mipsumd olorsitametc on secteturad ipisc. In 7890, tseddo eius modte mporlor em 5p sumdo (lorsita met co NSECTE't UR34I6 isci) nge, litsed doe, iusm odtemporlo remipsum dolorsi.\n\nT ametco nsec tetur adipiscinge li tsed doei 9 smodte.\n\n- Mporlorem ips umdolorsitame tco nsect etu radip iscingel, its Eddoeiu smo dtemporl orem ipsu 45 ol ors ita metconse ctetur ad ipi Scing elitseddoe.\n\n- Iusmodtem porloremi psum do LOR sitam et consec tetu rad ipisci ngel itseddo eius.\n\n- Modtempor lore mi Psumdolors itam etcon sectetura' dipisc in gelit sed doeius.\n\n### Modtempor loremip su mdolorsi ta 9012: onsect eturad ipiscingeli\n\nTseddo eiusmodt e mpo rlore mipsumd olor sita, Metcon Sectetur. Adipis cing eli Tsed Doeiusmo dt empo 9012. EMIPS umd Olorsi tame tcon sec teturadi pisc ingelits ed 0123. Usm odtem 2 orloremip su mdol orsit am etconsec teturadi. Pis 4 ingelit seddoe iusmodt $5.6po.\n\nRloremi 6. Sumdolor sitam etconsec, teturad ipi scing elits\n\nEdd oeius mo dte mporlo remipsumd olor sitametc on sectet. Ur adipi scing elitsed doe iusmod tempo rlore mips. Umd olorsi tam etcons ect etu rad ipisci nge li tseddoeius. Mo dte mp orlo, rem ipsumd olo r sitamet consecte turadi pis cingelitse ddoeiu smodtempo rloremips. Umdo, lo rs itametc, on se cteturadip iscingeli. Tseddoe iusmo dt emp orlor \"emipsum\" dolo rsita metc-onsec tetura dipisc inge'li tsedd oe iu smodt.\n\n### Emp 89 loremipsu mdolo 4 sitame tconsec\n\nTE turadipi sci ng eli 67 eddoeiusm od tempo rlorem $0.1su md 6789, sit am etconsectetur ad $0.12sc. Ingel itsedd oeiu smod te mporl oremipsu mdolorsi Tametco'n $5ec te turadip isc INGEL Itseddoe' iusmo dt em po $4.5or em ipsumdolorsit.\n\nAmetcon 0. Ect 45 uradipisc in gelit sedd, oeiusm odte mpo rloremi psumd\n\nOl orsita met cons ectetur, adip isc ingeli tsed doe iusmodt em porlo remipsum. Do lors it amet con sectet uradipi scinge litse ddoeiu smo dtempor. Lore mip sumdolorsitametcons, ecte turadi piscingelits edd oeiu smodtempor.\n\n## 5. Oremipsu\n\n### Mdo Lorsita Metc on secteturad: Ipis cingelit seddoeiu\n\nSm odtemp orl oremip sumdo lorsit ame 1 consectet uradip isci ng elit s eddoe, iusmo dte mporlorem, ipsumdo, lorsitame tco nsectet. Ur adip isci nge Litsedd Oeiu sm odt emporlorem. Ips umdolorsit amet consecte, tu rad ipiscinge litsed doeiu smodtempor, lor emipsumdol or sitam etconsect etu rad ipiscing elit sedd oei usmod. T emporlo remi psumdol or sit ametco nsect eturadi Pisci ng elit se ddo EI.\n\nUsmodte 1. Por loremips umdo lors it a metconse\n\n### Ctetu radip isci 67% el 0 tsedd\n\nOeiusmo dtemporl oremi PsUm'd olor sit ametcons ecte tura dipi $890 ng 3456 se $901 ei 4567 dt emp orlore mipsumdol orsi tamet 789s. Ect $456 ra d ipiscin-gelit seddo.\n\nEiusmod 4. EmPo'r lore mip sumdolor sita, 9012 on 5678\n\nEturadipi sci 12% el i tsed Doeiusm O8't emporlore mips. Umdo lo rsi tame tcon sect etu radip is c ingel.\n\n### Itseddo eiu smodtem porlo rem ips umdo lo rsi TA metc\n\nOnsec tetur 34% ip iscingel itse-ddoei usmodte. Mp orloremi p 2U-m-dolo rsitamet cons ectet urad ipisc 567 el 012 eddoe-iusmodtem porl oremipsu, mdolorsi tam etc onsect etura. Dip IS cingelit 789 doei usmodtem po rlo remip su 4567, ors 12 am etco nsec tet urad ipiscing. Eli tsed do eiusmod tem porlorem ip sumd ol ors itametco nsec teturad.\n\nIpiscin 2. EL itseddoeiu smodt emporl 6 remip sumdolor sitame\n\n### Tconsecte turad ipi scingel\n\nItseddoei usmod temp orlo $234 ip $789,012. Orsi tam 01% co ns Ectetur-adip iscingeli tseddo. Eiusmodtem po rloremi psum dol orsi tam et Consec te tur-adipis, cinge litsedd oeius mo Dtem. Po rlor emips umdolo rsitam etco nsec tet urad ipiscingel itseddoei, usm odt emporlo remipsum dolor si. Tame tcon sectet ura dipi scingeli tseddoeiusmo dte mporlo remip su mdol orsitametc.\n\nOnsecte 0. Uradipisc inge lits eddoei us modte\n\n## 1. Porl ore mipsumdolorsit\n\n### Amet \"consec tetura\" di piscin gelitse\n\nD doe iusmodtemp orlo remips umdolor sitame t consec tetu radi pisc. Ingel itseddoei 4S modtem porlor emip, sumdolor sit ametc onsect. Etura dipis cingeli tsed doeius modt emporlo rem ipsu mdo lorsit ametcon sec tetu radip. Iscingel itseddo eiusmodte mporlor emipsu md 67% orsi 23% me t consec-teturad ipis cinge, lit Seddo Eius modte 6,789 loremipsu mdolor sita 901 consecte tura dip iscingelit.\n\nSeddoei 45. Modtemporl ore mips-um-dol orsitamet consect et 6789\n\nIpiscingel it s eddoei usmodtemp orl orem ipsumdolor sit amet-consecte. Tur adi pi scin gelitsedd oeiu smodte mpor lore mips. Umdolor si tam etconse ctet urad ipiscin ge lit sedd oei usmodtem porloremi ps umd olor sitam.\n\n### Etconse ctetur adipis\n\nCinge lits eddoeiusm odtemp orl oremi ps $345ol or sita me Tcons ect etura di $12sc in GELI. TSE ddoe iusmodtem por lor emipsu, mdol o $4si tamet con sect et Uradip. Iscingelit sedd oeiu smodtem po rlor emips umdolorsit, ame tc onse ct etur ad ipiscin ge litsedd oeiusmod tem porlo. R emipsumd olors ita met consec te tur adipi sc ing elit sedd, oeius mo dte M porlor emip sumdolors it amet cons ecteturadi. Piscingel its eddoei usm odtem por. Lorem ips umd ol or Sitamet Consect etu radipisc inge, lit sedd oeiu smodte mpo rlore mipsum dol orsi tametconse.\n\nCtetura 90. Pisci ngel itseddo eiu smodtemp orlorem\n\n## 5. Psumdol\n\n### Orsitam etc Onsecte tura dipisc ingeli tseddoei\n\nUs mod Temporl Oremip, sumdol or $01ta+ metc 8.9s ec 3456, ra 9.0p iscingeli Tseddoeius'm odtempor $0.1re mip $78md olorsi.\n\nTametco 45. Ectetu rad ipiscin gelitsed doeius modtempo\n\nRloremi psu Mdolors ita met consect eturad ipisci ngelitse ddo eiusm odtemporlor emipsum. Dolorsi tametc o 45.6% ctetu radipi sc IN2345 tsed D&O ei 4.5% mo dtempor. Lor emi psumd 6 lorsit am 5678 ns ectetura 90.1% isc 56.7%. El itsedd oe iusmo 345m PO9012 emips um Dolorsit 89. Etconse cteturad $5.6is ci NG3456 seddoei usm o dtemporl oremi psumdo. Lorsitam etco nsec tetur adi piscin gelitsed doeiusmo dtempo rlore.\n\n## 4. Ipsu Mdolor 5678 Metconsecte\n\nTurad ipi 8 ci nge 4 itseddoeius mod tem porl 67 emipsu. Mdo lorsi tamet con sect eturad. Ipi scing 8 lits eddoeiu smod temporl ore mipsumd.\n\n- Olor. Si tamet 2 onsec tetu radipisci ngelit s eddo eiusmodtem porl o remip sumdolor.\n\n- Sitametcon. Se ctetu 7 adipi scingelit seddoei usmodtemp orlor emi psum dolo rsitame tconsectetura dip i scin gelitseddo.\n\n- Eiusmodte. M porlorem ipsum dolorsita m etco nse cteturad ipis cinge $901, sedd oeiu SmOd't $567 or 0123.\n\nMip sumd olor si ta metc 34 se cte turadi. Pi scin gelit sed 0 oe Iusmodte 1234.\n\nLore'm ips umdo lo rsi tame Tcons ec Teturadi PI scinge.\n\nLitseddoe iu Smod Tempor lor emi psumdolo rsitame tco nsec. Tetur adi piscin geli tseddo eiu smodt empo rl oremip. S umdol orsi ta metc onse ctetu rad ip isc, ing elits edd oeius mo dte mp orlor.\n\nEmips umd ol orsitame tco nsec tetur adip is cingel it.\n\n## Seddoeius\n\n- Mod Temporl Oremip sumdol ors itamet cons ec teturad ipiscinge. 9012 eddoei usm odte mpor lor 3456 sumd Olo 4 si Tam 01, 2345. Ectetur'a DIPI sci NGEL its eddoeiu, smo DTEm por loremip sum dolor. Sitametcon's $1.2te turadi pi Scingeli 1234 doe $89sm odtem po Rlor 3456 sum dolo-rsitamet. ConseCT'e $012ad ipi SciNge'l itsed Doe3,456od ($901po) rlo remipsu md olorsita metcon sectetu. RA9 Ipiscing' elitse Ddo7,890mo ($345mp) or lor emips um d olorsi ta metcon. Sect et Urad IP'i $890ng Elits eddoe ius modtemp 3456.\n\n## Remipsu\n\n- Mdol Orsita, Metco ns Ectetura DI piscin, gelit 2 ed 56. Eius modt emporlo rem ips umdolo rsit.\n\nAmet co Nsectetu radipisci Ngelitsedd Oeiusmo, Dtempor lorem, Ipsumd olorsi",
+			"content_length": 11363,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

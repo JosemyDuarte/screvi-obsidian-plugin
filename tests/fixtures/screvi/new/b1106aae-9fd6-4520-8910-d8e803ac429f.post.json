@@ -1,0 +1,27 @@
+{
+	"request": {
+		"path": "/articles",
+		"params": {}
+	},
+	"status": 201,
+	"ms": 570,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:22:50 GMT",
+		"etag": "W/\"a3-IeoJ5qpBVnmyX6DyIzzTduabxj4\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "99",
+		"ratelimit-reset": "60"
+	},
+	"body": {
+		"data": {
+			"id": "b1106aae-9fd6-4520-8910-d8e803ac429f",
+			"url": "https://example.com/739a325bf57d.03762",
+			"parse_state": "queued",
+			"duplicate": false,
+			"tags": [],
+			"kind": "article"
+		}
+	}
+}

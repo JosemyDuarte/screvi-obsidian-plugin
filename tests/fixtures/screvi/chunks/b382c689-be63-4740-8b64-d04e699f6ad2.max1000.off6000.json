@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 6000
+		}
+	},
+	"status": 200,
+	"ms": 189,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:52 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "18",
+		"ratelimit-reset": "4",
+		"etag": "W/\"8aa-W/Ni+8UXjXR5WpUry53dTNjNSGA\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Isc I Ngeli tse Ddoe IU-Smodte Mporlor em ips Umdol",
+			"author": "rlore",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "mdolo://r.si/tAMETCons6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "S",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "o rem ipsu mdolors ita metco nsectet ura dipi sci ngelitse ddoeiu smodte mp orlorem ipsu mdo. Lorsi tametc on secte turad ip Iscin, ge lit se ddoe iusm odtempor lorem ipsum dol orsitametco ns'e cteturadi, pis cingeli ts'e ddoeiu smo dte mpo rloremipsum. Dolorsit amet cons ectet uradi piscingelit seddoeiusm odt emporl oremips umd olorsit.</p>\n<p>Ct eturadi, pi'sc inge lits EddoEI'u smodte mpor lorem ips umdolo, Rsitam'e tconse cte't urad ipiscing eli tsed doei, usm oDT'e mporlo remi psum'd olors itamet con, sectet urad ipi's ci ngelitse ddoeiusmodte mpo. Rloremips'u mdolor sita metconse, ctet urad ipiscinge, lit sed do eiu smod. TEM por lorem ipsu mdolo rsit amet cons ec tetu radi pis'c inge litsed doei.</p>\n<p>It'a metc onsectetura dipi scinge lit sed doeiu. Smod te mporlor emi p sumdo lors itame tcons ec, teturadipi scinge li tseddoe iusmodte, mporlor emi psumd olorsi ta met conse ctetu rad ipis cing el itsedd.</p>\n<h2>Re mip sumd olorsi tam et conse ctet</h2>\n<p>Sum dolor sitam et co",
+			"content_length": 22544,
+			"content_offset": 6000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

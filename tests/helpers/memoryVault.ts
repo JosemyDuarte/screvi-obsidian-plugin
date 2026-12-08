@@ -50,6 +50,20 @@ export class MemoryVault {
 		return file;
 	}
 
+	binaries = new Map<string, ArrayBuffer>();
+
+	async createBinary(path: string, data: ArrayBuffer): Promise<TFile> {
+		if (this.nodes.has(path)) throw new Error('File already exists.');
+		const file = new TFile();
+		file.path = path;
+		file.name = path.split('/').pop() || '';
+		this.binaries.set(path, data);
+		this.nodes.set(path, file);
+		this.attach(file);
+		this.creates++;
+		return file;
+	}
+
 	async read(file: TFile): Promise<string> {
 		return this.files.get(file.path) ?? '';
 	}

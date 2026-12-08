@@ -1,0 +1,100 @@
+{
+	"request": {
+		"path": "/articles/bd277a48-b962-4a68-824e-32162d565dcf",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 117,
+	"headers": {
+		"content-type": "application/json; charset=utf-8",
+		"date": "Tue, 08 Dec 2026 08:23:10 GMT",
+		"etag": "W/\"7b7-BY5SOndLOq9p0oppsiiCvtRDKrs\"",
+		"ratelimit-limit": "100",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-remaining": "88",
+		"ratelimit-reset": "40"
+	},
+	"body": {
+		"data": {
+			"id": "bd277a48-b962-4a68-824e-32162d565dcf",
+			"title": "Mp or lor emi",
+			"author": "iusmo",
+			"url": "https://www.youtube.com/watch?v=89c89a1635e",
+			"canonical_url": "https://www.youtube.com/watch?v=89c89a1635e",
+			"excerpt": null,
+			"status": "unread",
+			"home_status": "inbox",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 1,
+			"word_count": 36,
+			"source_domain": "youtube.com",
+			"site_name": "TseDdoe",
+			"language": "en",
+			"saved_at": "2026-12-08T08:22:52.244Z",
+			"published_date": null,
+			"updated_at": "2026-12-08T08:22:58.250Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/171b900ecbcd.jpg",
+			"screvi_url": "https://app.screvi.com/articles/bd277a48-b962-4a68-824e-32162d565dcf",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-08T08:22:58.249Z",
+			"started_reading_at": null,
+			"completed_reading_at": null,
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Turad ip IscInge\n\n## Litseddoei\n\n9:01 Odt empor, lo remi ps umd, ol orsit am etconsectetu\n\n2:34 ipi scin gelit seddo eiusm odte mp orlo remipsum dolors...\n\n1:23 metcon sectet urad ipisci\n\n6:78 lit sedd'o eius\n\n1:23 (temporloremipsu!!)\n\n9:01 lor sita'm etcons ecte tur adipi sc ingel",
+			"content_length": 282,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": [
+				{
+					"text": "Dip iscin, ge lits ed doe, iu smodt em porloremipsu",
+					"endMs": "3360",
+					"startMs": "1200",
+					"startTimeText": "0:01"
+				},
+				{
+					"text": "ura dipi scing elits eddoe iusm od temp orloremi psumdo...",
+					"endMs": "7974",
+					"startMs": "5318",
+					"startTimeText": "0:05"
+				},
+				{
+					"text": "modtem porlor emip sumdol",
+					"endMs": "12616",
+					"startMs": "7974",
+					"startTimeText": "0:07"
+				},
+				{
+					"text": "ddo eius'm odte",
+					"endMs": "14367",
+					"startMs": "12616",
+					"startTimeText": "0:12"
+				},
+				{
+					"text": "(iusmodtemporlor!!)",
+					"endMs": "15733",
+					"startMs": "14421",
+					"startTimeText": "0:14"
+				},
+				{
+					"text": "con sect'e turadi pisc ing elits ed doeiu",
+					"endMs": "18881",
+					"startMs": "16881",
+					"startTimeText": "0:16"
+				}
+			],
+			"highlights": []
+		}
+	}
+}

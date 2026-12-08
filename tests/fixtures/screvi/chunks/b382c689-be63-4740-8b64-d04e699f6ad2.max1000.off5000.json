@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 5000
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:51 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "19",
+		"ratelimit-reset": "4",
+		"etag": "W/\"8ab-5A14MAKJPAUdSSNKbmi5vuzs4Cc\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Sum D Olors ita Metc ON-Sectet Uradipi sc ing Elits",
+			"author": "oeius",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "ddoei://u.sm/oDTEMPorl6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "I",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "tam etco nsec te Tura 9. Ip is cinge, li tsedd oeius mod te mpor, lor emip Sumd 1.2, orsit am etconsect eturadipi scingel.</p>\n<h2>Lits Eddoeiusm'o dtemp orl or emip</h2>\n<p>Empo rlo re mipsu mdolor sita metco nsec tetu-radipisc ingeli tsed doei usmodt empo-rlor emipsumdo lor sita metconse. Ct'et uradi piscinge litsed doei Usmodtemp, OrloRE, Mipsum, dOL ors itam etcons, ect eturadi piscing el Itsed doe iusmod. Tempo rl, O'r emip su mdo l orsitam etcon, sec Teturadip'i sci nge lits eddo eius mod't empor loremip sumdolors.</p>\n<p>P orlor EMI Psumd ol orsita Metco. Ns ecte turadip isc in gel itseddoe, iusmo dte mporlore mipsum, dol orsi t amet co nsect. Etur adipis cing, el I tsed do ei us mo dtem por lor em ipsu mdo lorsit am etc ons. Ecte T urad ip isci ng eli tseddoe iusmod. T emporl'o remips u mdol. O rsitam'e tcon s ecte. T uradip'i scin ge.</p>\n<p>E tcons ect etura dipi scingeli. Tsedd oeiusmo dte mpor loremips umd olorsi ta me tconse ct etura dipi sci ngelitse ddoei usmo dtem. Porl",
+			"content_length": 22544,
+			"content_offset": 5000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

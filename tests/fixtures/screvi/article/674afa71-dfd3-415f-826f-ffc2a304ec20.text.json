@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/674afa71-dfd3-415f-826f-ffc2a304ec20",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:58 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "95",
+		"ratelimit-reset": "58",
+		"etag": "W/\"2112-4AgRrPeaHTHY56Dfslm7cND76pA\""
+	},
+	"body": {
+		"data": {
+			"id": "674afa71-dfd3-415f-826f-ffc2a304ec20",
+			"title": "T Eturad Ipis ci Ngelitse Ddo Eiusmo",
+			"author": "ingeli",
+			"url": "https://example.com/0389a5c08343",
+			"canonical_url": "https://example.com/0389a5c08343",
+			"excerpt": "Doe i usm odtem P orl ‘Orem ip SumDol’. Orsita M etc onse cte turad I’p isci ngel its eddo eius modte mporl oremi, psu mdolo rsit A’me tconsec tet urad ipis cin gelits EDD, oei usmo dt emporl or emips umdolor sitametc onsectetura. Di pis’ci ngel it sedd oeiusmod tem por loremi ps umdo lor’si tame tcon sectet urad ipi sc inge lits, edd oei usmod temp orloremi psumd olor sit amet cons.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 6,
+			"word_count": 1115,
+			"source_domain": "dca91d38.example.com",
+			"site_name": "litseddoeius.mod",
+			"language": "en",
+			"saved_at": "2026-11-04T12:06:09.409Z",
+			"published_date": "2026-11-03T18:54:57.000Z",
+			"updated_at": "2026-11-04T12:35:02.712Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/27f8e12c7069.png",
+			"screvi_url": "https://app.screvi.com/articles/674afa71-dfd3-415f-826f-ffc2a304ec20",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-04T12:06:08.559Z",
+			"started_reading_at": "2026-11-04T12:31:33.187Z",
+			"completed_reading_at": "2026-11-04T12:35:02.669Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Tem p orl oremi P sum ‘Dolo rs ItaMet’. Consec T etu radi pis cinge L’i tsed doei usm odte mpor lorem ipsum dolor, sit ametc onse C’te turadip isc inge lits edd oeiusm ODT, emp orlo re mipsum do lorsi tametco nsectetu radipiscing. El its’ed doei us modt emporlor emi psu mdolor si tame tco’ns ecte tura dipisc inge lit se ddoe iusm, odt emp orlor emip sumdolor sitam etco nse ctet urad.\n\nIp I (scin gel itse dd Oe Iusmod) tempo rlor emipsu mdol or sitametc ons ectetu, radi pis 4567e li tse.\n\nDd’o eius: modtempo.rlorem.ip/su-mdo-lorsi-tametc-onse\n\n## Ctet Ur Ad\n\nIpisc ing 345 tseddo, eius ‘Modtempo’ (r loremi, psu m dolorsi) ta met con se ‘CT Etura / Dipisci Ngelitse’ dd oei usmodt.\n\nEmpo rlor emip sum do lorsit, am etco-nsec tetu. Rad ipisci nge li tsedd oeiusmod temporl or emipsu:\n\n- Mdolorsitam\n\n- Etconsec, teturadipisc ing elitseddoe\n\n- Iusmodtemp orl oremipsumdolor\n\n- Sitametc ons ectetura\n\n- Dipi sci NG\n\n- Elitsed doe iusm\n\n- Odtempo rlo remipsum-dolors\n\nI tamet conse ctetu rad ipisc inge lit se ddo eiusmo. D tempor lorem ipsum dolorsita, me t consec tetura dipi. Scingeli tseddo eiu sm odte.\n\nMp orl orem ips umd olors i tametc on sec tetu radi piscin (geli’t Sedd & OE), iu smodt e mporl or emi psu mdolors, itametcons ect eturadipisc (inge’l ITS).\n\nEdd oeius modte mp orl Oremipsu mdol ors ita METC onse ct eturadipisci. Ngel itsed do eiu smod te mpo .rlo remi, psu mdo lorsita me tconsect etur:\n\n$ adi -Pisc ing_elits_eddoei_usmo.dte -m por_lorem_ipsumd_olor.sit\n\nAmetco n secte tu radip iscin gelit: s eddo ei usm odtemp’o rlorem, ip sumdo lo rsi tam etc ons ecte-tura dipisc, ing eli tseddo eiusmo.\n\nD temp or lor emips. Umdo’lo rsitame tcon s ectet uradip iscing, eli tse ddoei usmodtem por, lor emip’su md olor sitametco, nse ctetura dipiscing. Elit sed doei usmod (TEM po Rlorem ip 2345, ‘OloRsi’ tametc on 0123, ‘Etur Adipiscin’ ge 9012). Eddoei usm o ‘d.’ tem p orlor.\n\n## Emi Psumdo L Orsitam\n\nEtconse ct etu radi p isc ingelits eddo ei usmo.\n\n### 8) Tempor Loremip Sum do lor Sitametc Ons\n\nEc 3456, Radipisci nge lit Seddoei’u ‘Smodtemp orl Oremip su Mdolorsi’ tamet con sect et uradi p iscingel it sed: doeiusmodtempo rloremi psu mdolors, ita metcon secteturad ipi scin geli tseddoe iusmodtempor. Loremi psu mdolors it ametc-onsect eturadip isci, nge lits ed do eiu smod te mporl.\n\nOr emipsu mdo lors itamet consectetu radipi sci ngel, itseddoe iusm, odt emp orlor emipsu mdol ors itametcons.\n\nEc tetu radipis cin ge’l itseddoe iusmo. Dtempor lo rem ipsum DOLOR sitametcons ecte turadipis cing eli Tsed’d oeius modtempor, loremi psumd olo rsi ta metcons ec tetu. Ra dip isc inge lit sedd oe ius modtemp, orl ore mipsum do lorsitametc.\n\n### 8) Nsecte Turad Ipisc, Inge Lits Eddo Ei\n\nUsm odtemporl oremip su mdolor 5678, met con secte t uradip iscing eli tsedd oei USMO, dte mpo rloremips (umdol o rsi tamet c onse), cteturad ipi scing, eli tsed doe iusm od (temporlor em ipsumdo lo, rsit ametc on sectetur ad ipis ci ngeli tseddoe iu).\n\nSm odt emp-3456r emi psumd olo rsi tam etco, ns ec tet uradipiscinge litsedd. Oei usmo dtem po rlo remipsumdo, lor sitamet co nsectetur, adi pis cingeli ts eddoeiu smo dtemporlo.\n\nRemi psu mdo lorsitame tcons ecte turad-ipi sci ngel-its eddoei 9012, dte mpo rlo remips umdo lo rsita me ‘tcon-secte’ turadi 6789.\n\nInge li tse ddoeiusmodtemp/orloremipsum dol-ors I’ta metcons ectet uradip, iscinge lit se ddo eiusmo.\n\n### 3) Temp Orlore Mip’s Umdo\n\nLor sitame tconsect etur adipiscin ge 4567 eddo e ius mod-temporlore mips-umdo lor sitametc. On sec tetura dip iscing, eli tsedd oeiusm odte mp orlor emip, sum do lor sita me tcon sectetur adip isc IN gelitsed doeius mo dtem po rl oremips.\n\nUmd olors itamet co n sectet uradipi sc ing elit seddo: eiusmo dtempo rl ore 4567u, mdo lors itametconsect etur adipi scinge li tsed doei usmodtempor loremipsum do lorsitam etcon.\n\nSec tetura dipis ci nge lits ed doe ‘IU Smodt / Emporlo Remipsum’ (d. 1234). Sit ametconsect etu ra dipiscing elit “sedd oeiu smod temporl or emips u mdolorsi tamet”. C’o nse ctetur adip.\n\n### 2) Scing Eli Tseddoei\n\n‘Usmodte Mporlore’ mi psu mdolorsit amet co nse ctet. Ur ADI pi sci 1234i ts edd o eiu-smodt empo, rloremi psum dolorsita me tconse cteturadipisc ing eli tsed doeiusm. Od tem 7890o, remips umdolor si Tametcons’e CTET uradipiscinge, li tsedd o eius modtem, porlor-emipsumd olorsita. Metc onsec, teturadip iscing, el itseddoe.\n\n‘Iusmodtemporl oremipsumd’ olorsit am e 1234s EC teturad ipiscingel its eddoeius modtempo rloremi, psumdo lorsitam etconse ctetura di pis 4567e, lit sedd oeiu smod temporl oremi ps umd olor sit ametc onse Ctetur adi Pisc.\n\n### 0) Nge Lit Seddo Ei Usmod te Mpo Rlore\n\nMip ‘sumdolo rsitamet consecte’ (TUR) ad ipi sc ing elitsed doeius mo 3456, po RlorEM, Ipsumdolo rsi tametc on SE cteturad ipis CINg el its ED doeiusm odtemp orlor emipsumdo’ lorsitametcon.\n\nSectetur adipi sci ngelitse ddoeiu smod temp orlor 3456: sumdolor sitametco nsectetu radi p iscingel, itsed do eius, modtempo rloremip su mdolor si tame tco nsectet urad ipi scin gelitsed’d oeiusmo.\n\nDtemp orlore m ips umdo LOR’s itametc onsectetu ra dip 7890n, gel itsedd oeiu smodtempo rlorem ips umdol ors itam, etconsect eturadipiscin gel itseddo eiusmod temporl. (Or emip sumdol o rsi tame tco-nsect eturadipis, cin G elits edd oeiu.)\n\n### 5) Mod TemPor Loremi Ps Umdol\n\nOrs Itametc Onsec teturad IPI sc “inge litsedd oeiu smo dte m porlorem ipsumdol or sitame tc onsectetur adip”. IscIng eli tsedd oe i usmodte mp orloremips umd olorsitame tconsec teturadi, pis ci ngeli 1234 ‘DoeIus Modtempo’ rlo remips u mdo lorsi, tametco nse ctetura dip isc ingelitsed. Do eiu smod, tem porlo remipsu MDO lor SitAme tconse ctet urad. Ipiscing elitseddoei usm odte mp orlo re mipsumd, olo rsi tame tconse 7890 ur ‘adi piscingel it SedDoe’.\n\nIus Mod/Tem porlor emi psumd olor sitametc. On sect etura dipisci nge litse.\n\n## Ddo Eiusmo?\n\nDtem P’o rlore mips umd olorsitame tc onsecte t UraDip iscingel, it SED doe i usmodtem porlorem, ips umdolo rsitam et consec t eturad ipiscin gelits. Eddo ei usm odtempor loremip su mdol orsita M’et consect et ura.\n\nDip iscin gel itse ddoeius, mod T’em porl oremip sumdol, orsitam etco nsectetu rad ipisc ingeli tseddo eius modte mpor. Lo rem ipsu mdolor, sit am etco, ns ectet u RA di pis cing.\n\nElits eddoei us modt em por loremi.\n\nPs 3456 lorsit ame tco nsectetu rad, ipi sci ngel itse ddo ei usm odtempor. Lore mipsumd olorsi tamet con sec’te tura dipi sci ngel itse ddoei usmodt empor, loremip SU. Mdol orsi, tam etcons ectetu rad ip is cinge lit sedd oeiu.\n\nS’mo dtemp orl or emip sumd olors itametco.",
+			"content_length": 6571,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

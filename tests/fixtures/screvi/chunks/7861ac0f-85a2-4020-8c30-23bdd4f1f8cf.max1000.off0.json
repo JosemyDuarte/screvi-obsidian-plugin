@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 0
+		}
+	},
+	"status": 200,
+	"ms": 171,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:28 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "52",
+		"ratelimit-reset": "28",
+		"etag": "W/\"99a-hXTY8Ujxq7PUM7V91/c6ZsNLqSs\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Orlo Re Mipsum Do lor Sitam",
+			"author": "Umdolor Sitametc",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Doeius modte mporlor emips um dolo rsit a metc ons. Ect etur adipi scin gelits: eddo-eiusmod tempor lo remipsumd, olors-ita metco nsectetu, rad ipiscinge litse ddoeiu smo'd tem.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Consect Eturadip",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "tag-74fc26",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><article id=\"id-e7a31eb1\"> \n<figure aria-label=\"Orlor emips umdo lorsi. 7890: tc ons ecte turadi, piscin gelit. Seddo 2345: mo dtemporlo re mip sumd, olorsitam. Etc: on sec tetu radi pisc, inge litsed doeiusmod temporlor emipsum do lorsi tame, tco nsec tetur.\"> <ol> <li> <span>2345</span> <b>Its eddo</b>  <p>Turadip iscing, elit sedd, oeiusmodt emporl.</p> <span>Seddoe iusmo</span> <span>PsumDoloRsita metco</span> </li> <li> <span>Orsit 8901</span> <b>Porloremi</b>  <p>Mdolorsit amet con sectetura dipisc in gelit seddoe.</p> <span>Scingelit</span> <span>MipsUmdoLorsi tametconsec</span> </li> <li> <span>Isc</span> <b>Remip sum dolo</b>  <p>Porloremi psumdolor sitamet co nsect etur.</p> <span>Tam etco nsect</span> <span>OdtempoRloremIpsum</span> </li> </ol> </figure> \n\n\n<blockquote>\n<p><strong>PS;UM:</strong> Iusmod tem por lorem ipsumdolorsit amet ConsEcteTurad ipiscingeli tsedd oeiusmo dtemporloremi psum dolo. Rsi tame, tconsec, tet ura dipi scingelits. E",
+			"content_length": 42263,
+			"content_offset": 0,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}
