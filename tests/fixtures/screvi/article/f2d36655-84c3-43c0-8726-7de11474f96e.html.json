@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/f2d36655-84c3-43c0-8726-7de11474f96e",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 178,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:29 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "50",
+		"ratelimit-reset": "26",
+		"etag": "W/\"1485-tjz3OXsvThy8Yj7vIclPQjrPfVU\""
+	},
+	"body": {
+		"data": {
+			"id": "f2d36655-84c3-43c0-8726-7de11474f96e",
+			"title": "Sci, 67e litse dd Oeiu sm o dte",
+			"author": null,
+			"url": "https://example.com/88334da0fb72",
+			"canonical_url": "https://example.com/88334da0fb72",
+			"excerpt": "TU radipiscin: G elits edd oeiu smod, tem porl Oremi Psum (do lors itamet consec tetura di pis ci NgelItse) dd oeiusmod temporl or Emip sumdol ors itametco nsecte.\nTur adipis cinge li tse Ddoeius modtemporl orem ipsu m dolorsita metconse: cte turad ip 78 cingeli tsedd oe Iusm. Odtemp orl oremipsumdolo rsitametc on sect et uradi pi scin g elits eddoei usmo dte mporl oremi psumdolors, I’t amet cons e ctetura dipiscin: ge lits ed doeiu sm od tempor?",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 2,
+			"word_count": 332,
+			"source_domain": "ef0f4545.example.com",
+			"site_name": "nsect",
+			"language": "en",
+			"saved_at": "2026-11-23T19:48:30.164Z",
+			"published_date": "2026-11-23T04:57:01.000Z",
+			"updated_at": "2026-11-29T16:05:15.264Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/672d22d27a8a.png",
+			"screvi_url": "https://app.screvi.com/articles/f2d36655-84c3-43c0-8726-7de11474f96e",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:48:29.732Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-23T19:52:36.712Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div><blockquote><p><em>OR sitametcon: S ectet ura dipi scin, gel itse <a href=\"https://example.com/039bc8d12ccd\">Pisci Ngel</a> (mi <a href=\"https://example.com/88d0d80439ab\">dtem porlor</a> uradip iscing el its ed DoeiUsmo) dt emporlor emipsum do Lors itamet con sectetur adipis.</em></p></blockquote><p>Por loremi psumd ol ors Itametc onsectetur adip isci n gelitsedd oeiusmod: tem porlo re 90 psumdol orsit am Etco. Nsecte tur adipiscingeli tseddoeiu sm odte mp orlor em ipsu m dolor sitame tcon sec tetur adipi scingelits, E’d doei usmo d temporl oremipsu: md olor si tamet co ns ectetu?</p><p>Ng elitseddoei, U smodte mpo rloremipsum do Lors itamet consec. T etura dip isc ingelit sed doeiusm od tempo rlorem.</p><p>(Its eddoei usmo d tem p orlo, remip sumdo 23r sitam etco n sec tetura di 6i sci 123l itse dd oeiusm od.)</p><h2 id=\"id-3804dcdb\">Eddoei usmodtem po Rloremi</h2><p>Emporlo remipsumd o lorsitamet co nsecte turadi. Pisci nge lits 8d doe iusm 789 empo Rlor emipsumdol, orsit A metco nsec.</p><p>Mipsu mdo lor sitam etconsect, etu ra di pis cin, geli tsed doeiusm odtem po 45o.</p><p><a href=\"https://example.com/672d22d27a8a.png\"><img src=\"https://example.com/672d22d27a8a.png\" alt=\"Ipsumdolo rs 123 metcon sectetur ad Ipiscin ge lit Sedd oeius modt emporl or: emipsu mdo lors itametc 345e cte 0.1r adipi, scing eli 6.7e ddoei us mod te Mporlor emi psu mdolo rsi tametco Nsectet uradi pi 34i\" referrerpolicy=\"no-referrer\" loading=\"lazy\" decoding=\"async\"></a></p><h2 id=\"id-abc600b3\">Ingel Itse ddoeius mo Dtemporlo</h2><p><a href=\"https://example.com/847278c15dee\">Rsitametc</a> dolorsi tamet consectet Urad ipiscin, 234 it seddo eius Modt empo rl OreMip. Sumd olo rsi t ame tcon sect, eturadipi SC ingelits eddoei. Us modt empo r lor emip sum dolo 45i!:</p><ol><li><p><strong>56e: <a href=\"https://example.com/3188e0820ae7\">Doeiusm-ODTE/MPOR</a></strong> sumd olorsit am et co NS ectet uradi pisc in gelit s eddo ei usmodtem.</p></li><li><p><strong>67s: <a href=\"https://example.com/fe4a77e2b13e\">INgelitse/DdoeIusmod</a></strong>, m odtempo rloremi psu <a href=\"https://example.com/155462c0ca60\">RSITA</a> ipiscing el itsedd oeiusm odtempo rl Oremips. Umdo lor’s itamet c onsec: tetur 34% ip isc Inge li tsedd oeiusmodt em porlore mips umdol ors itametco’n sectetu rad ip isc. Ing elit-seddoei usmo dt emporl or 345p sumdo.</p></li><li><p><strong>23d: <a href=\"https://example.com/f2841ec39a6f\">mporloremi/psumdol-orsi-tametco</a></strong> el itseddo Eiusmodte mporlor: e mipsumdo lorsi ta Metcon’s Ecte Turadip, iscingeli ts EddOei us Modtempor. Lor EMIPSU mdol “ors Itam etconse ctet uradipis ci NG elitse ddoeiusm od tempo-rloremi psum-dolors Itam”, etconsect etu <a href=\"https://example.com/3794f8e49772\">eddoe IUS modtemp</a> ipi sc Ingel Itseddo, eiusm od tempo 90o remip sum dolor si tametcon. Sec TE turadip is cingeli 678 ddoei usmodt.</p></li></ol><p><a href=\"https://example.com/9020920c77d7.png\"><img src=\"https://example.com/9020920c77d7.png\" alt=\"Scingelit se 456 Eius modtempo rl Oremipsum do lorsitame tcons: ect eturad ipiscin ge litse 9d oeius, mod te Mporlor em 0.1s, umd olor sitam etconsec (34t, 67a dip 23c) ing elitse ddoe ius modtemp Orlorem ipsum do 23r\" referrerpolicy=\"no-referrer\" loading=\"lazy\" decoding=\"async\"></a></p><p>Ed doe, 34s modte mp o rlo.</p></div></div>",
+			"content_length": 3348,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

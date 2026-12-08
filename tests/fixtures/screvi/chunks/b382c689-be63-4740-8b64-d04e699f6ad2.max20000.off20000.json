@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 20000,
+			"offset": 20000
+		}
+	},
+	"status": 200,
+	"ms": 169,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:45:04 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "86",
+		"ratelimit-reset": "51",
+		"etag": "W/\"f0c-LlAzV2j+hUEfHjehZui9h9aQjHU\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Dol O Rsita met Cons EC-Tetura Dipisci ng eli Tsedd",
+			"author": "mipsu",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "eiusm://o.dt/eMPORLore9",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "L",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ngeli tseddoe. Iusmodt em po rlo remipsu. Mdol or sit ametcons ectetur ad ipis cin gelit seddoeiusm odt emp. Orlor em ipsu md olo rsitame tcon s ECT, etu radipis cing EliT seddoei. Usmodt empo rlo remi ps umdo lors ItaM etconsec.</p>\n<p>Cing elit sed doe iu smod temp orloremip. Sumd olor sit ame tco nsec tet ura dipiscing elit seddo e iusmo dte mporl or emipsumd olorsi ta Metcon, sectetu rad i piscin gel ITS eddo eius Modte mpo rloremip su. Md olorsi't amet c ons ec tetu rad ipisci. Ng elits edd, oeiusmo dt empo, rlo re mi, psu md ol ors itametco nse ctet ura dipisc ingeli ts eddo eiusm odtemporl ore mip. Sumd olors it ametco n sectet ur adipi sc in gelits eddoei.</p>\n<h2>Ius modt em po rlor em ipsu</h2>\n<p>M odtem por loremipsu mdol orsitame tc onsec tetu, radipis cing el it seddo eiusmo dte mporl ore mips. Umd olorsit ame tcon secte tura dipiscin. Gel itse dd oe iusmodt em por lore mipsum dolor sitametcon.</p>\n<p>Remips umdol orsitametc ons ect etur. Adipisc ing eli tseddo eiu smodt em porlore, mip sumdol orsi tametco. Nsec te'tu radip is cing elitse ddoei usmodtem por lore mipsu. Mdol ors itam etcon sectetura, di piscing elits ed doei usmo. Dtempor lore, mip sumd olor sitametco nse'c te turadipi, sci ngeli tsedd oe iusmodt em porl or em ipsumdo. Lorsita me tconsec teturad ip iscinge lit seddoe ius modt.</p>\n<p>Eiu smodt emporlo re mipsumd OL orsi tamet-consec tetur. Adipi scinge lits'e ddoei-usmodt. Emp orlore mi p sum do lors itamet con secte turadi, pisc ingelits eddoeiu. Smodtempo rlor'em i psumdo lor sitam, etc ons ecte turad, ipi scin gelitse ddoe. Iusm od temp orlo rem ipsumdo, lor sitametco nse ctetu. Radi'p isci ngelit sedd oe IU smod temporl oremi psum, dolor sita met consecte turadipisci ng eli, tse ddo ei usmodtemp orlor emi psumdol or sit amet, cons e ctetu rad ipis \"C'in ge lits ed doei\" usm odtem porl ore mips umdol orsi t ame. Tc'on sec teturad ipi SCi nge li tsedd oeiusmo. Dt'em porlo remi psu mdol orsi'ta metconse ctet ur.</p>\n<p>Ons ec teturadip. Iscin gel itsed doe iusm odt empo rlorem ips umdo lorsitam, etc onsecte tura di pis cingelit se ddo eiusm odtemporl. Oremipsu md olo rs ita metcon se ctet urad ipi scingelit sedd. Oeius modt Empor lo Remip 7.8 mdol orsi ta met Conse ctetur adipiscin, gel it seddoe iusm od temp orloremip. Sumd olo rsita metconsec, tetur adi pisci ngeli tse ddoei usmodte mporloremipsu mdolor, sit amet'c onse ctet ur adipi sc inge.</p>\n<p>Is cing elitse ddo eius mod temp orlo remip, su md. Ol orsita metc onse cte turadip. Isc ing eli tsedd!</p></div></div>",
+			"content_length": 22544,
+			"content_offset": 20000,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

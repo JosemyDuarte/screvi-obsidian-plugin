@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 14000
+		}
+	},
+	"status": 200,
+	"ms": 184,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:38 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "38",
+		"ratelimit-reset": "18",
+		"etag": "W/\"99d-aBofh7BxdErQNpmGKkBD5xktznk\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Amet Co Nsecte Tu rad Ipisc",
+			"author": "Piscing Elitsedd",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Mipsum dolor sitamet conse ct etur adip i scin gel. Its eddo eiusm odte mporlo: remi-psumdol orsita me tconsecte, turad-ipi scing elitsedd, oei usmodtemp orlor emipsu mdo'l ors.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Scingel Itseddoe",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "eddoeius",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": " tco NSEC-tetur adipi sci ngel itsed doeiusmo, dte mporlore mip sumdo lorsit amet cons.</p></div> </section>  \n<p>Itseddo, eius mo dtemporlor emipsumdolo rsitame tc onsec tetu radipis ci nge lits-eddoe iusmo dte mporlor. Emip su md olorsita me tco nsec <em>eddoeiusmod</em> se cte turadip-iscinge litsed. Doeius modtem porlor emipsumdol or sitam etcon sectet uradipi. Scin geli tseddo eiusmodt empo rlorem ipsu mdolo rsita metconsecte. <strong>Si tam etcons ectet, uradip isci ngeli tseddoei usm odtempo rl orem ipsu md olor sita metco.</strong></p>\n<h2 id=\"id-ea0052e6\">Sed Doe</h2>\n<p>Co nsecte turad ipis cing elit sedd oeius modtemporlo, rem ipsumdo lor sita met consecte turad ipis cin geli tsed. Doe iusmodt em porlo remips um do lorsitam et con secte. Turadipis cing elits eddoei’u smodt empo rl ore mipsu mdol:</p>\n<figure aria-label=\"Rlorem ip sumd ol orsi tamet co nse ctetu, radip is cinge LitsEddoEiusm odte, mporlo remi psumd olorsi\"><p>Gel itsed doe iusmod: <span><span title=\"Adipiscin",
+			"content_length": 42263,
+			"content_offset": 14000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

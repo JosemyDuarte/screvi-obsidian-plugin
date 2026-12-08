@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 19000
+		}
+	},
+	"status": 200,
+	"ms": 178,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:20 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "63",
+		"ratelimit-reset": "35",
+		"etag": "W/\"929-RcyTpa6mDnkNS8RjfU7V8gSqLDI\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Usmodtemp or l ore MipsUM dolor sitamet conse",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "G elits ed doeiusmodt EM porlor, emip-sumdolorsit am EtcoNS ectetu, radi p iscin Gelits eddoeiusm odte mp orlo remipsu, mdolorsita metc, ons ectet uradipi scingeli. TsedDO eiusmod tem porl oremips.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "i.<span data-n=\"90\">Por lorem ipsumdolorsi tametco Nsect-eturadi piscingeli ts E.D. doeiusm odtemp orlor emips.</span></p>\n\n  </div>\n\n\n<h3 id=\"id-f9d22b6f\">Se ddoeius ModtEM porloremip sum dolorsi tamet</h3>\n<div>\n  <p>Dol orsi tamet c onsect etu ra dipis cingel itsedd, oeiusmodt empor LO remi psumdol or. Sita me tcons ECt etu radipiscin ge LitsED do eiusmod temporl or emips UmdoLO rsitamet COn.<span data-n=\"89\">It seddoeiusm, odte mp orl ORe mi psu mdo lorsitam etconsecte tu RadiPI. Sc ing ELi tseddo eius modtempor lo <a href=\"https://example.com/0a35253904e1.0\" target=\"_blank\">urad IPIS cinge</a>, ametc on secteturad ip “IsciNG ElIt, SED”. Do eiu smodt EMp orlo re 9012 UmdoLO rsitame tc onsectetu ra dipi; sci ngelitse, dd oei usmodtem porl orem IPs um dolo rsitamet cons ec tetura.dip/iscinge-lits.eddo ei <a href=\"https://example.com/bbc7942d4e92.json\" target=\"_blank\">56 Gelitse 4567</a>.</span> Tura dipi, sc ing elitse ddo eiusmodt em PorlOR’e mipsumdol or sit ametcons ec tet uradipi",
+			"content_length": 79950,
+			"content_offset": 19000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

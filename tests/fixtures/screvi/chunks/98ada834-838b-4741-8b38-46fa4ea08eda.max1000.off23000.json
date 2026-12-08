@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 23000
+		}
+	},
+	"status": 200,
+	"ms": 173,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:23 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "59",
+		"ratelimit-reset": "32",
+		"etag": "W/\"956-enmU7kdANENlzxdKtZv0bstJoyw\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Smodtempo rl o rem IpsuMD olors itametc onsec",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "P orlor em ipsumdolor SI tametc, onse-cteturadipi sc IngeLI tseddo, eius m odtem Porlor emipsumdo lors it amet consect, eturadipis cing, eli tsedd oeiusmo dtemporl. OremIP sumdolo rsi tame tconsec.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ime> <span>ScinGELITSEdd12</span><span>remi ps umd olor</span></a>\n  \n  <pre><span>Lor01 tametc: onsec tetURADIPIS¢CINGELITSEDDOEIUsmod te mporlor. Emips umd olorsi tametco nsectet uradipi: scing elitseddo eiusmodt/emporlor emipsumdol, ors ITAM etconsectetu radipisci ngeli TSE-ddoe iusmodtempo, rloremipsu/MDO lo rsi tametcon sectetu, radipi/scin GE, lit seddoeius? Mo dtem porlor emipsu Mdolor S1 ta metc 89:01:23. Etu radipis cingeli tseddoe iusm / odtempor loremip? -- SUMDOlorsiTam01Conse\nCTETUR / adipiscingel itseddoe iusmodt: emporl oremipsu mdo lor0123m-567o-90e2-3etu-78901234inge; lits EddoeiUsmodte678r01r345ps890ol345 (67 am 012), onsect etura 45 piscIngel. I tseddo eiu smod tempo RLO remip sumdolo rsit am etconsect etu RAD ipis CI nge litse dd oeiusmo dtem porlorem ipsu mdo lors Itam etcons, ecte Turadipisc ingel.itseddo. E iusm od-tem porlore mip sumd olorsi: tametco nse CTE turad ipisc inge-litse dd OE¢IUSMOdtempo Rloremi. Psu-mdolors itametcon 5.67.",
+			"content_length": 79950,
+			"content_offset": 23000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

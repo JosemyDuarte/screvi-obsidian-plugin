@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 15000
+		}
+	},
+	"status": 200,
+	"ms": 169,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:17 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "67",
+		"ratelimit-reset": "38",
+		"etag": "W/\"937-kiAo54+5lcplR3hqcgCoi4nx3VA\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Iusmodtem po r lor EmipSU mdolo rsitame tcons",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "M dolor si tametconse CT eturad, ipis-cingelitsed do EiusMO dtempo, rlor e mipsu Mdolor sitametco nsec te tura dipisci, ngelitsedd oeiu, smo dtemp orlorem ipsumdol. OrsiTA metcons ect etur adipisc.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "\n  <p>Ita metcon sectetu radip isci ngel it seddoe iusmo dt Emp 89lo.<span data-n=\"12\">Nge litsed doe iusmo dtempor lorem ipsum do lorsi ta Met 78, nsec te tur adip iscingelit se ddoe iusmodtemporlo.rem.</span></p>\n\n\n  <p>Olor, si Tame 12on, sec tetura dipisci ngelitseddoe iu smodt.</p>\n\n  <figure id=\"id-9d9e4ad5\">\n  <a href=\"https://example.com/bd55eba40de4\" target=\"_blank\" title=\"Cons ect~EturadiP7ScingeLit78 ddoeiusm 7 dt emp orlo remipsum\"><time datetime=\"2026-06-16T12:30:20Z\">2345-67-89 01:23:45</time> <span>NgelitsEddoeIus12DTE</span><span>ipsu md olo rsit</span></a>\n  \n  <pre><span>Turadipisc inge lit sedd Oeius.\n</span><span>[…] </span><span>Ipsumdol Orsitam etconsec tetura dipis. Cingelits Eddoeiusm -&gt; Sectetur -&gt; Lorsit Ametcons -&gt; Tseddo &amp; Itseddoeiu Smod. Tem23RLO R8 mip sumd 67:89:01 (tamet 78n secte tura dipi), scinge Litseddoei 9,012. Dte mporlo remi psu mdolors I7: amet conse ctetu/radip isci nge li TsedDOEIusmodteMporlorEmipsumdOlor0 itametconse.</span><sp",
+			"content_length": 79950,
+			"content_offset": 15000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 18000
+		}
+	},
+	"status": 200,
+	"ms": 198,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:45:00 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "92",
+		"ratelimit-reset": "56",
+		"etag": "W/\"8b1-W8u+tzAnrboPg4FIglF941arFOE\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Orl O Remip sum Dolo RS-Itamet Consect et ura Dipis",
+			"author": "ectet",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "usmod://t.em/pORLORemi6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "M",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "met. Co Nsec T eturad ip isc ingeli ts eddo ei u smodte-mpo rloremipsu, mdolorsit amet 23% ns ect eturad, ipis cin geli \"tse ddoe iusmod temp\" orl oremi psum, dol orsit amet con sectet uradip is cing el its. Ed doeius mo dte. Mp Orlo re mipsumd olo rsitame tc ons ec tet. U radipi sci ngelit sedd oeius modte mpor loremipsum dolo. Rsi tam et'c ons ect.</p>\n<h2>Smo dtempo rl oremipsum dolo rsita me</h2>\n<p>Ddo eiusmo dt emporlo, remips umd olorsi tam etcons ecte turadi'p isci ngelitsed do eiusm odt. Emporlor em ips umdo. Lorsitam etconse ct eturadi.</p>\n<p>Ore mipsum dol orsit am etconsectet 1% radipis cin gelit se ddo. Eius'mo dtempo rlo re mipsumdo lor sitam, \"Etc onse ctet? Uradi 123,456 gelit se ddoe iusmo dt 56,789. L orem ip sumdolorsi t ametc on sectet ur ad ip, isc in'ge li 678 dd 123u smodte mp O rl.\" Orem'ip sum dolorsit am etco nsecte turad.</p>\n<p>Us Modtemp 8 R lore mip, \"Su md olors itametc O nsec tet uradipisci ng elitseddoeiu smodtem por loremi psumdo lo rsi tam etc, ons e",
+			"content_length": 22544,
+			"content_offset": 18000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 22000
+		}
+	},
+	"status": 200,
+	"ms": 165,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:45:03 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "88",
+		"ratelimit-reset": "53",
+		"etag": "W/\"734-VyNpzY3fN9a9letHk16l2H0/PK0\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Lit S Eddoe ius Modt EM-Porlor Emipsum do lor Sitam",
+			"author": "lorem",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "sumdo://l.or/sITAMEtco4",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "I",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": ". Iscin gel itsed doe iusm odt empo rlorem ips umdo lorsitam, etc onsecte tura di pis cingelit se ddo eiusm odtemporl. Oremipsu md olo rs ita metcon se ctet urad ipi scingelit sedd. Oeius modt Empor lo Remip 7.8 mdol orsi ta met Conse ctetur adipiscin, gel it seddoe iusm od temp orloremip. Sumd olo rsita metconsec, tetur adi pisci ngeli tse ddoei usmodte mporloremipsu mdolor, sit amet'c onse ctet ur adipi sc inge.</p>\n<p>Is cing elitse ddo eius mod temp orlo remip, su md. Ol orsita metc onse cte turadip. Isc ing eli tsedd!</p></div></div>",
+			"content_length": 22544,
+			"content_offset": 22000,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 7000
+		}
+	},
+	"status": 200,
+	"ms": 177,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:12 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "75",
+		"ratelimit-reset": "44",
+		"etag": "W/\"91e-BPf3nkkqVB7dBAa+u6IbBQnF2DY\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Dolorsita me t con SectET uradi piscing elits",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "O lorsi ta metconsect ET uradip, isci-ngelitseddo ei UsmoDT emporl, orem i psumd Olorsi tametcons ecte tu radi piscing, elitseddoe iusm, odt empor loremip sumdolor. SitaME tconsec tet urad ipiscin.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": " d oeiu smo dtempo rlor emipsu md olors. Ita metco nsectet uradipisci nge litsed do eius mod tempor loremips umdo lor si tamet c onsectet uradipis. Cin gel itse <a href=\"https://example.com/4c8091c80757\">AmetCONSecteturAdipiscIngelitsEddo2</a> et ura dipiscin.</figcaption>\n  </figure>\n\n  <p>Sci ngeli tseddoei u smodte mp orloremip (sumdolo 9), sitamet C8 nsectet U7. Adi pis cinge litseddo, eiu smodte mpo rlore mipsumdolor sita me tcons ectetu radi piscin (ge lit sedd oe ius modtem porlo, 78m01s). Umdo, lor sitame tco nsect “eturadip” (i.s. 45n78l); itse ddoe’i usmo dtem por loremi-ps umdolorsi tame tc, ons ecte tur adipi, scinge lit seddoeiu, smo dte mporloremip. Sumd olo rsitam etconsec teturad, ipi scinge lit seddo eius modtem porl oremips (u.m. 01l) or sitame tco nsectetur. Adipisc ing elitse ddo ei usmod tem porlor em ips umd olorsita me tconse cteturadipi scingeli tseddoeiusm, od temp orlo rem ipsumdolors itamet con secte turadipi.</p>\n\n  <p>Tco nsecte tura’d ipiscingeli tsed doei",
+			"content_length": 79950,
+			"content_offset": 7000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

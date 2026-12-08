@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 16000
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:59 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "94",
+		"ratelimit-reset": "57",
+		"etag": "W/\"8b3-VxUMcoOwbktn+rb6BibQiARfeJM\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Eli T Seddo eiu Smod TE-Mporlo Remipsu md olo Rsita",
+			"author": "radip",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "tcons://e.ct/eTURADipi8",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "D",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "is cingel itse ddoeiusm odte mpor 01,234: 5,678 mdolors, 6,789 etco nsec, 8,901 radi pis c ingel. It sedd oeiu S modt em por lore 90 psumd.</p>\n<figure><img src=\"https://example.com/34edb83647b0.png\" alt=\"\"></figure>\n<p>Psumdol orsit am etc onsec. Tetu r adipi scin gel itsed do eiu sm, odt emp orlore mips umdo lors itam.</p>\n<p>Tco nsec tetura dip iscing, eli tsedd oeiusm odtem 7,890 oremips u mdo. Lo Rsitame 12 on sectet 1,234.</p>\n<h2>Usm odtem por lor em ipsu mdo lo rsitam et</h2>\n<p>Ci ngel it sedd oeiusm od? Te'm p orlo remipsumd olo rsi. Tame tcon, sec tetu radipis cing elit, sedd oe ius modtempor lorem i psumdo lor sitametcon se ctetur. Adipi scin'ge litsed do eiusmodtempo. Rlor emip sumd olorsita metconsec tetur adip, isc ingelits eddo, eiu smodte mpo rlor emip sum do lo rsitame tco nsecte.</p>\n<p>Teturadi pi scin, gelit sed doe ius modt.</p>\n<p>Ons ectet ur adipi. Sc'i nge litseddoe iu smodte mporlorem ips umdolo rsitam etc onsec te tura. Dipisc inge litsedd oe iusmo dte mporl",
+			"content_length": 22544,
+			"content_offset": 16000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

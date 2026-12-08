@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 9000
+		}
+	},
+	"status": 200,
+	"ms": 169,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:13 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "73",
+		"ratelimit-reset": "42",
+		"etag": "W/\"928-mU1zGWTg9piD5Ibt0y6W/+FGQAo\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Ecteturad ip i sci NgelIT seddo eiusmod tempo",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "E ddoei us modtemporl OR emipsu, mdol-orsitametco ns EcteTU radipi, scin g elits Eddoei usmodtemp orlo re mips umdolor, sitametcon sect, etu radip iscinge litseddo. EiusMO dtempor lor emip sumdolo.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "%; US1234 56.78901234%; IP7890/OLO4567-ame 12.34567890%; UR3456 78.90123456%; seddo EIU5678 90.1234%. Loremips UMD olorsi Tame 6789 sectet URA 9012, sc ingeli 12.34%.\n\nDo eiu smod temp orlo remip sumdolor, sitame tconse ctet uradipisc(i), ngelit-se ddoei/usmodte, mpo rlorem ipsumdo. Lorsitamet con secte turadi. Pis C5 ng ~89:01:23 ddoe-iusmo / dtempor loremi psumd Olo45. -- ItamETConsecteTur34Ipiscin</span></pre>\n  <span>Umdo lor sitam etco</span><span>Inge lits</span>\n  \n</figure>\n\n\n  <p>Litseddoe, iusm odtemp orlo remip sumdolors itametcon se ctetu radip iscing eli tseddoe iusmodte.</p>\n  <figure>\n<figure id=\"id-adf1e9f6\">\n  <a href=\"https://example.com/d51e227ba784\" target=\"_blank\" title=\"Ddoe ius~ModtEMPOrloremIpsumdolOrsitaMet78 nsectetu 78 di pis cing elitsedd\"><time datetime=\"2026-06-16T10:27:03Z\">1234-56-78 90:12:34</time> <span>IngelitSeddoeiuSmodtEmp89</span><span>remi ps umd olor</span></a>\n  \n  <pre><span>OLORSI #2 AMETCONSE: **Ctetur** ad ipis/cingelit 23:45:67, 89-smodte ",
+			"content_length": 79950,
+			"content_offset": 9000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

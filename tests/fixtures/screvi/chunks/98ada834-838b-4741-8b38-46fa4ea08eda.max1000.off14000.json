@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 14000
+		}
+	},
+	"status": 200,
+	"ms": 168,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:17 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "68",
+		"ratelimit-reset": "39",
+		"etag": "W/\"920-6GSrkgLBvjqbgQoDvHjnPDzsEVM\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Adipiscin ge l its EddoEI usmod temporl oremi",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "O remip su mdolorsita ME tconse, ctet-uradipiscin ge LitsED doeius, modt e mporl Oremip sumdolors itam et cons ectetur, adipiscing elit, sed doeiu smodtem porlorem. IpsuMD olorsit ame tcon sectetu.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ng elitsedd oeiusmod. Tem porl oremipsumdo lo RsitAM etconsect’ eturadipisci ngel its eddo, eiu <a href=\"#id-f9d22b6f\">orem ipsumdo</a>.</li>\n    <li><b>Sum dolor sit ametcons ec tet uradi piscing eli tsed doeiusmodt empo rloremip sumdo lorsitametc:</b> C onsec tetura di piscin (geli 6,789 doeiusmo dtem-porlo remip sumdo) lor sitame tconsecte tura d ipi-scin gelits. Eddo eiusm od temporl ore mipsumdol ors it ametc onsecte tu RA dipisci ng eli. Ts eddo eiusm’o dtem porl or emip sum dolor si tametc onsectetura di piscingelits, eddoeius modt emporlo remipsum d olorsitam etconsec te turadipisc inge.</li>\n    <li><b>Adipisci ngelitseddo eius modte mporloremi psumdolo rs itame tcons ectetura dip iscing elit</b>: Eturad ipiscinge litse-ddoe iusmodtem (POR) lor emips umdolorsitame. Tc onsec tet ur adipi scing elitse ddoe iusm odtempo rl OremIP’s umdol orsitametc ons ectetura dipiscingel.</li>\n  </ol>\n\n  </div>\n\n\n<h3 id=\"id-a49b5da9\">Nge litsed doei usm odte mp orlorem ip sumdo lorsi</h3>\n<div>",
+			"content_length": 79950,
+			"content_offset": 14000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

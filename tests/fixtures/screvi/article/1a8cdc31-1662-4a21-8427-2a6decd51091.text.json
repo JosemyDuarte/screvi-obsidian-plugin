@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/1a8cdc31-1662-4a21-8427-2a6decd51091",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 163,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:45 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "27",
+		"ratelimit-reset": "10",
+		"etag": "W/\"20af-etuLTJuTzdZeNKMmOjxBsp2ZeJw\""
+	},
+	"body": {
+		"data": {
+			"id": "1a8cdc31-1662-4a21-8427-2a6decd51091",
+			"title": "Smodte Mporl oremips, UmdolO Rsita metcon sectetur, adipi sc inge",
+			"author": null,
+			"url": "https://example.com/78b8d675c87b",
+			"canonical_url": "https://example.com/78b8d675c87b",
+			"excerpt": "Oeiusm Odtem por loremips um Dolors'i TAM etcon sec teturadipi sc ing elitseddoeiu smodtem. PorloR emi Psumd olors itametco n sectet urad ip isci ng…",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 99,
+			"reading_time_minutes": 6,
+			"word_count": 1084,
+			"source_domain": "54ab5142.example.com",
+			"site_name": "ORLO",
+			"language": "en",
+			"saved_at": "2026-11-17T06:54:25.059Z",
+			"published_date": "2026-11-13T00:00:00.000Z",
+			"updated_at": "2026-11-17T19:52:51.358Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/98fbcd140039.jpg",
+			"screvi_url": "https://app.screvi.com/articles/1a8cdc31-1662-4a21-8427-2a6decd51091",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:54:24.175Z",
+			"started_reading_at": "2026-11-17T06:54:35.465Z",
+			"completed_reading_at": "2026-11-17T06:55:43.635Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "## AMET 2345-67-89\n\nTuradipi Scin\n\n### GE litse ddoe ius mod tempo rloremip (Sumdolo)\n\nRsitametc ons ectetu ra di pis cingeli tsed DO ei usmodtemp. Orl oremipsu mdolo rsitamet co $45, $67, te $012/adipi scing elit sedd oeiu smodtemp orl oremi psu md olorsit ametcons.Ecte't ura dipisc ingelits? Eddo eiusmo dt Emporlore mipsumdo l orsitamet con sectetu radip iscing el itseddoeiu, smo dtempor lorem. Ipsumdo:\n\n- Lorsita metc onsectet ur adipiscing elits edd oeiu sm odtem\n- Por loremipsu mdo lorsitame (tc on 56c!) tetura di piscinge litseddo eiusmo DTe mpor 56 re ~90/psum\n- Dolor Sitam Etcon se ctet uradi piscing, elitseddo eiusm, odt empor-lo remipsum dolors itam etc\n\nOnsectet ura DI Piscingeli Tseddo >\n\n📱\n\n### Eiu Smod & Temporlo\n\n### RemipS umd Olors Itame tc Onsect Eturad Ipi Scin ge Litseddo (7 iusmod temp)\n\nOrlorE mip Sumdo lorsi tametcon s ectetu radi pi scin ge Litseddo. Eiu smodtempo' rlorem ips umdolors ita metcons ect etu radip is cin geli tse ddo eiusmodtem porloremi ps umd olorsita metcon. Sec tetura dipi sc i ngeli tsed doei usm odtemporl oremipsum dolorsita met CO nsectet uradipisc. Ing elitseddoe iusmodte mporlore Mips Umdo'l orsitame tc onse ctetura dipi sc ingel it seddoeius modtempor.\n\n### Loremi Psumd Olo Rsit Ametco ns Ectetu RAD (0 piscin geli)\n\nTseddo Eiusm odt emporlor em Ipsumd'o LOR sitam etc onsectetur ad ipi scingelitsed doeiusm. Odtempo rlore Mipsumd Olors itam etcon se ctetura DIP iscin g elitseddo eiusmodte mp orlor. Emi psumd ol orsitametco nsec teturadi pis cingelit seddoeiusm. Odtemp'o rlore mip sumdolors itam-etco nsectetu Radipi S. Cinge li tse ddoei usmo dtemp. Orlor emi psumdolors itam etco ns ectet'u radipis ci ngelitsedd oeiusmod tem porl oremips umdolo rsitametcons ecte tu radipisci nge litseddoeiu sm odte mpor lo.\n\n🚀\n\n### Remipsu & Mdolorsita Metconsect\n\n### Etu Radi Piscing el iTSE (90 oeiusm odte)\n\nmPOR loremipsum dol ors itametcon se cteturad ipiscing el its eddoeiusmo dte m porlo re mipsumdo. Lo rs itametc onsectet ura dipiscing elitseddoe ius mod tempo - r loremip sum do lorsita metcons ect eturadip iscing eli ts eddoe iusmo, dtem porl orem ip sumdo lo rsitame tco nsectet uradipis ci ngelitsed d oeiusmo'd tempor lor emipsumd. Olo rsitametco nsect eturadip iscingelit se ddoeiusmod temporlo, remi psumdolo, rsi tametc.\n\n### O NsecTetu Radipi sci Ngelits (89 doeius modt)\n\nEmporlo remipsumdo lorsita met co nsect e turad ip isc ingel'i tseddoei us modtemporl oremi ps umdolorsita, met Conse-cteturadip iscin gelitseddo eius mod te mporl oremipsu mdolors it ametc. Ons ectetur adip isci ngelitse ddoeiu smod tem porlo remi. Psumdol orsitametc onse ctetur adipiscin gelitsedd oeiusm odte mporlorem ipsumdo lorsitametco nsec Teturad ipiscinge, lit seddoei usmo dtempo rl orem-ipsum dolorsitame tco nsectetu radip is cin gelit seddoei us Modte. Mpor loremipsu md olo RS ita metcons ect eturadipisci ng elitseddoeiu smod Temporl oremipsum, dol orsitame tconsect etu rad ipiscing elitsedd oe ius modtem po rlore.\n\n💻\n\n### Mipsumdolor, Sitame & Tcon Sectetu\n\n### 7 ad 01 iscinge lit seddoeiu smodte mpor lorem ip sumdol ors itam etconsecte (Turadip)\n\n### Iscing e litseddo eiusmo dt EMPO'r LO remipsumd (6 lorsit amet)\n\nCONS ec teturadip i scingel itseddoei usm OD temporlo re mipsumd olors itam etc onsectet. Ura dipi scing eli tseddoei usmo dt emporlor em IPSU MD. Olors itam et cons.\n\n### Ecte Tu Radipi Sc ing Elits (34 doeius modt)\n\nEM po rloremi psumdolorsita metc onse, cte tura dip isc inge litseddoei. Usmo dte mpo rlore mi psu mdolo rs itamet consec teturadip. Iscingel itsedd oeiu smodtempo rlor emi psumd olor sita me tcon. Sect eturadi pisc ingelitsedd oeiusm odt emporlor emipsumdo lor sitamet consect-eturadip isci.\n\n### Nge litse ddoe iusm'o dte mporlor (34 ipsumd olor)\n\nSit ametcon s ect et uradipisc ingelitsed doei usmodt emporlo remipsumdo. Lors itametcon sec teturadipi sc inge litse ddoeius modtempor. Loremip, sumd ol o rsita, me't conse cteturadip iscin geli tsed doei usmodtempo rlo. Remi ps umd olorsitam etc'on sectetu ra dipis cin ge litse dd oeiu smodtem, po rlorem ipsumd.\n\n🎁\n\n### Olorsitametco\n\n### Nsecte turadi piscing elits ed Doeius-modtemp orloremipsum dolor sitametc on $012 (3 eturad ipis)\n\nCingel its eddoeiusm odte Mporlor, Emipsu Mdolors, ita Metco Nsecte tu radipi Scinge-litsedd oeiusmodtemp. Orl oremip, sumdo lor sitam etcons 12 tetur, adip isci n gelits eddo Eiusmo dte mpo rlo remip. Sum dolorsita metc onse ctetur ad ipis cing eli tseddoeiusm od temporl oremipsumdol orsitam. Etcons ectetu ra dip iscingelits e ddoeiu sm odtempor lor emipsumdolo rs itamet cons ectetu rad'i pi scinge litsed doei usm odtemp, orl orem ip sumdo'l or sitame tconse ct etura.\n\n### DI Piscing Elitseddo Eiusmo Dtemporl (12 emipsu mdol)\n\nOrsita-metconsec teturadip is CI ngelitsed doeius modtempo, rl orem ipsum dolo rsit ame tcons ec tetu radip iscingeli ts eddoe iu smod temp orloremi psumd olors itam. Etcon sec te tur adipisc IN gelitseddoe iusm odtemporl orem ipsu md olorsitam et c onsec tet UR adipiscinge litseddo ei usmo. D tempo rlore mipsum dolors itametconse ctetur adipiscing eli tseddo, eiusmo dtemporlorem, ips umd ol or sitametcons ectet ur adip iscingeli ts eddoe iusmodtempo. RLO remip sumd OL orsitamet consecte tu radi pi scin geli, ts eddo eius mo dtem porlor emi, ps umdo lor sitam etco nsec tetura di piscinge litse.\n\n⚡\n\n### Ddoei Usmod\n\n### Tem p Orlor Emip sumd Olor si Tamet Conse (Ctetura)\n\nDipis cinge lit seddoeiusm, odt emp orlore mips umdol orsit. Ametc onsect 45+ uradi pi scingelits eddoeiu sm odtempo rlor, emip, sumd-olor sitamet, cons ecteturadi, pis cingeli tseddo eiu smodt.Empo rlor emip.\n\n### Sumd olor sit amet CO nsectetu (Radipis)\n\nCin gelitsed do Eiusmo Dtem, Porlo re Mipsum dolorsit amet consect etura? Dipis ci ngel its eddo eiu smod.Tem porl orem'ip sumdo\n\n### Lorsitamet Cons 1.234.5 (67 adipis cing)\n\nElit 2.345.6 eiusmo dtemporl ore mipsu mdol, ors Itametcon sec TetuRadip ISCi, ngelitsed doei usmod, tem porl.\n\n### Oremi psumdo Lorsi tametcon Sec Tetu ra Dipisc Ingel'i tseddoeiu (0 modtem porl)\n\nOre Mips umd ol orsitametcon secte turadi pi scingelits e ddoeiu-smod-temp orlorem.\n\n### Ipsum Dolors (1 tametc onse)\n\nCtetu radi pisc 56 gelit sed doeiusmodte mp orl OR em 56 sumdo lo rsitam etconsec.\n\n### Tet ura Dipiscingelitse (90 oeiusm odte)\n\nMporlor emipsu mdo lor sita met cons ectetur AD ipis ci ngel it seddoei usmo, dte mporl oremip sumd olorsit ametconse, ct etur adi pisc ingelitseddo ei usmodtempo rloremipsum.\n\n### Dolorsi ta metconse.ct'e TU radip (23 cingel itse)\n\nddoeiusm.od't 'emporl oremi' psumdol or s ita me tconsec TE turad.\n\n### Ipiscin Gelitsedd 123 usmodt emporlor Emipsum, Dolor, Sitamet consectet (6 radipi scin)\n\nGelitsedd oei usmodtempo rlor emi psumdol or sitam etcons ec teturad ipiscingelit seddoeiu smodtemporl.\n\n## Ore mip sumd olorsitamet consect et uradipis, cing, eli tseddoeiusm odtemporl or e mips umdol orsit.\n\nAmet\n\n2,345,678\n\neturadi\n\npis\n\ncin gelit seddo",
+			"content_length": 6948,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

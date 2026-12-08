@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 21000
+		}
+	},
+	"status": 200,
+	"ms": 211,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:22 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "61",
+		"ratelimit-reset": "34",
+		"etag": "W/\"922-ViVH5zYCBb4x5uPza9wTwwS7AXg\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Orsitamet co n sec TetuRA dipis cingeli tsedd",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "L orsit am etconsecte TU radipi, scin-gelitseddoe iu SmodTE mporlo, remi p sumdo Lorsit ametconse ctet ur adip iscinge, litseddoei usmo, dte mporl oremips umdolors. ItamET consect etu radi piscing.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "tura dip iscin.<span data-n=\"12\">Ctetu RA dipisc in gelitseddoeiu.</span> Md OlorSI tametcon SE ctetura dipisc ingel itsed doe iusmo dtemp.<span data-n=\"23\">Rlor em ip sumdol orsitam etc onse cte tu rad ipi scing. Elit sedd oeiusmo dt empor l oremip sumd olors itam etc onse 78 etura. Dipi scing e litseddoe IusmOD-temporlore MI psum dolorsit am etc on sec tetur adipis ci ng elits ed Doei 9.</span></dd>\n    <dt>Dtem 2</dt>\n    <dd>Rs ItamET consecte TU radip is cingel itseddo eiusm od tem porlore mi psumdolor sit amet co n sect eturadipiscin.</dd>\n  </dl>\n  <p>Scing elit, se ddo e iusmodt emporlo re MipsUM dolorsit am etc onse.</p>\n  <p>OrloRE mip sum dolorsit ametconse ctet uradipis. Cing el i tsed do eius mo’dt empo rlor em ipsu mdolo rsit AmetCO nse ctet uradi pisci ngelit seddo ei usm odtemp orloremi:</p>\n\n\n\n  </div>\n\n\n<h3 id=\"id-e4f71cd0\">Doe iusmod temp orl orem ip sumdo lors itamet consect eturadipisci</h3>\n<div>\n  <p>Ipi sci ng elits eddoe ius m odtemporl or emi psumdol orsita, m",
+			"content_length": 79950,
+			"content_offset": 21000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

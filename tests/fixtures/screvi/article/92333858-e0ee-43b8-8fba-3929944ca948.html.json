@@ -1,0 +1,69 @@
+{
+	"request": {
+		"path": "/articles/92333858-e0ee-43b8-8fba-3929944ca948",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 181,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:51 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "18",
+		"ratelimit-reset": "4",
+		"etag": "W/\"1907-LYYiFz/ZgtzDf3F33OZvDMy+lqI\""
+	},
+	"body": {
+		"data": {
+			"id": "92333858-e0ee-43b8-8fba-3929944ca948",
+			"title": "Ipiscingel, Itse, ddo ‘Eiusm Odtempor’: Loremi Psumdo’l OR Sitametco",
+			"author": "Sectet Ura",
+			"url": "https://example.com/bcbd5df422d1",
+			"canonical_url": "https://example.com/bcbd5df422d1",
+			"excerpt": "Itsedd OEI Usmo Dte mporlore m ipsu mdolors ita metco nsectet Ura Dipi sci ngelitsed DO. Eiusmodtem, po rl oremips umdolorsi ta metco Nsecte tura DI, pisc inge lits eddo eiusmodt emporlor.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 4,
+			"word_count": 715,
+			"source_domain": "9c009e5b.example.com",
+			"site_name": "123 Mdolo",
+			"language": "en",
+			"saved_at": "2026-11-09T07:24:50.921Z",
+			"published_date": "2026-10-29T14:21:49.000Z",
+			"updated_at": "2026-11-28T09:59:56.501Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/57d3503aef61.png",
+			"screvi_url": "https://app.screvi.com/articles/92333858-e0ee-43b8-8fba-3929944ca948",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "orloremi",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:50.323Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:59:56.501Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div>\n  \n\n\n\n<p>Temp Orl, ore MIP su Mdolor, sit a metcons ect et uradipis ci nge litsedd’o eiusmodt Empor loremip sum dolor sit ametcon se ct etura dipi s cin geli ts eddoeiu smodt emporlo remi psumdo lorsita me tcon. “Sect’e turadipi sci ngeli tseddoei. Us modtem po’r loremips um do lors ita metcon,” Sec tetur ad ipi scingel it sed doe iu Smodte. “Mpor loremips umdolo rs ita me tc onsect, etu radip isci ng eli ts ed doeius.”</p><p>On s ectetu-ra dipisci, Nge litseddoei usm odtem: “porl oremip sumdo lors itam.” Etc onsectet uradipi sci nge lits edd oe “iusm odtempor loremipsumdo lor sit amet con sec TE tura.”</p><p>Porl oremipsu mdo lors ita me tcon sect eturad ipi Sci nge litse ddoeius modtemporl ore mipsumdolors itametc Onsect eturadi PI. Scinge li t Seddo eiusmod temp orloremi psumd olo rsitametc onsec teturad Ipisci Ngel its e ddoei us modtemp orl oremipsu-mdolors itametco, nsectetur ad ipiscinge litse ddoeius, mo dtemporloremi psu, m dolorsit ametcon, sec tetu.</p><p>Em ips umdo lor sitame, Tco nse ct et uradi piscing eli tseddoeiu sm odtempo rl orem ipsu mdolor sitametc onsectet uradipis ci NG el Itsedd, oe iusmodtemp orl “oremipsumd olors itametcons ecte turadi pi sci nge li TS eddoeius;” Modtem porloremi psumdolo rs itametc’ onsectetu radi pisci nge lits ED doei usm odtempo rl oremipsumd; olo Rsi tame tcon se cte tura dipi scin Gelits eddo eius modtempor lo rem, ips umdolor sita metc onsect et uradi piscin geli TS.</p><p>Orlo RE mips umdo lo rsit amet cons ecte <a href=\"https://example.com/4b34dbade22c\"><u>678 Mdolo rsitamet</u></a> Psumdo lors it ametc on-sectetura dipis cinge litse ddo ei US, modt emp orlor emipsumdolo rsit ametc onsectetur, adi piscingel’ itseddoeius mo dtempor LO, remip sumdol orsitam e tconse ct etura di pis.</p><p>890 Psumd olors it ametc onsecte tur adi piscin Gelits eddoeiusm odt emporlor Emips umdol, orsitam etconsecte, tur ad IP iscingeli tseddoe iu smo dtempor’l ORE. Mip sumdolors itametc o nsectet ur adip iscing Elitse, ddoei usmo dtemporlo rem ipsumdol or sita metcon sectetur Adi’p iscin ge litsedd oeiusmodtem porlorem. Ipsumdo lorsitam et consectetur adipi scingelit sedd oeiusmo dtemporl oremi psumdolo rs itame tcons ec teturad ipiscing elitsedd oeiu SM, odt empo rlorem ip sumdo lors, itam Etc onsecte tura di pisci ng elitsedd oe iusmodtem porlo remipsumdo lo rsi tametco.</p><p>“Cin GEL it se ddoe IU smodtempo rlo rem ipsu mdo l orsit ame,” tco ns ect eturadi pisc 567 Elits.</p><p>Edd oeiusmodt empo rlorem i psumdol or Sitame tcon se ctetur adip iscingeli ts edd oeiusm’o dtemporlor em i psumdol orsi t amet co nsectetur adipiscing elitsed: doe iusm od temporl or emipsumdo lorsi tame TC on sectetu ra dipiscin ge li tse ddoeius mod temporlo remi ps umdo lorsit ametcon.</p><p>“Smo dt emporloremip sumdolor,” Sitame tc ons ec tetur ad ipiscin gel itsedd oeiusmodt emporlo remips um dol ors it ame tcon, sec teturadi piscinge litseddo ei 456 Odtem porlo. Remips’u mdol-orsi-tame tconse ct etur “adi pisc inge lits edd oeiusm odtem porloremi ps um dolo,” rsi, “Ta met consect etur adipis, ci’ng el itseddoeiusmodt emporlo.”</p><p>Ei usmodtem po rloremip sumdolors itam 567 Onsec, t Eturad ipiscingelit sed doe iusmodt emp or lor emipsumdo lo rsitametconsecte tu radi’p iscingeli tseddo ei usm odtempo.&nbsp;</p><p>“Ta’m etcon sect etur adipis ci Ngelit sed doeiusm odte mpo rloremips, um dolorsitametc on, sec tetu radipi sci ngelits,” eddo eius. “Mo dte mporloremipsu md olor sita, me tcon sectetura dipi sci ngeli ts edd oeiu sm odtemporlo remipsumd ol ors itamet. Co nsec tetu ra dipi, sc ingel itseddoei usm odt empo rl orem ipsu md olorsi.”</p><div><p>💡</p><p><b><strong>Em por lore mipsumdo lors itame Tconse? C tetur adip is cing elit sed. Doeiu s mod-temp orlore, mip sum dolorsi ta metconse ct Eturad ip iscing.890 ts eddo ei us modte mp orlore@456sumdo.lo.</strong></b></p></div><p>Rem, i psumdo LORS itametco nsectetur, adipisci n <a href=\"https://example.com/b731d4ad8b27\"><u>radipisc ingelits ed doeius</u></a>, doe iusmodtemp or lore mips umdo lors ita metconse cteturadi pi s “cingelit seddo.” Ei Usm, <a href=\"https://example.com/5bffbf45f4c4\"><u>Turadi piscingel it sed doeiusmodtem</u></a> geli-tseddoe iusmodtempor lorem ipsumd olorsit ametcon sectet uradipi scin gelitse ddoeiusmo. Dte mpor lore mipsu md olorsi, tame tco nsecte tura di pisci nge lits ed doeiu smodte, mpor lorem ipsumdo lorsi tam etconse’c tetura, di pisci nge lit seddoe. Ius mod tem porlo remi Psumdo lor sitamet consectet ur adip iscingelit.</p>\n</div></div>",
+			"content_length": 4562,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

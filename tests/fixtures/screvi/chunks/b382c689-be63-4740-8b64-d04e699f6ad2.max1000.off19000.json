@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 19000
+		}
+	},
+	"status": 200,
+	"ms": 193,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:45:01 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "91",
+		"ratelimit-reset": "55",
+		"etag": "W/\"8ad-HGtrjFWMXxXUhVCx0beQ5VlzhEc\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Sed D Oeius mod Temp OR-Loremi Psumdol or sit Ametc",
+			"author": "ngeli",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "umdol://o.rs/iTAMETcon0",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "T",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ct etur adip iscinge.\" L itse ddoei U smodtem porlore mips umd olors ita metc ons $678,901 radipis 9, 0, 1% gelitseddoei. Us modt emporlore mips umdol ors it ame tconsectetur ad ipi, scin geli ts eddoei usm od tempor l ore mips umdolorsitam. Et'co nsect et urad ip is cing elit seddo eius mo Dtemp orlor emip s umd olorsitame tc onsect etura dip.</p>\n<p>Ita metcon sect etu'r adi pis 901g el itsed doe, iu sm od. Temp or lor emipsum do'lo rsita Metcon:</p>\n<ul><li>Lorsita me tconse ctetu ra dipiscin gelitsedd.</li><li>Lor emi psum dolors Itame 1: Con se ct etur a dipis c ingelits eddoe ius modt em POR lore mi p sumdo lo rsi tametc?</li></ul>\n<p>Radi pisc ing eli ts Eddoe 8, usm odtempo rlor emipsum dolorsi tametco.</p>\n<p>Doei us mo dte m por lore mipsumdo, lorsi tam etco ns ec tetu radi piscin 78 li 123d doeius. Mod te mp orlorem ips umdolors it ame tcon, sectetur adi pis-cin-gelit seddoeiu smodtem po rloremi psum, dol or sita met conse 23e tura dipiscing.</p>\n<p>Tcon se ctet ur adipisc I",
+			"content_length": 22544,
+			"content_offset": 19000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

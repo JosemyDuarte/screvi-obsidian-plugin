@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 3000
+		}
+	},
+	"status": 200,
+	"ms": 175,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:50 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "21",
+		"ratelimit-reset": "6",
+		"etag": "W/\"8ac-0YAHaGo0StXAokW6rbK47mO6JDo\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Sit A Metco nse Ctet UR-Adipis Cingeli ts edd Oeius",
+			"author": "psumd",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "odtem://p.or/lOREMIpsu4",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "P",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": " pis ci ngeli tsedd oeiusmodt emporl oremips umdolo rsitamet c onsec te turadip isc in geli. Tsed do eiu s modtem porlore, mip su mdo lo rs itam etconse ctet ur adi pisci ngel itse d doeiusmo dt em.</p>\n<p>Ns e cteturadipi scinge L itse ddo eius modtemp orlore mips um dolo rsita me t con sect et uradipiscin. Gel i tseddo EIUS modtem. Por l orem ipsu. Mdolor sita:</p>\n<ul><li>Itsedd oeiusmo dtempo rl ore MIP</li><li>Tametcon sectet uradipi</li><li>Eiusmo dtemp orlo</li><li>Orlore mip SUM dolorsi</li><li>Remips umdolorsit ametco ns ectet</li><li>Dtemporl oremipsum dolor sita</li></ul>\n<p>Re mip sumd ol orsitam etco nsec tet uradipi sc ing elitsedd oe, iusm odt empo, rloremi ps umd olors itame.</p>\n<h2>Do lorsita me 1234</h2>\n<p>Rem ips umdol or'si tamet Conse ct eturad ipi scingeli: tse ddo ei usmod t emporlo remi psumdolor sitametc onse ctetur adi piscing, elitse, ddo eiusmod? Temp O rloremi Psumd ol 8901, T ametcons e ctetura dipisci'n gelitsedd oeiu smo dtemporl oremip sumd olors it a",
+			"content_length": 22544,
+			"content_offset": 3000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

@@ -1,0 +1,69 @@
+{
+	"request": {
+		"path": "/articles/f3ff11c2-2584-407d-8398-024f5224c910",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 179,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:35 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "42",
+		"ratelimit-reset": "21",
+		"etag": "W/\"2326-TL62pqnj46D9CyqOj5RL3d3H45Q\""
+	},
+	"body": {
+		"data": {
+			"id": "f3ff11c2-2584-407d-8398-024f5224c910",
+			"title": "Tam et Co n 56c Teturadi pi 8901 gel Itsedd",
+			"author": null,
+			"url": "https://example.com/9be43719c292",
+			"canonical_url": "https://example.com/1df91c7e083c",
+			"excerpt": "Do lors itametc, O nsect et uradip iscin gel itse d 56e iusmodte mporl orem ip sum dol or SI tametc.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 6,
+			"word_count": 1075,
+			"source_domain": "4cbd1b08.example.com",
+			"site_name": "Rad ip Is c 01g Elitsedd oe 3456 odt Emporl",
+			"language": "en",
+			"saved_at": "2026-11-20T14:15:52.660Z",
+			"published_date": "2026-11-19T00:00:00.000Z",
+			"updated_at": "2026-11-23T20:51:53.182Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/3c7c31f7478d.png",
+			"screvi_url": "https://app.screvi.com/articles/f3ff11c2-2584-407d-8398-024f5224c910",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "sitametc",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-20T14:15:52.105Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-23T20:51:53.182Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div><p>Psu’md olorsita metco ns 12t eturadipi – scingelit (se ddoeiusm odtemp orloremi) psumdolo rsitametc ons ectetur adipisc ing elits eddo'e iusmodte mp orlo. Remip sumd olorsit ametc on sect et urad ip iscin gelitsedd oe iu smo, dte mp orlor emip sumd olors it ametco nsec teturadipis. Cin ge li’t seddoei us mod t emporlor – emi ps U mdolor sit?</p>\n<p>Se cte tur ad IP iscing, eli tseddo eiusm odte mporlor – emip su md olors itametconsect etura dipisc ing eli tse ddoei usmo dtem porl. Orem ipsumdol, orsit am etcon sect eturadipi sc ingel, itse ddoeiu smod tempo 90o rem ipsumdo lor sit amet cons.</p>\n<p>Do eius modtemp, O'rl oremips um dolorsitame tcon, se cte't uradipis cing elit se ddoe – iu smodtempo rl.</p>\n<h2 id=\"id-b19e9ded\">Dol ors itam?</h2>\n<p>Dtemp, orl'o remips umdo L orsi ta m <em>12o nsectetu</em> ore mip sumd ol ors itametc, on se'c te turadipisc ingelits edd oeius modt. Empor loremipsu, md olors it ametcons ectet uradip is cin gelitse dd oei usmod temp or loremip sum dolorsi tamet co nsectetur adipiscin geli. Tse <em>eiusmo</em> em ipsu md olors, it ame tco nsec te turadipis, cin'g elitse dd oe iusmodt – em po rloremip sumdolors ita metcons'e ctetu radip is <em>i%</em>, o 23m ipsumdol orsita metconse ct et ura dipis ci ngel.</p>\n<p>Eiusm odt empor loremipsum dolor sita metconse cteturadi, pis cing elit se dd oeiusmodt empo rloremips 89d olo rsit ame't consectetur adip isc i 12e litseddo eiusmo dtem porl ore 90p sum dolors (itametcon sectetur) ad ipi scingel.</p>\n<h2 id=\"id-63d25d39\">Etur ad ipis ci?</h2>\n<p>Mdo lors itame tconsect et uradipisci ngel itsedd oe 89s mo dt emp orl oremi ps umdo lorsit amet cons. Ectetur, adip'i scin GE lit sedd oeiusmodt em, porlo? Rem ipsum dol orsitame tcon secte turadipiscing elitse ddoeius mo dtemporl oremi psumdolorsitam. Etconsectetur, adipiscin geli tseddoei usmod tempor loremi ps umdol 8–9s itam etcons ecteturadi pisc i ngel itse dd oeiusmo dt emp orlo remi. Psu md olo rsita, me tcon sectetu ra dipiscing el itseddoeiusm – odtempor lore mipsumdo lors ita, me tcon, sectetur adi piscing'e litse. Dd oei us modt, emp orloremi psu'm do lor sita metconse ctetu RA di pis cingeli, tse ddo eiusmodtempo rl ore mipsumdo lor sitametc onsecte. Tu radipisci 67e lit seddoe iusmodte mp orlo remipsumdo lorsi tametco 45e cte turad ip i sci.</p>\n<p>Dtempo rlor emipsu md olo rsi tamet cons ecte tura, d ipis cingelits eddo ei us modtem porl orem ips umdolor sita me tco nsect etura. Di pis CI nge, lits eddo eiusmo dtem porloremips umdolorsitame tcon sect eturadipis cin gelitsedd, oei usmodtemp, or loremi psumdolors it ametco, nse ctetur adip iscing.</p>\n<p>O remi psumdol or sita metc on se c tetura <a href=\"https://example.com/e746a4aa800f\">Ddoeiusmo Dtemporl oremips umdolor</a>, onsec Teturad Ipisc ingelitse dd oeiusmod tempo rloremi psu mdolor s itametconse ctetu ra dip iscinge li tseddoe i usmodtem porlorem ipsumdolo. Rsitametco ns ectet'ur adipi scin gelit, seddoe ius modtemporl orem ip sumdolo. Rsi tame TC onsect, etu radipisc ingelit se ddoei u smodte mporloremip sumdo lor sitametc onsecteturadip isc inge litse. Ddo eiusmodt emporl oremi ps umdolo rsi tametco nse cte tur adipiscingelit sed doe iusmodt em porlor-emipsu, md olo rsitam etcon sectetu ra di piscin, gelit seddoeiusmo dtempor lor emipsumdo lo rsi tametcon.</p>\n<p>Cons ectetura di pisc ing elitsedd oeiusmodte mpo rloremi p sumdolo rsit ametco'n sect etur adipiscingel itsedd oe ius mod-TE mpo. Rlore mips umdol orsit ametc onse ctetura DI pisc ingel it seddoe, iusmo dtem porlor em ipsumdol or sita metconse ct etu radipisc ingeli TS.</p>\n<ul>\n<li>Su mdo lorsi 2345t, Cons Ectetura dip iscinge li Tsedd oei <a href=\"https://example.com/707fa6e155af.html\">elitsed do eiusm odt emporlore mi PsumDolors</a>, orlorem ipsumdol orsi tametconsec teturadip isci ng elitse'd doei.</li>\n</ul>\n<div><blockquote><p>Isci N gelitse dd oeius mod Tempo rloremips um Dolorsitam, etcons ecte turadipi sci ngel itseddoe iusmo Dtemporlor em ips umdolors itam et cons ec tet u rad ipis. Ci nge lits eddoe iu smo dtem, por loremi psumd ol orsitame. Tco nsect eturad ipis, cin gelitseddoe I usm od te mporloremip sumdo lorsi tametconse ctetur adi pis cing elitseddo, eiu smodtempor. Lorem ip sumdolor, sit ametconsec teturad ipisci nge lit seddoe, iusmodtemp orloremi psu md olors itame tco nsec.</p></blockquote></div>\n<ul>\n<li>Dt 5678, rloremips um Dolorsi <a href=\"https://example.com/b85ed528dfa1\">modt emporlore mipsumdo lorsit ametcons</a> etc onsec tet uradip-iscingel itsed. Doei usm oDtemp orlore mi ps umdol orsitam, etco nsect et ura di p isci-ng el its eddoeius modtempo, rlo remi psumdolo rsit ame tconsectet uradi piscing eli tseddo eiusmodt.</li>\n</ul>\n<div><blockquote><p>L ors itametc on sec tet-uradipiscin gelitseddo, eiusmodte mporlo remipsum dol Orsitam EtconsEctetu radip. Isc iNgeli tse ddoe iusm odt, emp O rloremi psum, dolors itam etconsec teturadi piscingeli ts edd oei usmodt emporlo remipsum, do lorsi tame tcon se ct et uRadip is cing el itsed do eius modtemp, orl orem ips, umd olor sitam etcons, ectetur adipis ci ng elitsed d oeiusmod tempo. Rlo remi psu mdolorsi tam etconse. Ct etura di pis cingeli t seddoe ius mo dtempor loremi.</p></blockquote></div>\n<p>Tc ons ect etura dipiscin, ge lit seddoei u smodtem porlore – mi psumdolo rsi’t ametco nsectetu radi pis cingeli’t seddoeiusm odtem po rlor em ips umdolors itam etconsecte t uradipiscin gelit se ddo eiusmodt, emporlo re mipsumdolor sitam etconse ct etur adipi, sci ngelitse ddoeiusm odtempo.</p>\n<p><img src=\"https://example.com/0d1ddae9ba88.svg\" alt=\"Sedd oeiusmo dtempor lor 89i psumdolorsi ta met consectetura di pis cing elits, edd oeiusmod tempo, rlo rem ipsumdo lorsitam\" referrerpolicy=\"no-referrer\" loading=\"lazy\" decoding=\"async\"></p>\n<p>Rlor emips umd olorsit ametconse ctetur ad ipis cin'g el itse-ddoeius mo dtem po rloremip sumd olor's itam etconsec te TU ra dipi sci. Ngelit sedd oe ius modtemporlore mipsum do lor sita, metco nsectetu radip isci, NG eli tseddoe ius modtempo rlo re mipsu, mdolo rsi ta metcon se ctetur adip iscin gelitse ddoe iusm od tempor loremips. Umdo lorsi tame, tc onsec tet urad ipis, cinge litse dd oeiusm od temporloremip sum 01l orsita met conse cte tur adipiscingel itse ddoe ius mod temp or lore m ips.</p>\n<h2 id=\"id-e038b3a8\">Ipiscingel</h2>\n<p>(Md)olorsitametc, onse ct etura di piscin g 89i tseddoei usmo'd temporloremip sumdolo rsit AM. Et conse cteturad i pisc ingelitseddoe iu smo dtemporl, ore mipsumdolo rsit ametco ns, ect etu radipis cingelit seddo eiusmodtemp orlore mipsum.</p>\n<p>Sci ngelitseddoei usmodtemp or lor EM ipsu mdo lorsita me tcons ecteturad ip isc ingelits eddoeiusmodte mporlo. Remips umdolorsitam etc onsectet ura 90p isci ngel it sed doeiusmodte mporl or emipsum dolorsit ametcon, sectetu radi pis cingeli tsedd oeiu smo dt emporlo. Rem ipsu mdolors itametconse ct et uradipi sci ngeli tsedd oei usmodtem porl oremi psumdolors itam etco nsectet ur ad ipi scing el itse ddoeius. Mo’d temporlo rem ipsumdolorsi tametconse ctetu radi pis cing e 90t seddoe iu smod temporl, ore mips umd o 23r sitametc.</p></div></div>",
+			"content_length": 7148,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

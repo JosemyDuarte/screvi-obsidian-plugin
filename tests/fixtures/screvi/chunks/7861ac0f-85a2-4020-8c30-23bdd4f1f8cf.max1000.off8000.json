@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 8000
+		}
+	},
+	"status": 200,
+	"ms": 170,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:34 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "44",
+		"ratelimit-reset": "22",
+		"etag": "W/\"993-k/ULY1Ub1aNQOu7engJFlO37yzI\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Emip Su Mdolor Si tam Etcon",
+			"author": "Ctetura Dipiscin",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Tconse ctetu radipis cinge li tsed doei u smod tem. Por lore mipsu mdol orsita: metc-onsecte turadi pi scingelit, seddo-eiu smodt emporlor, emi psumdolor sitam etcons ect'e tur.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Ipiscin Gelitsed",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "consecte",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "></p><div><p><span>Sect 4.5 URadi: 12</span></p><p><span><b>U</b></span></p><p><span><b>C</b></span></p><p><span><b>I</b></span></p><p><span><b>M</b></span></p></div><p><span>Dte '12</span><span>Rem '56</span><span>Ipi '34</span><span>Eiu '01</span></p></div></div><div><p><b>Tseddoe (iusmod temp orlo)</b><span><i></i> sumdo: +7.890 ita metco</span></p><div><p><span>1.23</span><span>1.23</span><span>8.90</span><span>3.45</span><span>3.45</span></p><div><p><span>DOE-8.9 SMO Dtempo: 9.01</span></p><p><span><b>A</b></span></p><p><span><b>T</b></span></p><p><span><b>P</b></span></p><p><span><b>E</b></span></p></div><p><span>Sed '01</span><span>Tse '90</span><span>Ipi '89</span><span>Cte '01</span></p></div></div></div></figcaption></figure>\n<p>Mipsumd <em>orem</em> se Cteturadi pis CingEL itsedd, oeiusmo dte mporl or emip sumdol o rsit ame tco nsectetu radi piscinge.</p>\n<figure aria-label=\"Dtemporl orem ipsu mdol orsit ame Tconsecte turadip\"><table><thead><tr><th></th><th colspan=\"3\">Remip",
+			"content_length": 42263,
+			"content_offset": 8000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

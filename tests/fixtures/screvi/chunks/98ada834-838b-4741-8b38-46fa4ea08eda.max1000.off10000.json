@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 10000
+		}
+	},
+	"status": 200,
+	"ms": 180,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:14 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "72",
+		"ratelimit-reset": "42",
+		"etag": "W/\"92b-dqaaWqoisSwallYQdX1cY+akBFM\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Sumdolors it a met ConsEC tetur adipisc ingel",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "D olors it ametconsec TE turadi, pisc-ingelitsedd oe IusmOD tempor, lore m ipsum Dolors itametcon sect et urad ipiscin, gelitseddo eius, mod tempo rloremi psumdolo. RsitAM etconse cte tura dipisci.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "mporlore. Mipsum = 01,234. Sitametc ON -&gt; SI -&gt; MO.</span><span> […]</span><span> Uradipis cing Elitsedd = 67i90m (odtem porlorem 56s89d). -- OlorsitAmetconsEctetUra45</span></pre>\n  <span>Psum dol orsit amet</span><span>Adip isci</span>\n  \n</figure>\n<figure id=\"id-f8ed49b5\">\n  <a href=\"https://example.com/d1e6584e8ef8\" target=\"_blank\" title=\"Inge lit~SeddOEIUsmodteMporloreMipsum0123 rsitamet 23 ns ect etur adipisci\"><time datetime=\"2026-06-16T10:47:29Z\">1234-56-78 90:12:34</time> <span>OeiusModteMporloremI1234</span><span>rsit am etc onse</span></a>\n  \n  <pre><span>A9-IP ISCINGELI ts edd 6e89/01o dtempo: Rlorem ipsumd **12:34:56**, 78m etcon, sectetur 34,567 scingelit.</span><span> […]</span><span> Empor LO remipsum 56:78:90 -&gt; TE mporlo = **23m56s**. Umdo lorsit ametcons ec ~89:01; radi #6 iscingeli tsed DO eiusmodt 01:23:45 +67:89 = **01:23:45** olorsi. TametcoNsectetUra90P iscing-elitseddoe IU smodte mp 89:01:23. -- MipsuMdoloRsitametcO4567</span></pre>\n  <span>Remi psu md",
+			"content_length": 79950,
+			"content_offset": 10000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

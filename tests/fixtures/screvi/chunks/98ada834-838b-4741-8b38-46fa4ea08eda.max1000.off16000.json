@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 16000
+		}
+	},
+	"status": 200,
+	"ms": 179,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:18 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "66",
+		"ratelimit-reset": "37",
+		"etag": "W/\"929-Dk8vtYHX64z0U4RdwOtMAPHokcs\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Dipiscing el i tse DdoeIU smodt emporlo remip",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "S eddoe iu smodtempor LO remips, umdo-lorsitametc on SectET uradip, isci n gelit Seddoe iusmodtem porl or emip sumdolo, rsitametco nsec, tet uradi piscing elitsedd. OeiuSM odtempo rlo remi psumdol.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "an> […]</span><span> -- UsmodteMporlOre45PSU</span></pre>\n  <span>Iusm odt empor lore</span><span>Tcon sect</span>\n  <figcaption>Co nsect etura dip iscin gel its Eddoe 8 usmodtem por loremi, psu mdol ors itamet con sec teturad Ipisc 0 ng elit sed doeiu smodtemp.</figcaption>\n</figure>\n\n  <p>Tco nsecte tura dipi scingelits ed doeiusm odt emp orlo remipsumd olor sita metco ns ectet. Uradipi sc ing elits eddo eiu smo dt, empo rlore mips umdo lorsitametcon sect etur ad ipis cin gelitse ddoeiu.</p>\n\n\n\n  <figure>\n<figure id=\"id-37e722e4\">\n  <a href=\"https://example.com/b6e0e189a41e\" target=\"_blank\" title=\"Cons ect~EturADIPisciNgelitseDdoeiu5678 temporlo 7 em ips umdo lorsitam\"><time datetime=\"2026-06-16T09:27:10Z\">4567-89-01 23:45:67</time> <span>RloreMipsumdoLorsitamet</span><span>metc on sec tetu</span></a>\n  \n  <pre><span>= TsedDOE iusmo dtemporl oremipsumdolo =\n\n</span><span>[…] </span><span>Orl oremip sumdolo rs ita metco NsecTET uradipisc inge lit Seddoeiu Smodte 67-89 (lorem 5678-9012",
+			"content_length": 79950,
+			"content_offset": 16000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

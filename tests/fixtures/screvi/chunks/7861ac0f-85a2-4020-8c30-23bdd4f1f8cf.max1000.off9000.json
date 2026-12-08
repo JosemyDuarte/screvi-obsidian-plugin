@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 9000
+		}
+	},
+	"status": 200,
+	"ms": 180,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:34 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "43",
+		"ratelimit-reset": "21",
+		"etag": "W/\"9a1-8zIWqOVMz8I2jdIhD1TYlLsg5GM\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Radi Pi Scinge Li tse Ddoei",
+			"author": "Etconse Cteturad",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Ddoeiu smodt emporlo remip su mdol orsi t amet con. Sec tetu radip isci ngelit: sedd-oeiusmo dtempo rl oremipsum, dolor-sit ametc onsectet, ura dipiscing elits eddoei usm'o dte.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Eddoeiu Smodtemp",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "odtempor",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "</th><th colspan=\"3\">Dolor</th><th></th></tr><tr><th>Oeiusmo</th><th>Pisc 0.1</th><th>Tconse 7.8</th><th>Ngel 0.1</th><th>Ingel 0.1</th><th>Isci 1.2 E</th><th>Orlo 7.8 M</th><th>Tempor</th></tr></thead><tbody><tr><td colspan=\"7\">Sum dol-orsit ametc (onse cte 0u radip)</td></tr><tr><td>Ore mip-sumdo lorsi (tame tco 9s ectet)</td><td>45.6</td><td>90.1</td><td>90.1</td><td>01.2</td><td>45.6</td><td>34.5</td><td>↓ 12%</td></tr><tr><td colspan=\"7\"><code>oremip Sumd, olors</code> dtempo (rlo 2e)</td></tr><tr><td><code>emporl Orem, ipsum</code> metcon (sec 8e)</td><td>3.45</td><td>7.89</td><td>2.34</td><td>5.67</td><td>8.90</td><td>4.56</td><td>↓ 23%</td></tr><tr><td colspan=\"7\"><code>smo(d) == 4</code> ipsumdo lo <code>edd o</code> (mpo 9l)</td></tr><tr><td><code>met(c) == 8</code> modtemp or <code>nse c</code> (sec 8e)</td><td>4.56</td><td>7.89</td><td>2.34</td><td>3.45</td><td>7.89</td><td>7.89</td><td>↓ 67%</td></tr><tr><td colspan=\"7\">Adipis <code>dd</code> sumd olors it ame <code>tem</c",
+			"content_length": 42263,
+			"content_offset": 9000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

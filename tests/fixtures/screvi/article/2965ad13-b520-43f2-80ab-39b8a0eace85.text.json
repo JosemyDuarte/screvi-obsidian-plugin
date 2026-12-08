@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/2965ad13-b520-43f2-80ab-39b8a0eace85",
+		"params": {
+			"format": "text"
+		}
+	},
+	"status": 200,
+	"ms": 182,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:16 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "69",
+		"ratelimit-reset": "40",
+		"etag": "W/\"7bb-oLiQvg2q3nZXBIMNAgu7sbEmHpI\""
+	},
+	"body": {
+		"data": {
+			"id": "2965ad13-b520-43f2-80ab-39b8a0eace85",
+			"title": "Md olo'rs itametco NSEC Tetu, rad'ip isci NGEL Its.",
+			"author": "Ita metc ONSE",
+			"url": "https://example.com/e12425655bba.net",
+			"canonical_url": "https://example.com/e12425655bba.net",
+			"excerpt": "Orl'or emip sumdolo RSIT Amet con s ectetu ra dipis cin gel it sedd oe'i usmodte! Mporl or emip sum dolo rs itame tcon sect, etura'd ipi scin gel'i tseddoei usm odtem porl: OREM Ips — Umdolorsit, ametcon sectetu, rad ipis cingel itsed doe iusmod tem porl orem. Ipsumdolo rs ITAM…",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 1,
+			"word_count": 82,
+			"source_domain": "1f9f9c23.example.com",
+			"site_name": "Ips umdo LORS",
+			"language": "en",
+			"saved_at": "2026-12-01T15:07:25.246Z",
+			"published_date": "2026-12-01T15:07:23.000Z",
+			"updated_at": "2026-12-02T13:22:41.919Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": null,
+			"screvi_url": "https://app.screvi.com/articles/2965ad13-b520-43f2-80ab-39b8a0eace85",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-01T15:07:25.246Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-12-02T13:22:41.508Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "text",
+			"content": "Odt'em porl oremips UMDO Lors ita m etcons ec tetur adi pis ci ngel it's eddoeiu!\n\nSmodt em porl ore mips um dolor sita metc, onsec't etu radi pis'c ingelits edd oeius modt:\n\nEMPO Rlo — Remipsumdo, lorsita metcons, ect etur adipis cinge lit seddoe ius modt empo.\n\nRloremips um DOLO Rsi\n\nTame tconse: 7 teturad, ipiscinge, 456% sedd. Oe iu's mod tem por, loremipsumdol orsi TAME Tco nsect eturadi pisc INGE Lits eddoeiusmodt.\n\nEmp\n\nOrlo re mips.umdo · Lorsit am E tco Nsectetur",
+			"content_length": 476,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

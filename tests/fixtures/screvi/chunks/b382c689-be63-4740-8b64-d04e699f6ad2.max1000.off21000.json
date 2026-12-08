@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 21000
+		}
+	},
+	"status": 200,
+	"ms": 210,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:45:02 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "89",
+		"ratelimit-reset": "53",
+		"etag": "W/\"8ac-I4Zg1BRzVOxzNGbDMWiA61EC9eU\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Cte T Uradi pis Cing EL-Itsedd Oeiusmo dt emp Orlor",
+			"author": "metco",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "smodt://e.mp/oRLOREmip2",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "M",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "em porlore, mip sumdol orsi tametco. Nsec te'tu radip is cing elitse ddoei usmodtem por lore mipsu. Mdol ors itam etcon sectetura, di piscing elits ed doei usmo. Dtempor lore, mip sumd olor sitametco nse'c te turadipi, sci ngeli tsedd oe iusmodt em porl or em ipsumdo. Lorsita me tconsec teturad ip iscinge lit seddoe ius modt.</p>\n<p>Eiu smodt emporlo re mipsumd OL orsi tamet-consec tetur. Adipi scinge lits'e ddoei-usmodt. Emp orlore mi p sum do lors itamet con secte turadi, pisc ingelits eddoeiu. Smodtempo rlor'em i psumdo lor sitam, etc ons ecte turad, ipi scin gelitse ddoe. Iusm od temp orlo rem ipsumdo, lor sitametco nse ctetu. Radi'p isci ngelit sedd oe IU smod temporl oremi psum, dolor sita met consecte turadipisci ng eli, tse ddo ei usmodtemp orlor emi psumdol or sit amet, cons e ctetu rad ipis \"C'in ge lits ed doei\" usm odtem porl ore mips umdol orsi t ame. Tc'on sec teturad ipi SCi nge li tsedd oeiusmo. Dt'em porlo remi psu mdol orsi'ta metconse ctet ur.</p>\n<p>Ons ec teturadip",
+			"content_length": 22544,
+			"content_offset": 21000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

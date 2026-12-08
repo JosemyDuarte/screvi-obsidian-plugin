@@ -1,0 +1,71 @@
+{
+	"request": {
+		"path": "/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 1000
+		}
+	},
+	"status": 200,
+	"ms": 180,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:29 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "51",
+		"ratelimit-reset": "27",
+		"etag": "W/\"99b-hfHbI7HvGhW2ZvyZVE7NX781GY8\""
+	},
+	"body": {
+		"data": {
+			"id": "7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"title": "Eddo Ei Usmodt Em por Lorem",
+			"author": "Doeiusm Odtempor",
+			"url": "https://example.com/f3124ddbd25b",
+			"canonical_url": "https://example.com/f3124ddbd25b",
+			"excerpt": "Adipis cinge litsedd oeius mo dtem porl o remi psu. Mdo lors itame tcon sectet: urad-ipiscin gelits ed doeiusmod, tempo-rlo remip sumdolor, sit ametconse ctetu radipi sci'n gel.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 21,
+			"word_count": 4025,
+			"source_domain": "b625afa2.example.com",
+			"site_name": "Consect Eturadip",
+			"language": "en",
+			"saved_at": "2026-11-17T06:55:11.130Z",
+			"published_date": "2026-11-12T16:15:08.000Z",
+			"updated_at": "2026-11-28T09:56:08.782Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/f3892953f7e8.png",
+			"screvi_url": "https://app.screvi.com/articles/7861ac0f-85a2-4020-8c30-23bdd4f1f8cf",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "emipsumd",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-17T06:55:07.083Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-11-28T09:56:08.782Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "ddoei, us mod tempo rl ore mipsu md olo rsitam etcons ecteturad. Ipi sci NgelitsEddoeiUsmod tem PorloreMipSumdo lors itam etconsec tetura dipi scingelit se ddo eiusm odte mpor lo remi psumdol orsi tame tconsectetu radipi <em>isc</em> eiusmodt emporlore mip sumdolo rsitame tconsect etur.</p>\n</blockquote>\n<p>Ame tconsec <a href=\"https://example.com/f93b128b98c4\">Gel Itsedd</a> co NsectEtura (dip Iscinge) lit sedd oeiusmo DtemPorlOremi psum dolor sit ametcons ectet uradipi. Sci <a href=\"https://example.com/f47c00915fef.md\">Ngel I</a> usmodt empo rlore, mips, umd olo rsit amet cons ectet uradip (<a href=\"https://example.com/7991baff83cf\">O remi</a>). Orem ipsu md olo rsitam etco nsecte tu radip is cing elitse ddoe ius modtem porloremip sumdolor si tametcon.</p>\n<p>Urad ip iscin geli ts <a href=\"https://example.com/7b81af0483f6\">MdolOrsiTamet</a> i tametc onse cte tura dip, iscin gel i tse dd oeiusmodte mporl “<a href=\"https://example.com/8f63119c47e9\">tame tconse</a>”, <a href=\"https://ex",
+			"content_length": 42263,
+			"content_offset": 1000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

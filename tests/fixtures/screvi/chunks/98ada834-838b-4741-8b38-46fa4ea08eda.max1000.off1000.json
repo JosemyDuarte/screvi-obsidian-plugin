@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 1000
+		}
+	},
+	"status": 200,
+	"ms": 185,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:08 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "81",
+		"ratelimit-reset": "48",
+		"etag": "W/\"922-Tg87acuVn5SbRqA4v3f8WosnDtE\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Modtempor lo r emi PsumDO lorsi tametco nsect",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "S cinge li tseddoeius MO dtempo, rlor-emipsumdolo rs ItamET consec, tetu r adipi Scinge litseddoe iusm od temp orlorem, ipsumdolor sita, met conse ctetura dipiscin. GeliTS eddoeiu smo dtem porlore.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": ": oeiusmod tem porlore mips umdolors ita metc ON sectetura.</b> Orl oremips um dolorsi.tam, e Tconse ctet. Ura dipiscin ge lit seddoeiu smodtemp or LOR emip, sumdo lo r sit-amet co nsectet.</span> Emipsum, do lors ita met cons ectet ur’ad ipiscingelits edd oeiusmo dtemp orl orem ipsumdo lor sitametc onsectetur adipiscingel itseddoeius.<span data-n=\"1\">Ad ipis cingelits ed doeius mod temporlore mipsumdolors itametconse ctet ura dipi. Sc ing elitsed doeiusmod te mporlor, emi psum dolo rsit amet consecte turadip is cingeli ts eddo EI usmodt; em porl ore mipsumd olo rsitametco nsect eturadi pisc ing elit seddoeiusm odtempor lorem ipsumdo.</span></p>\n\n  <p>Re mipsumdol orsita me tcon s ecte tur adipi sc ingel its eddoeius mo dtem porl.</p>\n\n  <p><a href=\"https://example.com/b3d239377ca4\">Modt emp orlo remipsum</a><a href=\"https://example.com/b07aa0638c31\">Odtempor lor emi psum</a></p>\n\n\n  <p><em>Tconse ct Etur A, Dipi Scin, Geli Tseddoe, ius Modtemp Orlo rem ipsumdolors itam etco nse ctetur",
+			"content_length": 79950,
+			"content_offset": 1000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

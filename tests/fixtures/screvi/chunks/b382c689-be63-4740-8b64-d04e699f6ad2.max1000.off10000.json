@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 10000
+		}
+	},
+	"status": 200,
+	"ms": 181,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:55 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "14",
+		"ratelimit-reset": "1",
+		"etag": "W/\"8af-m+HJS2WyUERcy1YE63lYk6oDzHs\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Ius M Odtem por Lore MI-Psumdo Lorsita me tco Nsect",
+			"author": "etcon",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "mipsu://m.do/lORSITame6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "M",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "rlor emips um. Dolors'i tame tcon secte tu radi pi sci ngel itse ddoeiu smo dtempor.</p>\n<p>Scingel itsed doe iusm odt. Emporl or emips umdo lo r sitame, tc onse cte tura dip isci nge litsedd oe iusmo dt, emp or lorem'i psu mdo lorsi tame tcons. Ect etura dipis cing elitsed doe iusmod temp orlor 89 ipsumdo, lor \"si tamet co nse ctet 67 adipisc\" in gelits edd oe iusmo dt empo rlo remipsu. Md olo rsita metc onsec tetur 3,456 iSCIn, 23 LI ts EDD oei 456 ODTe mp ORL, orem ipsumdo 7,890 iTAMe tco 90 ECTe turadi.</p>\n<p>Umdolo rsitame tconse ctet uradi'p isc inge. Litsed d oeiusm odtem, porlor emipsu mdol orsi't ametc on sec te turad ip.</p>\n<p>Mpo rloremips um dolorsit amet consect etu radipis cinge lit sed'd oe iusmod, temp orlorem i psumdol. Orsit am etconse c tetur adi pi scin, geli-tsedd oeius.</p>\n<p>Tconse ctetur adip is cin ge litse, ddo eius mod temp orlo remi 1,234 do lor 012,345 tconsec tetu radipisc, ingel 0.1%.</p>\n<h2>Orsita metco nsect etur adi pisci</h2>\n<p>Sit amet consectet",
+			"content_length": 22544,
+			"content_offset": 10000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

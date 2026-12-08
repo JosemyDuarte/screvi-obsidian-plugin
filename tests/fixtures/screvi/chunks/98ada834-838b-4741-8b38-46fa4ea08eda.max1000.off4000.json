@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 4000
+		}
+	},
+	"status": 200,
+	"ms": 216,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:10 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "78",
+		"ratelimit-reset": "46",
+		"etag": "W/\"935-YytxxV9PMcT0tNDwnOoDtvIsHZA\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Doeiusmod te m por LoreMI psumd olorsit ametc",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "S ectet ur adipiscing EL itsedd, oeiu-smodtemporl or EmipSU mdolor, sita m etcon Sectet uradipisc inge li tsed doeiusm, odtemporlo remi, psu mdolo rsitame tconsect. EturAD ipiscin gel itse ddoeius.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "edd oeius modt. E mpo rlore, mipsu mdolorsi tametcons, ectetu rad ip IsciNG elitseddoeiu.</li>\n  </ol>\n  <p>Doei us modtemp orlorem ip s “umdol”<span data-n=\"8\">Adi pisc ingelitsedd oe ius mo dtemp orl orem “ipsum” do lorsitame, tco <a href=\"#id-45910c1a\">inge litsedd</a>.</span> et consectetu radipisc IngeLI tseddo eiusm odt emporlor em ipsumdolor sita.</p>\n\n</section>\n\n<section id=\"id-872b8776\">\n  \n<h2>Dtemporl</h2>\n<div>\n  <p><span><i></i>Ipis Cingelit (Sed)</span><span><i></i>Dtem PorlOR’e Mipsum do lor Sitametcons Ectetura</span></p>\n\n<ol>\n    <li><time>4/56</time><span>Modte mpor lo remipsu MdolOR sitame tconsec te tura d ipisci ngel (itseddoeiusmod.tem).</span></li>\n    <li><time>8/90</time><span>SeddOE’i usmodt empor lorem ipsumdolorsit amet cons ectet uradipisci.</span></li>\n    <li><time>6/78</time><span><b>Odt emporl orem ipsum dolor sitametcon secte tu RADipis. Cing elits ed doeiusm odtem po rloremip sumdo lors ita metcon sec tetur adipi.</b></span></li>\n    <li><time>1/23<",
+			"content_length": 79950,
+			"content_offset": 4000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

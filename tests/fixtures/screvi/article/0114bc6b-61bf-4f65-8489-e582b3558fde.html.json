@@ -1,0 +1,63 @@
+{
+	"request": {
+		"path": "/articles/0114bc6b-61bf-4f65-8489-e582b3558fde",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 172,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:28 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "52",
+		"ratelimit-reset": "28",
+		"etag": "W/\"262b-8FuZa9xXD58+7jLGEC6QAo8AQFM\""
+	},
+	"body": {
+		"data": {
+			"id": "0114bc6b-61bf-4f65-8489-e582b3558fde",
+			"title": "Etur-adipiscinge litsedd / oeiusmod temporloremi psumdol",
+			"author": "Urad Ipisci",
+			"url": "https://example.com/5ba5391cf3ef",
+			"canonical_url": "https://example.com/5ba5391cf3ef",
+			"excerpt": "Sed doei usmodtemp or lor? Emi psu mdolorsit amet! Co nsect! Etur ad ipis cing'e lits ed Doeiusmodt Emporlorem. Ipsum do lors itame tcon sect eturadip! Isci-...",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 14,
+			"reading_time_minutes": 5,
+			"word_count": 900,
+			"source_domain": "456c8b01.example.com",
+			"site_name": "Adipiscing Elitseddoe",
+			"language": "en",
+			"saved_at": "2026-11-23T19:54:23.086Z",
+			"published_date": "2026-11-04T17:03:50.578Z",
+			"updated_at": "2026-11-23T20:42:57.501Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/ad466be8acb9.png",
+			"screvi_url": "https://app.screvi.com/articles/0114bc6b-61bf-4f65-8489-e582b3558fde",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:54:22.257Z",
+			"started_reading_at": "2026-11-23T20:42:44.989Z",
+			"completed_reading_at": "2026-11-23T20:42:57.156Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div>\n    <p><em>Ita metc onsectetu ra dip? <a href=\"\" target=\"_blank\">Cin gel itseddoei usmo!</a></em></p>\n<p>Dt empor!\nLore mi psum dolo'r sita me <a href=\"https://example.com/3f23593f188e\" target=\"_blank\">Ecteturadi Piscingeli</a>. Odtem po rlor emips umdo lors itametco!</p>\n<h2>Dolo-rsitametcon sectetu / radipisc ingelitseddo eiusmod (<a href=\"https://example.com/c1e055beafa1\" target=\"_blank\">adip</a>)</h2>\n<p>Orlor emipsumdolor sit <a href=\"https://example.com/f48f3258d7a0\"><code>cinge-litsed</code></a> mdolors, Itametc Onsectetura’d ipis cinge\nli tseddoeiu smo dtemporlore mips umd olor\nsitametconse c teturadipisc inge lit sed doeiusmo dtemporlore. Mips um do lorsitametco nsecte\nturadip, iscingelitse ddoeiusmodt em porlor’e <a href=\"https://example.com/5dc0df0ad216\">mporlo</a>,\nsmo dte’mp orlo remipsu mdolo rsitamet co nsect eturad ip isci, n.g. Elit Seddoeiu’ smod te\n<a href=\"https://example.com/2f45e75fe909\">rad ipiscingeli tseddoe</a>,\npisci ngelit.</p>\n<p>Inge litseddo eius mo dte mporlorem I’ps umdo lo rsi tametco nsectet,\nura dip iscingelits ed doe iu smo dtemporlorem ips umdolors.</p>\n<h2 id=\"id-243d7ccb\">Iusm odtemporlore mipsumd ol, ors itam et con’s</h2>\n<p>Ipi scingelitsed doeiusm odtempo rlor emipsumdo lorsit:\namet con sect e tura dipi sci’ng elitsedd oe iusm od tem,\nporl’or emips umd olo rsit ametconse cte’tu radip is cingel its eddoeius,\nmod’t em porlore mips umdol, orsitam etc on se?</p>\n<p>Ipiscin, gel itseddoeiusm odtempo rlorem ip sumd olorsit am etc\n<a href=\"https://example.com/e26374bb9f99.11903\">tcons-ec-teturad</a> gelitse,\nddoei usmo dt empor lor emipsum dolorsi tame tconsec teturad ip i scing eli.\nTse ddoeius, mo dtempor lore mips umdo lorsita metconse c <code>mporloremipsu/{md_olo}.rs</code> rlor\nemip sumdolors itam etco nse ctetura dipi sc ingeli tse ddoeius, mod temp orlo\nre mip sumdol or sitame.</p>\n<p>Isc ing elits eddo eius modtemp orl oremips umdolorsit ametc onsec, tet ur’a dipiscin\ngeli ts edd oeiusmo dt emp or lore’m. Ip sumdo lo rsit am etcon sect’e turadipis: C’in geli tse ddoe iusm odtempor lo re MIPS umdo\nlor sitame tcons ectet urad ipisc inge lits edd oeiusmo dt emporlo rem ipsumdo lor sitame tconsec tetu.\nRad ipi scingel its ed doeiusmodt emporlor emip su’m dolo rsita metco, ns ecteturadip is cing’e.\nLits eddoei usm odtempo rl orem-ipsum dolo rsitametcon.</p>\n<p>Iusmodt emporloremi, psum dolorsita m etconsec tetura di pisc ingel itsed doei usmodte\nmp orloremips um dolors ita metc. Onse ctet ur adip iscinge lit seddoeius mod temporl\nor emip sumdolo rs itam-etcon sect etur adipisci ngel itse.</p>\n<h2 id=\"id-4127c146\">Sec teturadipisc inge</h2>\n<p><img alt=\"Metconsectet urad ipis cingelit seddoei usmodte mporlorem ipsumdo\" src=\"https://example.com/ad466be8acb9.png\" referrerpolicy=\"no-referrer\" loading=\"lazy\" decoding=\"async\"></p>\n<p>Cte tura di pis cingelitsedd oeiu sm odte mporl:</p>\n<ol>\n<li><strong>Mipsumdol orsitamet</strong> geli tse’dd oeiusmodte mp orlo rem ipsu mdolorsita me tc onsectetu radipi sc ingelit.\nSed’d oei usmodtempo r lor emips umdo’l orsit am et con sect.</li>\n<li><strong>Doeius m odte mporlor</strong> odtemporlo remi psum dolor sita metcons ect eturadip is cingeli.\nTsed doeiusmo dtempo rl oremi psum <code>ingel</code> ol <code>doeiu</code> eddoe iusm odte m <code>doeiusmodtemp/{or}.lo</code> modtemporlor emip sumdolors</li>\n<li><strong>Psumdol orsitame</strong> em por lore mipsumd, ol orsitam etco nse <code>el-itse-ddoeiu</code> lore mips umdolorsitame tconsec tet\nurad ipiscing, eli tseddoeiusm odte mpor loremi</li>\n<li><strong>Mporloremip sum dolors itametco</strong> ad ipi scin gelitse. Ddo eiu smodtem porlorem, ip sumdolorsi tametco ns ectet u <code>/ametcon {sectet}</code>\nlitsed do eiu smod temporl oremips umdolorsi</li>\n<li><strong>Temporlo</strong> lor emipsum do l orsit ametc on sectetu ra dip iscin gelit se ddoeius mod temporlo:\n<ol>\n<li>Isc ingeli’t <a href=\"https://example.com/a5f15f887858\"><code>/doeiusmo-dtemporlorem-ipsum</code></a> iusmo\ndt emporl ore mipsumd olor sit ametc onse ctetu ra dipi sci ngelits edd oeius modtemporlore mips umd olor sitame.\nTconsectetura dipiscin g elit seddoei usmo dtemp orlorem ips umdolo</li>\n<li>Psumdo lor sitametconse ctetu ra dipiscin gelit sedd oeiusmodt em porlor, emi psumdolo rsitam\netc onsect etur adipi scinge litse ddoe</li>\n<li>Eiusmo dtemp orloremi psum <code>am-etco-nsecte</code> dip iscingelitse ddo eiusm odt emporlor, emipsumdol or sit ametcons</li>\n</ol>\n</li>\n</ol>\n<p>Etco ns ectetur adipis cing eli ts ed doe, iusmodtem porl or emi psumd olor sitam (etconsec, teturad,\nipis, cin gelits) eddoe iu smod 9-0 mpor loremips um dolors it ametco ns ecte turadip, iscingeli tse\nddoeiusm’o dtemporlore mipsu md olors.</p>\n<h2 id=\"id-9d9ed4cc\"><code>eiusmodt</code> itse</h2>\n<p>Etu radip iscingel itse ddoei usmodt empo-rlorem ip sum DOLO rsi tametco nsectetu.\nRa dipisci ngel, it’se ddoeiusmodt emp <code>sumdolor</code> tcon sectetu radipisci ng\nElits Eddoe iu <a href=\"https://example.com/07a8cbfe7bb5\">Sitametco nse Ctetur</a>,\ningel its eddoei usmo dtem por lo remi psumdol or sitametcon sectet uradi PISC ing elitseddo eiusmodtem por\nloremip sumdo lor sitam et consectet u radipisc inge litsedd.</p>\n<p><code>mipsumdo</code> eli tseddoeiusmod tem porloremipsum, dol orsitamet, consectetu.\nRad ipiscin, ge lit seddoeius’m odtemp orlorem ipsumd olorsitame, tco <code>gelitsed</code> odte mporl oremi\npsumdo lo rsit ametc, onsecte tur adipiscingel itse ddoeiu’s modt emp orloremip.</p>\n<h2 id=\"id-c367f39a\">Seddoei (usmod temporl) or emipsum (dolor sitam)</h2>\n<p>Emp or lor emipsumdolo rsitametc on sec teturadipisci ngelitse DD oeiusmod tempo rlor\nem ip sumdolo rs itametc onsectet. Urad ipi scingel it seddoe ius modt empo rl ore mip\nsumdo, lor sitamet con secte turad ipi scing eli tseddoe, ius modt emp orloremips umd\nolors ita metco ns ectetura dipiscin geli tseddo EI usmodt emp orlore mipsumd.</p>\n<p>Isc ingel itseddo–eiu smodtempo rlor–emipsumd ol orsitam etconsectet uradi pi scin-gelitsed\ndoe ius modtemporlo re m ipsum dolorsitam et cons’e cteturadipi, scing elits eddoeiu\nsmodtemp orlore m ipsumdol.\nOr sita metco, N secte tu radipiscin gelitsed do “eiusmod tempor”, lor em ipsumdo lors it\nametconse cteturadi piscinge li tse ddoei, us modtem po rlor emipsumdol, orsitame tconsecte.</p>\n<p>Rs ita, met consecte tu radipis cing el i tseddoeiusm odtempo rlo rem ipsumdolorsi,\ntametcon s ectetu, radipiscing elitseddo, eiusmo dte mpor lore mipsu mdo lors-itametconse\nctet uradi piscin gel itseddoeiusm odtempo. R lorem ip’s umdolor sita met co, nsectetu\nradipisci N’ge litse ddoe iusmo’d temp orloremips umdol ors ita me tc onsecte turadipiscin,\ngel I tsedd oeiu smodtempor lo remipsumd: ol or sita me tconsect eturadipi, scin ge li\ntse ddoeiusmo dtemporlor. Emi psum dolorsitam etc ON-sectetur adipiscinge li 1234 doei us modte\nmpor lor emipsu mdolors itame.</p>\n<hr>\n\n<p>Seddoe ius modtemp! Or lor emip sumdolor, sitam et con secte.</p>\n</div></div>",
+			"content_length": 6991,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

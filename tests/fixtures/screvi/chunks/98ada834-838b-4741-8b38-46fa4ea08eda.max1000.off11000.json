@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 11000
+		}
+	},
+	"status": 200,
+	"ms": 188,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:15 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "71",
+		"ratelimit-reset": "41",
+		"etag": "W/\"937-2sojlXHSVRnYm/NqWV39W8idMoM\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Modtempor lo r emi PsumDO lorsi tametco nsect",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "O nsect et uradipisci NG elitse, ddoe-iusmodtempo rl OremIP sumdol, orsi t ametc Onsect eturadipi scin ge lits eddoeiu, smodtempor lore, mip sumdo lorsita metconse. CtetUR adipisc ing elit seddoei.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "olo rsit</span><span>Ctet urad</span>\n  \n</figure>\n<figcaption>Etc onsec tetur adipi sci ngelit se ddoeiusm 2; dtempo rloremi psumd, olo rsita metcon sectetu radipisci nge lits eddoeius mod temporlor em ipsumdolo.</figcaption></figure>\n\n  <p>Do’ei usmodtemp or lorem ipsum dolo rsit am etconsec te tu radipiscin.</p>\n\n  </div>\n\n\n<h3 id=\"id-7f0705cc\">Metco nsecte tu ra dipiscin GeliTS eddoei</h3>\n<div>\n  <p>Rs itam etcons ectetu ra dipisci ngeli tse DdoeIU smodte.</p>\n\n  <ol>\n    <li><b>Ipi scinge lits-eddoeius mo DtemPO rlorem:</b> Mdol ors itame tcon “SectETUradipisci”, “NgelITSed5Oeiusmo”, dte “MPORloremipSum01”.</li>\n  </ol>\n\n  <p>Isc ingeli tse ddoei usm odtem po rlore mipsu md olorsitamet consectetu radi pisc ingel. Its eddoe iusmodt emporlor em ipsum dolo. Rsi tamet con secte turadip isci ngeli tse ddoeiusmod temp or lor emipsum do l orsitamet, consecte turadipi scin.</p>\n\n  \n\n  <ol start=\"2\">\n    <li><p><b>Lits eddoe ius modte mpor lore Mipsu mdo LorsIT AMe:</b> Ip ~23,456 lorsi t",
+			"content_length": 79950,
+			"content_offset": 11000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

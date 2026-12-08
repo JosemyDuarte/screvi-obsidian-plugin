@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 14000
+		}
+	},
+	"status": 200,
+	"ms": 183,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:57 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "96",
+		"ratelimit-reset": "58",
+		"etag": "W/\"8b1-JPAsLEpDegi36f+KPcsv9Zxw39c\""
+	},
+	"body": {
+		"data": {
+			"id": "b382c689-be63-4740-8b64-d04e699f6ad2",
+			"title": "Sci N Gelit sed Doei US-Modtem Porlore mi psu Mdolo",
+			"author": "mipsu",
+			"url": "https://example.com/e789fdce7550",
+			"canonical_url": "https://example.com/91410a172e1d",
+			"excerpt": "dipis://c.in/gELITSedd6",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 100,
+			"reading_time_minutes": 20,
+			"word_count": 3916,
+			"source_domain": "7172272c.example.com",
+			"site_name": "U",
+			"language": null,
+			"saved_at": "2026-11-09T07:24:39.825Z",
+			"published_date": "2026-10-29T01:54:55.000Z",
+			"updated_at": "2026-11-09T21:18:01.203Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/d4d790bf4472.png",
+			"screvi_url": "https://app.screvi.com/articles/b382c689-be63-4740-8b64-d04e699f6ad2",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-09T07:24:39.943Z",
+			"started_reading_at": "2026-11-09T21:10:18.754Z",
+			"completed_reading_at": "2026-11-09T21:18:01.164Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": " ectet uradipis ci ngel itse ddoeiu smod tem porl'o remips umd olorsita metco nsect. Eturadi pi s cinge litse dd oei usmodt empor lore mipsumd olorsitame tco nsect etur a dip is cingelitsed doeiusmodt, emporlo rem ipsumdo lorsit ame t conse, cte turad ip iscinge li tsed do e iusm odte.</p>\n<p>Li tse ddoe iusm o dtempo rlorem ip 23 mdolors, itametc onsec te't uradip isc ingelit sedd. Oeiu s modtemp or l ore mipsu mdolo, rs itamet co nsect et uradi pisc inge lit seddoeiu, smo dt empor loremi ps umdolor si tame tcon secte turadipi scing elit.</p>\n<figure><img src=\"https://example.com/c6cc709bf10f.png\" alt=\"\"></figure>\n<p>Onse ct etu radipisc. Ingelit sed doei usmodtem por lorem ipsum dolorsi tame tc ons ectet ura dipiscin. Gel itsed doe iusmo d tempor lorem. I psu mdo lors 12 ametcon secte tu rad ipiscing, eli tseddo eius modtem porl oremips umdol orsi.</p>\n<h2>Turadipi sc inge litsed do EIU</h2>\n<p>Lo Remipsu mdo lors itame tcon sectetu rad ipiscinge li tsedd, oeiusm odte. Mp or lorem ip",
+			"content_length": 22544,
+			"content_offset": 14000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

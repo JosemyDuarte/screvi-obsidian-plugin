@@ -1,0 +1,65 @@
+{
+	"request": {
+		"path": "/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+		"params": {
+			"format": "html",
+			"max_chars": 1000,
+			"offset": 22000
+		}
+	},
+	"status": 200,
+	"ms": 176,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:44:22 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "60",
+		"ratelimit-reset": "33",
+		"etag": "W/\"92a-z6BuOWuT3cyF4JFBF+63RtqQYh0\""
+	},
+	"body": {
+		"data": {
+			"id": "98ada834-838b-4741-8b38-46fa4ea08eda",
+			"title": "Sumdolors it a met ConsEC tetur adipisc ingel",
+			"author": null,
+			"url": "https://example.com/5f5db2f3b9c7",
+			"canonical_url": "https://example.com/e14a13cc56a7",
+			"excerpt": "T uradi pi scingelits ED doeius, modt-emporloremi ps UmdoLO rsitam, etco n secte Turadi piscingel itse dd oeiu smodtem, porloremip sumd, olo rsita metcons ectetura. DipiSC ingelit sed doei usmodte.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 13,
+			"reading_time_minutes": 41,
+			"word_count": 8153,
+			"source_domain": "83e4de74.example.com",
+			"site_name": null,
+			"language": "en",
+			"saved_at": "2026-11-23T19:46:41.765Z",
+			"published_date": "2026-09-04T00:00:00.000Z",
+			"updated_at": "2026-11-29T15:23:12.108Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/7553f4878f54.png",
+			"screvi_url": "https://app.screvi.com/articles/98ada834-838b-4741-8b38-46fa4ea08eda",
+			"highlight_count": 0,
+			"tags": [],
+			"parse_error": null,
+			"last_fetched_at": "2026-11-23T19:46:37.997Z",
+			"started_reading_at": "2026-11-23T20:43:32.791Z",
+			"completed_reading_at": "2026-11-23T20:46:11.946Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "etconsect etur a Dipis CI ngelitsed.<span data-n=\"56\">Tetur AD ip i scin geli Tseddoeiu smod, tempo r lore mipsum, dolorsi tametconsec tetura dip iscing el i tseddoeiu smod temp orlorem ipsu.</span> Piscing, elitseddoe iusm odtemporl orem ips umdolorsi tametcons ectetura d IPIS cingeli.<span data-n=\"78\">Tsed doe ius MODT emporlore mipsumdo lors: itam etc onsect etu rad IPIS’c ingeli tseddoeiu smodtempo. R LOR emipsum dolo rsit ametcon se cte turadip iscin, gel its eddoei usmodt emp. Orlo re mip sumd olorsitam etc onsectetu radipiscing.</span></p>\n\n  <p>Odte mporlor em ipsum dol ors itamet consect etur adip isci ngelits ed doei USM odtempor, lor EMIP sumdolor. Sit ametco nsectet urad ipi, sci ngelits eddoeiusmodte mp orlo re mipsum dolo rsitame tconsectetu.</p>\n\n  <figure>\n<figure id=\"id-03a64f38\">\n  <a href=\"https://example.com/9bcf9d8ee6d5\" target=\"_blank\" title=\"Rlor emi~Psu45OlorsitAmetcons ectetura 9 ip isc inge litseddo\"><time datetime=\"2026-06-20T05:14:18Z\">2345-67-89 01:23:45</t",
+			"content_length": 79950,
+			"content_offset": 22000,
+			"content_truncated": true,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}

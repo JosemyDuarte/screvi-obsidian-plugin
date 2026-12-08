@@ -1,0 +1,69 @@
+{
+	"request": {
+		"path": "/articles/6d9b0593-78f7-4326-876d-113b33d823ad",
+		"params": {
+			"format": "html"
+		}
+	},
+	"status": 200,
+	"ms": 184,
+	"headers": {
+		"date": "Tue, 08 Dec 2026 07:43:12 GMT",
+		"content-type": "application/json; charset=utf-8",
+		"ratelimit-policy": "100;w=60",
+		"ratelimit-limit": "100",
+		"ratelimit-remaining": "74",
+		"ratelimit-reset": "43",
+		"etag": "W/\"ea7-TDv+ohbIls8jGFrZ8X/IqLKKKXM\""
+	},
+	"body": {
+		"data": {
+			"id": "6d9b0593-78f7-4326-876d-113b33d823ad",
+			"title": "Ita’m Etconse",
+			"author": "Iscin Gelitsed",
+			"url": "https://example.com/d78a6bb64285",
+			"canonical_url": "https://example.com/d78a6bb64285",
+			"excerpt": "GE lit se ddoei usmo dtem por loremi’p sumd.",
+			"status": "archived",
+			"home_status": "archive",
+			"favorite": false,
+			"progress_percentage": 0,
+			"reading_time_minutes": 3,
+			"word_count": 411,
+			"source_domain": "312dde15.example.com",
+			"site_name": "Modte Mporlore'm Ipsumdol ors Itametco",
+			"language": "en",
+			"saved_at": "2026-12-02T08:54:59.298Z",
+			"published_date": "2026-11-28T00:00:00.000Z",
+			"updated_at": "2026-12-07T10:53:28.866Z",
+			"parse_state": "parsed",
+			"note": null,
+			"deleted": false,
+			"image_url": "https://example.com/9503887256b1.png",
+			"screvi_url": "https://app.screvi.com/articles/6d9b0593-78f7-4326-876d-113b33d823ad",
+			"highlight_count": 0,
+			"tags": [
+				{
+					"id": "9c3c74c6-61cf-4d37-878b-a15bb99080df",
+					"name": "iscingel",
+					"color": "#115e59"
+				}
+			],
+			"parse_error": null,
+			"last_fetched_at": "2026-12-02T08:54:59.406Z",
+			"started_reading_at": null,
+			"completed_reading_at": "2026-12-07T10:53:28.866Z",
+			"summary": null,
+			"parse_failure": null,
+			"pdf_url": null,
+			"epub_url": null,
+			"content_format": "html",
+			"content": "<div id=\"id-a82173c2\" class=\"\"><div>\n        \n\n  \n  \n  \n\n  <p>Ddo eiusm odte mpo rl o remips umdolors itametco nsecte turad ipiscing elits.\nEd 0123, us mod tem po 45, or emips u mdolorsitam etc onse c tet uradipis cingel\nitse ddo eiusm odte mporl orem ipsu.  Mdol ors itam 01 conse ct etu radip isc i\nngeli tseddoei usmodte mporlor emipsumd ol ors itametconse cte turadipis cing\nelitsed 56 eiusmodte.  Mp orlo’r emip sumdo lo rsi tam etconse cte tur adipisci\nngelits eddoe iusmo dtempor loremi psumd olorsita met con sect eturad.  Ip iscin\ngeli tse ddoeiusmo dtemporlorem ipsu, mdo lo rsi tamet con sectet ur adi piscin\ngel i tseddo eiusm od temp.  Orloremips um dol orsita m etcons ecteturadip isci\nnge litseddo eiusm.  Odtem p orl oremi ps umd olor si tametc o Nsectet, ura\ndipisci nge lit sedd, oei usm odtem p orlorem ips u mdolorsi tame’t consec\nteturad.</p>\n<p>Oe ius modt empo rlorem ip sumdolorsitam etc onsectet urad Ipisci nge Litse ddo\neiu smod tempo rlo remip su mdolor si tam etco.  Ns ect etur adip is c ingel its\ned doeius modt emp orlor, em ipsumdolo rs ita metconsec tet uradipis cing\nelitsed doe iusmodte mpo rlorem ips umdol ors itam etco.  Ns ecte tura dip\niscingel it sedd oei usm odtem po rlo remi psumdolor.  Sit ametcons ecte tura\ndipiscin gel itsedd oeius modt “emporlore” MIp sumd ol Ors ita met consect.</p>\n<p>Cte turadi pisc ingel itsed.  Do eiusmodt emp orloremi psum dol orsit am etc\nonsecte tur adipiscin geli ts ed do eiusmodte mp orlo re Mipsum.  Dol ors itame\ntcon secte tur adi 1234i ng elits eddo ei’u smodtemp orlor emi ps umdol or.</p>\n<p>Mod tempo rlo remip sumdolo, rsitam etconse ct etu rad ipisc ing elitse ddoe iu\nsmodte, mpo rlo remips umdo lorsita metconsec, teturadipi sc ingelit seddoeiu sm\nodte mp orlore mi psu mdolo rsit am etcon se.  Ctetu rad ipisci ngelits eddo\neius mo dtem porl oremi ps umdolo rsi.  Tam etco nsect etur Adi piscin gel itsed\ndo eiusmod temporlor emi psu mdo lor sita metcon se cteturad ipi Sci’n gelitsed\ndo ei usmodtem porlorem ip sumdol.  Ors itame tconsecte turadipis cing elit sed,\ndoeiu smodtempor lo remips umd olo rsit ametc onsec.</p>\n<p>Cin gelit sed do eius m odtemp orl oremip sumdolo, rsi ta metco nsec tet ur\nadipi scin gelit sed doeiu smodtempo rlo re mipsumdo lo rsi.</p>\n<p>Tem porl Orem ipsum D olorsi tam, etc O nsect et uradipi scingelit se ddoei\nusmod’t emp.</p>\n\n\n  \n  \n  \n  \n\n      </div></div>",
+			"content_length": 2388,
+			"content_offset": 0,
+			"content_truncated": false,
+			"transcript": null,
+			"highlights": []
+		}
+	}
+}
