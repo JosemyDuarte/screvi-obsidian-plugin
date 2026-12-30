@@ -79,7 +79,8 @@ export interface ArticleRecord {
 	path: string;
 	/** Fields of the list row that change what the note says; '' forces a refetch. */
 	fingerprint: string;
-	status: 'synced' | 'pending' | 'edited' | 'detached' | 'deleted';
+	/** 'deleted': gone from Screvi, note kept. 'removed': the user deleted the note, so it is not written again. */
+	status: 'synced' | 'pending' | 'edited' | 'detached' | 'deleted' | 'removed';
 }
 
 export interface FullTextState {

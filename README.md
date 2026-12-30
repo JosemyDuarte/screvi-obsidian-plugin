@@ -23,6 +23,8 @@ Screvi can also bring the full text of the articles you save into your vault, so
 - **One note per article.** The text goes into the same note as the article's highlights, in `Articles/` (videos in `YouTube/`). A note the plugin made before for that article's highlights is reused in place, so you never get a second copy. Each note has a `screvi_id` property.
 - **Images and PDFs.** Images in an article and saved PDFs are downloaded once into `Attachments/`, so notes work offline. You can turn this off.
 - **Template.** The synced part of a note is rendered from a template you can change, with `content`, `highlights`, `title`, `author`, `url`, `tags` and `summary`. Omnivore-style `{{{content}}}` works too.
+- **Skipped sites.** List sites under **Skip these sites** to keep their articles out, such as a newsletter: `tldr.tech, tldrnewsletter.com`. Notes you already have stay and keep updating. Each site must match exactly, so an article you saved through a link on `tracking.tldrnewsletter.com` still syncs. Highlights you make in a skipped article still sync, as an ordinary highlight note.
+- **Deleted in your vault.** When you delete an article note, or move it out of the Screvi folder, the plugin does not write it again. To get one back, run **Bring back a deleted article note**.
 - **Deleted in Screvi.** When you delete an article in Screvi its note stays, and gains a `screvi_deleted` property with the date.
 - **Desktop by default.** Full-text sync runs on desktop. On a phone or tablet you can turn it on for that device in the same settings. If your vault syncs between devices, letting one device write article notes avoids conflicting copies.
 
@@ -34,11 +36,11 @@ The plugin only writes between two markers it puts in each note, `%%screvi:start
 
 ![The end marker, with the user's own notes below it](docs/images/full-text-markers.png)
 
-- If you edit the text between the markers, the plugin sees that and leaves the whole note alone from then on, and the sync summary tells you. To take updates again, delete the note and sync, and a fresh one is written.
+- If you edit the text between the markers, the plugin sees that and leaves the whole note alone from then on, and the sync summary tells you. To take updates again, delete the note, sync, then run **Bring back a deleted article note**, and a fresh one is written.
 - If you remove both markers, the note is entirely yours and the plugin never writes to it again.
 - A sync that finds nothing new changes no files.
 
-Commands: **Sync full-text articles** runs only the article sync. **Re-sync all full-text articles** fetches every article again, and still never overwrites an edited note.
+Commands: **Sync full-text articles** runs only the article sync. **Re-sync all full-text articles** fetches every article again, and still never overwrites an edited note or brings back a deleted one. **Bring back a deleted article note** lists the notes you deleted and writes the one you pick, or all of them.
 
 ## Installation
 
