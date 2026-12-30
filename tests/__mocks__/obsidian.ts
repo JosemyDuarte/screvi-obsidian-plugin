@@ -97,6 +97,11 @@ export class TFolder {
 	children: (TFile | TFolder)[] = [];
 }
 export class App {}
+export class FuzzySuggestModal {
+	constructor(_: unknown) {}
+	setPlaceholder(_: string) {}
+	open() {}
+}
 
 export const Platform = { isDesktopApp: true, isMobile: false };
 

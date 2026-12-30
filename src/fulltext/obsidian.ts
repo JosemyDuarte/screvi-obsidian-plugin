@@ -1,4 +1,4 @@
-import { App, TFile, TFolder, htmlToMarkdown, normalizePath, requestUrl } from 'obsidian';
+import { App, FuzzySuggestModal, TFile, TFolder, htmlToMarkdown, normalizePath, requestUrl } from 'obsidian';
 import type { Transport } from './client';
 import type { ConvertDeps } from './convert';
 import type { Download, StateStore, VaultPort } from './sync';
@@ -89,4 +89,27 @@ export function fileStateStore(app: App, path: string): StateStore {
 			await app.vault.adapter.rename(tmp, path);
 		},
 	};
+}
+
+export interface RemovedNote {
+	id: string;
+	name: string;
+}
+
+/** Choose one deleted article note, or all of them. */
+export class RemovedNotePicker extends FuzzySuggestModal<RemovedNote[]> {
+	constructor(app: App, private removed: RemovedNote[], private onChoose: (ids: string[]) => void) {
+		super(app);
+		this.setPlaceholder('Which deleted note should come back?');
+	}
+	getItems(): RemovedNote[][] {
+		const each = this.removed.map((n) => [n]);
+		return this.removed.length > 1 ? [...each, this.removed] : each;
+	}
+	getItemText(notes: RemovedNote[]): string {
+		return notes.length === 1 ? notes[0].name : `All ${notes.length} deleted notes`;
+	}
+	onChooseItem(notes: RemovedNote[]) {
+		this.onChoose(notes.map((n) => n.id));
+	}
 }

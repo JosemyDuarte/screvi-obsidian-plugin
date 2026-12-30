@@ -73,6 +73,15 @@ export class MemoryVault {
 		this.modifies++;
 	}
 
+	/** The user deletes a file. */
+	remove(path: string) {
+		const node = this.nodes.get(path);
+		const parent = this.nodes.get(this.parentOf(path));
+		if (parent instanceof TFolder) parent.children = parent.children.filter((c) => c !== node);
+		this.nodes.delete(path);
+		this.files.delete(path);
+	}
+
 	/** Put a file in place as if an earlier version of the plugin wrote it. */
 	async seed(path: string, content: string): Promise<void> {
 		const parts = path.split('/');

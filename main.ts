@@ -5,11 +5,12 @@ import { decodeHtmlEntities, formatObsidianTags } from './src/utils';
 import { buildFrontmatter, screviSourceUrl } from './src/frontmatter';
 import * as nunjucks from 'nunjucks';
 import { ArticlesClient } from './src/fulltext/client';
+import { parseSkipHosts } from './src/fulltext/skip';
 import { FullTextSync, type FullTextReport } from './src/fulltext/sync';
 import { DEFAULT_ARTICLE_TEMPLATE, normalizeTemplate } from './src/fulltext/template';
 import type { ArticleFilter, FullTextState, HomeStatus } from './src/fulltext/types';
 import {
-	fileStateStore, obsidianConvert, obsidianDownload, obsidianTransport, obsidianVault,
+	fileStateStore, obsidianConvert, obsidianDownload, obsidianTransport, obsidianVault, RemovedNotePicker,
 } from './src/fulltext/obsidian';
 
 const CACHE_FILE = 'screvi-cache.json';
@@ -27,6 +28,8 @@ interface FullTextSettings {
 	homeStatus: HomeStatus;
 	/** Omnivore's customQuery: extra list parameters, e.g. "tag=ai&home_status=later". */
 	query: string;
+	/** Sites whose articles get no note, e.g. "tldr.tech, tldrnewsletter.com". */
+	skipSources: string;
 	template: string;
 	downloadAttachments: boolean;
 }
@@ -37,6 +40,7 @@ export const DEFAULT_FULLTEXT: FullTextSettings = {
 	tag: 'obsidian',
 	homeStatus: 'later',
 	query: '',
+	skipSources: '',
 	template: DEFAULT_ARTICLE_TEMPLATE,
 	downloadAttachments: true,
 };
@@ -176,6 +180,14 @@ export default class ScreviSyncPlugin extends Plugin {
 			name: 'Re-sync all full-text articles',
 			callback: async () => {
 				await this.syncFullTextNow(true);
+			}
+		});
+
+		this.addCommand({
+			id: 'restore-full-text-note',
+			name: 'Bring back a deleted article note',
+			callback: async () => {
+				await this.pickRemovedNote();
 			}
 		});
 
@@ -362,6 +374,8 @@ export default class ScreviSyncPlugin extends Plugin {
 		let marked = false;
 		for (const h of highlights) {
 			const record = h.article_id ? state.articles[h.article_id] : undefined;
+			// The user deleted this note: a new highlight does not bring it back.
+			if (record?.status === 'removed') continue;
 			if (!record || (record.status !== 'synced' && record.status !== 'edited')) {
 				kept.push(h);
 				continue;
@@ -371,6 +385,32 @@ export default class ScreviSyncPlugin extends Plugin {
 		}
 		if (marked) await store.save(state);
 		return kept;
+	}
+
+	/** Let the user choose among the article notes they deleted, then sync the choice back. */
+	async pickRemovedNote() {
+		const { articles } = await this.fullTextStore().load();
+		const removed = Object.entries(articles)
+			.filter(([, r]) => r.status === 'removed')
+			.map(([id, r]) => ({ id, name: r.path.split('/').pop()?.replace(/\.md$/, '') ?? id }));
+		if (!removed.length) {
+			new Notice('No deleted article notes to bring back.');
+			return;
+		}
+		new RemovedNotePicker(this.app, removed, (ids) => { void this.restoreRemovedNotes(ids); }).open();
+	}
+
+	async restoreRemovedNotes(ids: string[]) {
+		if (this.isSyncing) {
+			new Notice('Sync already in progress');
+			return;
+		}
+		const store = this.fullTextStore();
+		const state = await store.load();
+		// A record without a path is written like a new article, even from a skipped site.
+		for (const id of ids) state.articles[id] = { path: '', fingerprint: '', status: 'pending' };
+		await store.save(state);
+		await this.syncFullTextNow(false);
 	}
 
 	async syncFullTextNow(force: boolean): Promise<FullTextReport | null> {
@@ -395,6 +435,7 @@ export default class ScreviSyncPlugin extends Plugin {
 				{
 					baseFolder: normalizePath(this.settings.defaultFolder),
 					filter: this.fullTextFilter(),
+					skipHosts: parseSkipHosts(ft.skipSources),
 					template: ft.template,
 					downloadAttachments: ft.downloadAttachments,
 					force,
@@ -411,6 +452,7 @@ export default class ScreviSyncPlugin extends Plugin {
 				r.pending && `${r.pending} still being processed by Screvi`,
 				r.edited && `${r.edited} left alone because you edited the synced part`,
 				r.deleted && `${r.deleted} deleted in Screvi (notes kept)`,
+				r.removed && `${r.removed} you deleted will stay deleted`,
 			].filter(Boolean);
 			new Notice(parts.length ? `Screvi articles: ${parts.join(', ')}.` : 'Screvi articles are up to date.');
 			this.updateStatusBar('Articles up to date');
@@ -1086,6 +1128,14 @@ class ScreviSyncSettingTab extends PluginSettingTab {
 					await save();
 				}));
 		}
+
+		new Setting(containerEl)
+			.setName('Skip these sites')
+			.setDesc('Articles from these sites get no new note. Separate sites with commas; subdomains count as different sites. Example: tldr.tech, tldrnewsletter.com')
+			.addText(t => t.setValue(ft.skipSources).onChange(async (v) => {
+				ft.skipSources = v;
+				await save();
+			}));
 
 		new Setting(containerEl)
 			.setName('Download attachments')

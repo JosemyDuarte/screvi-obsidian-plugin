@@ -49,6 +49,7 @@ export function harness(filter: ArticleFilter = { mode: 'all' }, server = new Fa
 			const opts: FullTextOptions = {
 				baseFolder: BASE,
 				filter,
+				skipHosts: new Set(),
 				template: DEFAULT_ARTICLE_TEMPLATE,
 				downloadAttachments: true,
 				force: false,

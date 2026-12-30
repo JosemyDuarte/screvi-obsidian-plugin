@@ -5,7 +5,8 @@ import {
 	withMissingKeys, withoutKey, type ArticleProperties,
 } from './note';
 import { hash } from './region';
-import type { ArticleDetail, ArticleFilter, ArticleId, ArticleSummary, FullTextState } from './types';
+import { isSkipped } from './skip';
+import type { ArticleDetail, ArticleFilter, ArticleId, ArticleRecord, ArticleSummary, FullTextState } from './types';
 
 /** The vault calls the sync makes. Each write is one call, so a crash leaves whole files. */
 export interface VaultPort {
@@ -28,6 +29,8 @@ export type Download = (url: string) => Promise<{ status: number; headers: Recor
 export interface FullTextOptions {
 	baseFolder: string;
 	filter: ArticleFilter;
+	/** Hosts whose articles get no new note. */
+	skipHosts: ReadonlySet<string>;
 	template: string;
 	downloadAttachments: boolean;
 	/** Refetch everything and retry failed downloads. */
@@ -49,6 +52,8 @@ export interface FullTextReport {
 	/** Still being parsed by Screvi; retried next sync. */
 	pending: number;
 	deleted: number;
+	/** Notes found deleted from the vault since the last sync; not written again. */
+	removed: number;
 }
 
 const ATTACHMENT_MAX_BYTES = 25 * 1024 * 1024;
@@ -77,7 +82,7 @@ const isYouTube = (url: string) => /^https?:\/\/(?:www\.|m\.)?(?:youtube\.com|yo
 
 export class FullTextSync {
 	private index = new Map<ArticleId, { path: string; adopted: boolean }>();
-	private report: FullTextReport = { listed: 0, created: 0, updated: 0, unchanged: 0, edited: 0, pending: 0, deleted: 0 };
+	private report: FullTextReport = { listed: 0, created: 0, updated: 0, unchanged: 0, edited: 0, pending: 0, deleted: 0, removed: 0 };
 
 	constructor(
 		private client: ArticlesClient,
@@ -110,6 +115,7 @@ export class FullTextSync {
 		for (const id of managed) {
 			const record = state.articles[id];
 			if (present.has(id) || record?.status === 'deleted') continue;
+			if (record?.status === 'removed' && !this.index.has(id as ArticleId)) continue;
 			if (await this.client.fetchArticle(id as ArticleId)) continue;
 			if (record?.status === 'pending' && !record.path) {
 				delete state.articles[id];
@@ -136,6 +142,10 @@ export class FullTextSync {
 		const fp = fingerprint(a, this.opts.template);
 		const record = state.articles[a.id];
 		const indexed = this.index.get(a.id);
+		if (!indexed && record && await this.userRemoved(a.id, record, state)) return;
+		// Only new notes are skipped: one already here stays up to date, and one
+		// the user brought back has a record.
+		if (!indexed?.adopted && !record && isSkipped(a.url, this.opts.skipHosts)) return;
 		if (a.parseState === 'queued' || a.parseState === 'fetching') {
 			this.report.pending++;
 			state.articles[a.id] = { path: indexed?.path ?? '', fingerprint: '', status: 'pending' };
@@ -164,6 +174,19 @@ export class FullTextSync {
 		const status = await this.upsert(detail, content, pdf);
 		state.articles[a.id] = { path: this.index.get(a.id)?.path ?? '', fingerprint: fp, status };
 		await this.store.save(state);
+	}
+
+	/**
+	 * Whether the user deleted this article's note. The file must be gone from the
+	 * path it was written to: after a change of base folder it is still there.
+	 */
+	private async userRemoved(id: ArticleId, record: ArticleRecord, state: FullTextState): Promise<boolean> {
+		if (record.status === 'removed') return true;
+		if (!record.path || this.vault.exists(record.path)) return false;
+		state.articles[id] = { path: record.path, fingerprint: '', status: 'removed' };
+		this.report.removed++;
+		await this.store.save(state);
+		return true;
 	}
 
 	private async bodyMarkdown(detail: ArticleDetail, state: FullTextState): Promise<string> {
